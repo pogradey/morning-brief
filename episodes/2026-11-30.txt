@@ -1,0 +1,40 @@
+HOSTA: Good morning Pearce. It's Monday the thirtieth of November.
+HOSTB: And the big one is the AI rebound. [surprise-oh] Wall Street's tech stocks bounced hard on Friday, after a rough month.
+HOSTA: Money first. The A S X two hundred closed Friday at eighty-eight thirty-four, up point eight per cent. Futures point to another half a per cent this morning.
+HOSTB: On Wall Street, the S and P five hundred rose one point six per cent, and the Nasdaq jumped two point three. The Aussie dollar is flat at about sixty-six and a half US cents.
+HOSTA: Gold climbed two point four per cent to about thirty-six hundred and fifty US dollars an ounce. Bitcoin is around sixty thousand.
+HOSTB: So is the tech sell-off over? [question-en]
+HOSTA: Not necessarily. ABC reports bargain hunters bought beaten-down AI stocks in a short post-Thanksgiving session. Even so, the S and P and the Nasdaq are on track for their worst November since two thousand and eight.
+HOSTB: And one fund manager at Morgan Stanley says forced selling by fast-money traders could keep the bounce going. That's an opinion, not a promise.
+HOSTA: For you, it matters because super and index funds are loaded with these companies. A bad month shows up in your balance.
+HOSTB: Related, and a bit scary. Traders are almost fully pricing in a US Federal Reserve rate hike in December. [sigh]
+HOSTA: A hike, not a cut. Rates going up in the US usually pulls on the Aussie dollar and on global borrowing costs.
+HOSTB: And here, that same ABC wrap says Australia's hot inflation report weighed on sentiment last week. We heard inflation hit four point nine per cent.
+HOSTA: Last we heard, markets expected the Reserve Bank to hold when it meets on the seventh and eighth of December.
+HOSTB: But hot inflation plus a US hike would make any hold harder to defend. That's the tension to watch if you have a mortgage or plan to rent.
+HOSTB: Mining next. Copper jumped three point three per cent to about twelve thousand, two hundred and seventy-six US dollars a tonne. That's its biggest daily gain since February.
+HOSTA: It had fallen fourteen per cent during November. The lift came after China's State Council said state-backed investors should play a bigger role in steadying its stock market.
+HOSTB: And iron ore is steady at about ninety dollars seventy a tonne, though China's hot metal output fell to an eight-month low.
+HOSTA: Why does that matter? Because China's appetite for metal feeds straight into Australian miners, which carry a big chunk of the A S X.
+HOSTB: And that's your super again, plus the tax the government collects from them.
+HOSTB: Oil now. Brent crude slipped one point two per cent to about ninety-five US dollars a barrel.
+HOSTA: But the Wall Street Journal says ongoing attacks on shipping in the Strait of Hormuz are keeping a risk premium in prices.
+HOSTB: Meaning it's a little cheaper than Friday, but nobody's calling the all clear. [confirmation-en]
+HOSTA: Traders are still weighing a possible global supply surplus against the risk of ships being hit.
+HOSTA: For you, that means petrol and freight prices won't drop much soon.
+HOSTB: Now something wild in tech. Rumours are spreading that AI labs have broken the maths protecting some online encryption.
+HOSTA: Wait, really? [surprise-ah]
+HOSTB: According to CoinDesk, none of it is confirmed. No one has shown AI breaking those systems. A twenty-one member group of top cryptographers has formed to review any claims.
+HOSTA: Coinbase said on Saturday it found no evidence of a practical threat. And Bitcoin uses a different kind of signature from the one in the rumours.
+HOSTB: So it's mostly noise for now, but the experts are taking it seriously enough to organise. [dissatisfaction-hnn]
+HOSTA: Computer scientist Scott Aaronson even hinted at a theoretical advance, but said it poses no danger to systems in use today.
+HOSTA: For you, it matters because banking, your phone and crypto all rest on this maths. Worth watching, not worth panicking over.
+HOSTB: One more from tech. The US Federal Communications Commission, led by Brendan Carr, has approved SpaceX launching up to one million satellites.
+HOSTA: One million. [laughter] The idea is orbiting data centres running on solar power to support AI.
+HOSTB: Amazon's Kuiper, Viasat and the American Astronomical Society all filed to block it, citing collision risk and debris.
+HOSTA: SpaceX says it will launch at lower altitudes first and add debris measures.
+HOSTB: For you, it shows how far the AI build-out is reaching. Power and chips are the bottleneck, so now people want to put computers in space.
+HOSTA: One to watch. The Reserve Bank board meets on the seventh and eighth of December, and every price move this week will shape what traders expect.
+HOSTB: And on Wall Street, the question is whether Friday's bounce holds into a new month.
+HOSTA: That's your Monday, Pearce.
+HOSTB: See you tomorrow morning.
