@@ -1,5 +1,148 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "Wall Street's AI stocks rebound, but November is still on track to be the worst since 2008",
+  "lede": "Beaten-down AI stocks bounced hard in a short Friday session on Wall Street, pointing the ASX higher this morning. The S&P 500 and Nasdaq are still heading for their worst November since 2008, with traders pricing a US rate hike in December.",
+  "markets": [
+   {
+    "name": "ASX 200 (Fri close)",
+    "value": "8,834",
+    "move": "+0.8%"
+   },
+   {
+    "name": "ASX 200 futures",
+    "value": "8,884",
+    "move": "+0.5%"
+   },
+   {
+    "name": "S&P 500 (Fri)",
+    "value": "",
+    "move": "+1.6%"
+   },
+   {
+    "name": "Nasdaq (Fri)",
+    "value": "",
+    "move": "+2.3%"
+   },
+   {
+    "name": "AUD/USD",
+    "value": "66.45 US cents",
+    "move": "flat"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "US$59,967",
+    "move": "+0.4%"
+   },
+   {
+    "name": "Gold",
+    "value": "US$3,651/oz",
+    "move": "+2.4%"
+   },
+   {
+    "name": "Brent crude",
+    "value": "US$95.44",
+    "move": "-1.2%"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Markets",
+    "headline": "AI stocks rebound on Wall Street, but November is still set to be the worst since 2008",
+    "summary": "Bargain hunters bought beaten-down AI-related stocks in a shortened post-Thanksgiving session on Friday, ABC reports. The S&P 500 rose 1.6% and the Nasdaq 2.3%. Despite the bounce, both indexes are on track for their worst November since 2008. Morgan Stanley's Andrew Slimmon said forced selling by fast-money traders out of tech could keep the rebound going, though that is one analyst's view. Wall Street has been unsettled by possible tougher AI regulation after the Democrats' midterm win.",
+    "why": "Super and index funds hold large amounts of these tech stocks, so a bad month shows up directly in your balance.",
+    "sources": [
+     {
+      "title": "ABC News markets live",
+      "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+     },
+     {
+      "title": "Capital Brief",
+      "url": "https://www.capitalbrief.com/briefing/australian-shares-to-open-higher-following-wall-sts-post-thanksgiving-rally-16ef1fb9-2cc7-48b8-99d8-fa7beb85a39d/"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "Traders price a US rate hike in December as hot inflation weighs on Australia",
+    "summary": "Traders are almost fully pricing in a Federal Reserve rate hike in December, ABC reports. The same wrap says a hot Australian inflation report weighed on local sentiment last week; the ASX 200 rose 2.8% over the week and closed Friday at 8,834. The Reserve Bank board meets on 7 and 8 December, and markets had expected it to hold.",
+    "why": "Higher US rates tend to lift global borrowing costs and can push on the Australian dollar, which matters for mortgages, rent and the price of imports.",
+    "sources": [
+     {
+      "title": "ABC News markets live",
+      "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "Copper posts biggest daily gain since February after China moves to steady its stocks",
+    "summary": "Copper rose 3.3% to US$12,276 a tonne, its biggest percentage gain since February, after falling 14% in November. China's State Council called for a bigger role for state-backed investors in steadying its stock market, which sent Chinese shares sharply higher. Iron ore was flat at about US$90.70 a tonne, though China's hot metal output fell to an eight-month low.",
+    "why": "Miners make up a big part of the ASX 200, so China's appetite for metals flows into your super and into tax revenue.",
+    "sources": [
+     {
+      "title": "ABC News markets live",
+      "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Oil eases but Hormuz shipping attacks keep a risk premium in prices",
+    "summary": "Brent crude fell 1.2% to US$95.44 a barrel, and WTI fell 0.7% to US$83.08. The Wall Street Journal reports that continuing attacks on shipping in the Strait of Hormuz are keeping some risk premium in prices, limiting the downside from expectations of a global supply surplus.",
+    "why": "Petrol and freight costs are unlikely to fall much while shipping risks persist.",
+    "sources": [
+     {
+      "title": "ABC News markets live",
+      "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+     },
+     {
+      "title": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-traders-weigh-supply-outlook-shipping-risks-7225885e"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "Rumours that AI could break encryption spread, but nothing is confirmed",
+    "summary": "CoinDesk reports online speculation that AI labs have found ways to break widely used encryption. No one has shown AI breaking RSA or the signature schemes protecting major blockchains. A 21-member group of cryptographers, including Stanford's Dan Boneh, has formed to review such claims. Coinbase said on 28 November it found no evidence of an immediate practical threat. Computer scientist Scott Aaronson hinted at a coming theoretical advance but said it would not endanger deployed systems. Bitcoin uses different signatures from RSA.",
+    "why": "Banking, your phone and crypto all rely on this maths, so it is worth watching but not worth panicking over.",
+    "sources": [
+     {
+      "title": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "US regulator approves SpaceX plan for up to one million data-centre satellites",
+    "summary": "The US Federal Communications Commission, chaired by Brendan Carr, approved SpaceX's application to launch up to one million solar-powered satellites to form orbital data centres, saying it supports US AI efforts. SpaceX said it would deploy at lower altitudes first and adopt debris-mitigation measures. Amazon's Kuiper, Viasat and the American Astronomical Society had petitioned to deny it, citing collision and debris risks.",
+    "why": "It shows how hard the AI build-out is pushing on power and chips, to the point of looking at computing in space.",
+    "sources": [
+     {
+      "title": "Victoria Advocate",
+      "url": "https://victoriaadvocate.com/2026/11/28/spacex-gets-approval-for-1-million-data-center-satellites/"
+     },
+     {
+      "title": "investingLive",
+      "url": "https://investinglive.com/news/trump-we-don-t-need-a-deal-with-iran/"
+     }
+    ]
+   }
+  ],
+  "watch": "The Reserve Bank board meets on 7 and 8 December. Markets had expected a hold, but hot inflation and a possible US hike keep the decision in play for borrowers.",
+  "seconds": 280,
+  "words": 788,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-11-30.mp3",
+  "bytes": 2281680
+ },
+ {
   "date": "2026-11-29",
   "title": "Victorian Labor thrown out after 12 years as the Coalition wins a majority",
   "lede": "Victoria's Coalition has won majority government, ending twelve years of Labor, with One Nation surging past 20% of the vote. Wall Street also had its best week in more than a year, though oil and war risks remain.",
