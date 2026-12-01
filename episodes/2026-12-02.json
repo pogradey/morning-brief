@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-02",
+ "title": "GDP day: AI spending props up growth as RBA says it has 'the guts' to hike again",
+ "lede": "Australia's September-quarter GDP figures land today, with economists expecting solid growth driven by AI-related investment. RBA governor Michele Bullock signalled more rate rises are possible while a recession risk builds for 2027.",
+ "markets": [
+  {
+   "name": "ASX 200 (Tue close)",
+   "value": "8,998",
+   "move": "+0.8%"
+  },
+  {
+   "name": "S&P 500 (Tue)",
+   "value": "midday",
+   "move": "+0.7%"
+  },
+  {
+   "name": "AUD/USD",
+   "value": "66.3 US cents",
+   "move": "+0.3%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "US$94.8",
+   "move": "+4.3%"
+  },
+  {
+   "name": "Gold",
+   "value": "US$3,658/oz",
+   "move": "-0.2%"
+  },
+  {
+   "name": "US 10-yr yield",
+   "value": "5.05%",
+   "move": "from 4.93%"
+  },
+  {
+   "name": "Nasdaq (Tue)",
+   "value": "midday",
+   "move": "+1.0%"
+  }
+ ],
+ "stories": [
+  {
+   "tag": "Markets",
+   "headline": "US bond yields jump to 5.05% as Fed hike bets build",
+   "summary": "Wall Street's AI rebound continued on Tuesday, with the S&P 500 up about 0.7% and the Nasdaq about 1%, extending a first three-day winning run since before Halloween. But stronger US factory and job-openings data and a jump in oil pushed the 10-year Treasury yield to 5.05% from 4.93%, and much of Wall Street now expects the Federal Reserve to resume rate hikes at its meeting next week. At home the ASX 200 closed 0.8% higher at 8,998, led by energy stocks, with Woodside up about 4%. The S&P 500 is still about 5.4% below its October record.",
+   "why": "Higher US yields tend to weigh on share prices and push up global borrowing costs, which feeds into your super and index funds.",
+   "sources": [
+    {
+     "title": "AP via SMH",
+     "url": "https://www.smh.com.au/business/markets/asx-set-to-dip-wall-street-s-ai-rebound-continues-oil-prices-jump-20261202-p61iza.html"
+    },
+    {
+     "title": "Market Index",
+     "url": "https://www.marketindex.com.au/news/evening-wrap-asx-200-rises-as-property-and-energy-stocks-rally-woodside"
+    }
+   ]
+  },
+  {
+   "tag": "Economy",
+   "headline": "AI investment boom expected to lift Australian GDP, but recession risk looms",
+   "summary": "Economists expect the September-quarter national accounts, out today, to show growth of 0.5% to 0.6%, taking annual growth to about 2.3%. Westpac points to a business investment surge, possibly 7.8% in the quarter, centred on data centres, renewables and AI infrastructure, offsetting a hit of about 0.9 points from weaker exports. AMP chief economist Shane Oliver warns the full effect of the RBA's five hikes in 2026, which lifted the cash rate from 3.60% to 4.85%, has yet to be felt, and sees a recession risk by mid-2027.",
+   "why": "Strong growth makes further rate rises more likely, which keeps mortgage and rent pressure on, while a 2027 downturn would hit graduate hiring.",
+   "sources": [
+    {
+     "title": "News.com.au / NewsWire",
+     "url": "https://www.news24.com.au/latest/australian-economy-set-to-grow-on-ai-boom-as-economists-warn-recession-risks-loom/news-story/93006f6d4eff546bf23e98202e81fdd8"
+    }
+   ]
+  },
+  {
+   "tag": "Economy",
+   "headline": "Bullock: RBA has 'the guts' to go higher; jobless rate may need to pass 5%",
+   "summary": "RBA governor Michele Bullock said inflation, which rose to 4.9% in the year to October, is still 'uncomfortably high, higher than many were expecting', and that her greatest fear is Australians doubting the bank's resolve. She said unemployment may have to rise above 5% and that there is no sign yet of activity 'falling off a cliff'. She said government spending cuts and project delays could help, but warned that randomly cutting an amount of spending would not necessarily achieve the goal. The RBA board next meets on 7 and 8 December.",
+   "why": "A higher jobless rate is part of the RBA's plan, so job security and rates both matter for your next few years.",
+   "sources": [
+    {
+     "title": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation"
+    },
+    {
+     "title": "AAP",
+     "url": "https://aapnews.aap.com.au/news/governor-adamant-rba-has-guts-to-bring-inflation-down"
+    }
+   ]
+  },
+  {
+   "tag": "Economy",
+   "headline": "AMP: house prices to fall at least 15% by mid-2027",
+   "summary": "News.com.au reports that house prices have fallen 8.5% from their March peak to November, the steepest and deepest fall in four decades. AMP now forecasts a drop of at least 15% by the middle of 2027, citing higher rates, the removal of property tax concessions, poor confidence, weak affordability and rising risk of distressed selling. Oliver estimates each 10% fall in house prices cuts consumer spending by about 0.8% in six months. This is a forecast, not an outcome.",
+   "why": "Falling prices could help first home buyers saving a deposit, but a weaker property market also slows jobs and the wider economy.",
+   "sources": [
+    {
+     "title": "News.com.au / NewsWire",
+     "url": "https://www.news24.com.au/latest/australian-economy-set-to-grow-on-ai-boom-as-economists-warn-recession-risks-loom/news-story/93006f6d4eff546bf23e98202e81fdd8"
+    }
+   ]
+  },
+  {
+   "tag": "AI",
+   "headline": "Anthropic says AI found a theoretical way to attack post-quantum encryption",
+   "summary": "Anthropic published four papers on lattice cryptography on Monday. The main result is an algorithm that, in theory, solves some of the maths problems behind two post-quantum encryption standards, found using unreleased Claude models. Anthropic and independent cryptographers say it has no practical consequences for today's security systems, but the company called it a limited signal that weaknesses in structured lattices could be found in future.",
+   "why": "It shows how quickly AI is advancing at hard maths and security work, which will shape tech careers and how data is protected.",
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598"
+    },
+    {
+     "title": "Euronews",
+     "url": "https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-encryption"
+    }
+   ]
+  },
+  {
+   "tag": "Tech",
+   "headline": "Nvidia's Jensen Huang tells Congress he did not compromise national security",
+   "summary": "Huang gave closed-door testimony to the House Foreign Affairs and China Select Committees on Tuesday. In prepared remarks he said he never believed Alice Huang, a former executive at Megaspeed, was a Chinese intelligence asset or spy, and that as far as he knows her company did not divert Nvidia chips to China. He admitted 'serious mistakes' in his personal life. NPR describes it as the first act of an expected prolonged inquiry, with a public Senate hearing due Thursday. Nvidia shares rose about 2.9%.",
+   "why": "Nvidia is a large holding in most super and index funds, and chip export rules shape the AI tools you use.",
+   "sources": [
+    {
+     "title": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+    },
+    {
+     "title": "NPR",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+    },
+    {
+     "title": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers"
+    }
+   ]
+  },
+  {
+   "tag": "Health",
+   "headline": "GLP-1 drugs linked to lower breast cancer recurrence in observational study",
+   "summary": "A New York University Langone Health study in JACC: CardioOncology, published 30 November, found breast cancer survivors with obesity who took GLP-1 drugs had a 27% lower risk of recurrence and a 23% lower risk of death than those who did not, with no increase in bone fractures. It is an observational analysis, so it shows an association rather than proof, and the researchers say clinical trials are needed.",
+   "why": "GLP-1 drugs are widely used in Australia, but nobody should change treatment on one study. Talk to a doctor first.",
+   "sources": [
+    {
+     "title": "Yahoo Health",
+     "url": "https://health.yahoo.com/conditions/cancer/breast-cancer/articles/study-finds-surprising-between-weight-205835809.html"
+    }
+   ]
+  },
+  {
+   "tag": "World",
+   "headline": "Trump says US no longer seeking Iran deal; oil jumps about 5%",
+   "summary": "President Donald Trump said on Tuesday 'we're not looking for an agreement in any way, shape, or form' with Iran. Brent crude settled around US$94.79, up about 4.8%, undoing November's hopes of a Hormuz settlement, according to Yahoo Finance. Separately, CNBC reports Iran-backed Houthis fired cruise missiles toward Riyadh. Brent has ranged roughly US$72 to US$114 since the US and Israel attacked Iran in February.",
+   "why": "Oil prices flow quickly into petrol and then inflation, which keeps the RBA hawkish.",
+   "sources": [
+    {
+     "title": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/oil-price-surges-5-trump-191702155.html"
+    },
+    {
+     "title": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
+    }
+   ]
+  }
+ ],
+ "watch": "Australia's September-quarter GDP figures are released today. Then the RBA board meets on 7 and 8 December, where a strong number would make another hike harder to rule out."
+}
