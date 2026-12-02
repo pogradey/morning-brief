@@ -1,5 +1,171 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "Australian growth slows to 0.3%, taking a December RBA hike off the table",
+  "lede": "Australia's economy grew just 0.3% in the September quarter, well short of the 0.5% to 0.6% economists expected, which economists say makes a rate rise next week unlikely. Meanwhile Warren Buffett has died, Santos has a new 13% shareholder and Nvidia's chief is back before Congress.",
+  "markets": [
+   {
+    "name": "ASX 200 (Wed close)",
+    "value": "9,066",
+    "move": "+0.8%"
+   },
+   {
+    "name": "S&P 500 (Wed)",
+    "move": "+0.8%",
+    "value": "up"
+   },
+   {
+    "name": "Nasdaq (Wed)",
+    "value": "down",
+    "move": "-0.4%"
+   },
+   {
+    "name": "AUD/USD",
+    "value": "66.4c",
+    "move": "+0.3%"
+   },
+   {
+    "name": "Brent crude",
+    "value": "US$95.7",
+    "move": "+1.0%"
+   },
+   {
+    "name": "Gold",
+    "value": "US$3,662",
+    "move": "+1.5%"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "US$59,500",
+    "move": "flat"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Economy",
+    "headline": "GDP grows 0.3% in September quarter, well below forecasts",
+    "summary": "The ABS says GDP rose 0.3% in the September quarter and 1.9% over the year, below the 0.5% to 0.6% economists expected. GDP per person was flat. Private business investment rose 6.6%, driven by data centres and energy, but a large share of that equipment is imported, which cuts its contribution to growth. Household spending was subdued: essentials rose 0.9% while discretionary spending fell 0.1%. VanEck's Russel Chesler said a rate rise next week is now 'off the menu'; Betashares' David Bassanese said a hot December-quarter CPI could bring a hike in February. The cash rate is 4.85% after five hikes this year.",
+    "why": "A weaker economy lowers the odds of more rate rises, which matters for rent, loans and job prospects, though economists say the full effect of the hikes is still to come.",
+    "sources": [
+     {
+      "title": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724"
+     },
+     {
+      "title": "news.com.au",
+      "url": "https://www.news.com.au/finance/economy/australian-economy/slowing-gdp-growth-lifts-australian-economy-before-full-impact-of-rate-hikes-hits/news-story/a5b2c333489d4a0b05ce4206791d5c94"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "MidOcean buys 13% of Santos for about A$4.4 billion",
+    "summary": "US- and Saudi-backed LNG investor MidOcean Energy said it bought a 13.05% stake in Santos for about A$4.4 billion, making it the company's largest shareholder and raising questions about its takeover intentions. Reuters reports the offer was heavily oversubscribed and that the stake level does not need regulatory approval. Santos shares jumped about 12% on the ASX, helping energy stocks lead a 0.8% gain for the ASX 200, which closed at 9,066.",
+    "why": "If you hold an ASX index fund or super, Santos is part of it, and a possible takeover would move one of the country's biggest energy companies.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/energy/lng-investor-midocean-acquires-1305-stake-santos-29-billion-2026-12-01/"
+     },
+     {
+      "title": "Daily Voice of Asia (ASX close)",
+      "url": "https://www.dailyvoa.com/business/asx-200-closes-08-higher-as-energy-stocks-surge-on-oil-prices"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "Warren Buffett dies at 96",
+    "summary": "Berkshire Hathaway announced that Warren Buffett died on Tuesday in Omaha at the age of 96. He retired as chairman earlier this year, handing the chief executive role to Greg Abel. Berkshire shares were little changed as investors paid tribute. Under his plan, his remaining Berkshire shares are to be distributed among four family foundations by the end of 2034.",
+    "why": "Buffett's 'keep it cheap and simple' approach to investing shaped how many young investors think about index funds and long-term returns.",
+    "sources": [
+     {
+      "title": "NPR",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6060846/investor-warren-buffett-dies-at-96"
+     },
+     {
+      "title": "Time",
+      "url": "https://time.com/article/2026/12/02/warren-buffett-dies/"
+     },
+     {
+      "title": "Capital Brief",
+      "url": "https://www.capitalbrief.com/briefing/australian-shares-to-open-higher-as-ai-rally-stalls-on-wall-st-33daae1b-ba81-48bd-a62b-18f63d641e6c/"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "Nvidia chief faces Senate after House committee says he admitted chip diversion",
+    "summary": "The House Foreign Affairs Committee says Nvidia chief executive Jensen Huang acknowledged in a closed interview that Nvidia chips were smuggled into China. Lawmakers said they remained unconvinced by his explanations about an alleged Chinese spy, according to Reuters as reported by Capital Brief. Nvidia says tighter export controls and recent executive changes will not derail growth. Huang appears before the Senate Banking Committee on Thursday US time. Nvidia fell about 2.5% and the Philadelphia chip index fell 1.8%, pulling the Nasdaq down about 0.4% while the S&P 500 gained 0.8%.",
+    "why": "Chip export rules and Nvidia's share price feed straight into AI stocks that make up a large share of index funds and super.",
+    "sources": [
+     {
+      "title": "Capital Brief",
+      "url": "https://www.capitalbrief.com/briefing/australian-shares-to-open-higher-as-ai-rally-stalls-on-wall-st-33daae1b-ba81-48bd-a62b-18f63d641e6c/"
+     },
+     {
+      "title": "Malay Mail",
+      "url": "https://www.malaymail.com/amp/news/money/2026/12/02/nvidias-comeback-lifts-wall-street-as-jensen-huang-faces-us-congress/245581"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Claude models can now run inside customers' own data centres via AWS",
+    "summary": "AWS and Anthropic announced that Claude models will run on-premises in AWS AI Factories through Amazon Bedrock, with inference inside the customer's own data centre for the first time. Akbank, Forlex and Petrobras are among those looking to use it. They also launched Claude Managed Agents for Amazon Bedrock, available now in preview. The announcement was made at AWS re:Invent. Disclosure: Anthropic is the company behind the AI that helps produce this brief.",
+    "why": "It opens frontier AI to banks, law firms and governments that cannot send data outside their own walls, which is where many graduate jobs will be.",
+    "sources": [
+     {
+      "title": "Amazon News",
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "Labor MPs call for bolder action after Victorian election loss",
+    "summary": "Guardian Australia reports that several federal Labor MPs want the Albanese government to take bolder action, including a tax on gas or resource exports, after the party's heavy loss in the Victorian election. The prime minister called the result 'very tough' but said it was predominantly a referendum on the state government after 12 years. Opposition Leader Angus Taylor described Labor as being in a 'civil war', according to the Sydney Morning Herald. The government passed its gas reservation scheme on the last sitting day of 2026.",
+    "why": "It points to the tax and cost-of-living debate that will shape policy on resources, housing and big business in 2027.",
+    "sources": [
+     {
+      "title": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/a-gas-tax-is-something-i-really-support-cracks-appear-in-federal-labor-as-mps-call-for-bold-action-from-albanese"
+     },
+     {
+      "title": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/civil-war-taylor-seizes-on-labor-divisions-as-chalmers-doubles-down-on-election-result-20261203-p61jee.html"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Trump says US no longer seeks Iran deal; oil near US$96",
+    "summary": "President Donald Trump said on Tuesday the US no longer needs an agreement with Iran and that its naval blockade will continue 'as long as we need', according to CBS News. Tanker attacks near the Strait of Hormuz are keeping oil elevated: Brent was about US$95.7 a barrel, and WTI about US$87.4, per Capital Brief. The US 10-year Treasury yield closed above 5% on Tuesday as traders bet on a Fed rate rise.",
+    "why": "Higher oil flows into petrol prices, and higher US yields tend to weigh on share prices, including those in your super.",
+    "sources": [
+     {
+      "title": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+     },
+     {
+      "title": "24/7 Wall St",
+      "url": "https://247wallst.com/investing/2026/12/02/the-10-year-treasury-yield-is-back-above-5-and-thats-a-warning-sign-for-stocks/"
+     }
+    ]
+   }
+  ],
+  "watch": "US jobs figures on Friday (US time), then the Reserve Bank's decision on Tuesday 8 December and the Fed meeting on 9 December. After today's weak GDP, a December RBA hike looks unlikely.",
+  "seconds": 277,
+  "words": 780,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-03.mp3",
+  "bytes": 2287320
+ },
+ {
   "date": "2026-12-02",
   "title": "GDP day: AI spending props up growth as RBA says it has 'the guts' to hike again",
   "lede": "Australia's September-quarter GDP figures land today, with economists expecting solid growth driven by AI-related investment. RBA governor Michele Bullock signalled more rate rises are possible while a recession risk builds for 2027.",
