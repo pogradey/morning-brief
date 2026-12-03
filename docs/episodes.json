@@ -1,5 +1,154 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "Chalmers warns of substantial budget cuts as tax take falls",
+  "lede": "Treasurer Jim Chalmers says his mid-year update will include substantial cuts as weaker growth cuts the income tax take. Meanwhile the ASX rallied for a sixth day and tech giants urged an urgent move to stronger encryption.",
+  "markets": [
+   {
+    "name": "ASX 200",
+    "value": "9,122",
+    "move": "+0.6%"
+   },
+   {
+    "name": "S&P 500",
+    "value": "—",
+    "move": "+0.1%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "—",
+    "move": "+0.3%"
+   },
+   {
+    "name": "Dow",
+    "value": "—",
+    "move": "-0.2%"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "below US$60,000",
+    "move": "2-year low"
+   },
+   {
+    "name": "US 10-year yield",
+    "value": "above 5%",
+    "move": ""
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Economy",
+    "headline": "Chalmers warns of substantial cuts in mid-year budget update",
+    "summary": "Treasurer Jim Chalmers has signalled his Mid-Year Economic and Fiscal Outlook will include substantial cuts in at least half a dozen areas, the ABC reports, as a weaker economy and lower income tax collections add pressure. The Australian reports that deficits will blow out by about $14bn over four years amid rising unemployment from business cost-cutting. Those are media reports; official figures are not yet released. The warning follows Wednesday's weak September-quarter GDP growth of 0.3%.",
+    "why": "Cuts can hit services, and a slowing economy with rising unemployment makes it harder for graduates to land first jobs.",
+    "sources": [
+     {
+      "title": "Crikey Worm (citing ABC and The Australian)",
+      "url": "https://www.crikey.com.au/2026/12/04/jim-chalmers-myefo-cuts-tax-take-albanese-future-bondi-anniversary/"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "ASX 200 rises for a sixth straight session as RBA hold looks near-certain",
+    "summary": "The S&P/ASX 200 rose 0.6% to 9,121.60 on Thursday, its longest winning run since May 2025 and a gain of nearly 5% over the stretch. Miners gained 2.1% and financials 1.4%, while healthcare fell 3.9% as CSL dropped more than 8%. Swaps price a 99.7% chance the Reserve Bank holds rates on 8 December, Business Recorder reports.",
+    "why": "A hold means no new pressure on mortgages or rent from the RBA next week, though inflation data could change that.",
+    "sources": [
+     {
+      "title": "Business Recorder",
+      "url": "https://www.investify.pk/news/100000163720/australian-stocks-hit-3-week-high-miners-banks-power-longest-winning-run-since-may-2025"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "Reports of a Labor split after the Victorian election loss",
+    "summary": "The Herald Sun reports Treasurer Jim Chalmers and Prime Minister Anthony Albanese are split over how to respond to Labor's Victorian election defeat, with MPs pressing the panic button. Crikey separately notes continuing speculation about Albanese's future. Neither claim is confirmed on the record in the sources reviewed.",
+    "why": "Leadership turmoil can shift tax and budget policy ahead of the next election.",
+    "sources": [
+     {
+      "title": "Herald Sun",
+      "url": "https://www.heraldsun.com.au/news/victoria/treasurer-jim-chalmers-splits-with-prime-minister-anthony-albanese-over-victorian-election-debacle/news-story/a388b3e46320c21cc700efd2921aadae"
+     },
+     {
+      "title": "Crikey",
+      "url": "https://www.crikey.com.au/2026/12/04/jim-chalmers-myefo-cuts-tax-take-albanese-future-bondi-anniversary/"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Tech giants and the NSA urge urgent move to post-quantum encryption",
+    "summary": "OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare issued a rare joint statement urging organisations to adopt post-quantum cryptography as soon as possible. It follows an NSA warning and Anthropic's disclosure on Monday of a finding that Anthropic and outside cryptographers say has little practical impact today. Some cryptographers think officials may know of further undisclosed discoveries. Cybersecurity shares rose, Reuters says, and Bitcoin fell to a two-year low. Anthropic makes the AI that helps write this brief.",
+    "why": "Banks, apps and governments will need to upgrade the locks protecting your data over the coming years.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+     },
+     {
+      "title": "AP News",
+      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
+     },
+     {
+      "title": "NBC News",
+      "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "Nvidia's Jensen Huang grilled by senators over chips reaching China",
+    "summary": "Nvidia chief executive Jensen Huang faced a public Senate Banking Committee hearing on Thursday over chips reaching China, with senators asking tough questions, the Associated Press reports. Nvidia shares swung through the session. The S&P 500 finished up 0.1%, the Nasdaq up 0.3% and the Dow down 0.2%.",
+    "why": "One company now moves a large share of index funds, including many in Australian super.",
+    "sources": [
+     {
+      "title": "AP via 1News",
+      "url": "https://www.1news.co.nz/2026/12/04/bitcoin-tumbles-to-2-year-low-as-wall-st-zigzags-with-nvidias-stock/"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "US NIH plan would push more research out as preprints",
+    "summary": "Politico reports the Trump administration's NIH leadership wants more medical research published openly as preprints, before peer review, in a bid for 'maximum transparency'. Supporters say it speeds science and widens access in poorer countries; critics worry about weak studies spreading.",
+    "why": "When you see a health headline, check whether the study has been peer reviewed.",
+    "sources": [
+     {
+      "title": "Politico",
+      "url": "https://www.politico.com/news/2026/12/03/nih-bhattacharya-research-preprint-journals-peer-review-01191541"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Iran threatens regionwide retaliation as Gulf shipping attacks continue",
+    "summary": "Iran has threatened to retaliate across the region if its energy sites are hit, CNBC reports. Attacks on shipping near the Strait of Hormuz continue and oil rose for a third day on supply worries.",
+    "why": "Oil feeds straight into Australian petrol prices.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+     },
+     {
+      "title": "IndustryWeek",
+      "url": "https://www.industryweek.com/supply-chain/news/55388479/strait-of-hormuz-watch-weekly-snapshot-of-energy-disruptions-and-maritime-conditions"
+     }
+    ]
+   }
+  ],
+  "watch": "US jobs figures land tonight Australian time, then the Reserve Bank decides on Tuesday 8 December. A hot jobs number could keep the Fed hawkish and ripple into Australian markets.",
+  "seconds": 295,
+  "words": 779,
+  "engine": "kokoro",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-04.mp3",
+  "bytes": 2278008
+ },
+ {
   "date": "2026-12-03",
   "title": "Australian growth slows to 0.3%, taking a December RBA hike off the table",
   "lede": "Australia's economy grew just 0.3% in the September quarter, well short of the 0.5% to 0.6% economists expected, which economists say makes a rate rise next week unlikely. Meanwhile Warren Buffett has died, Santos has a new 13% shareholder and Nvidia's chief is back before Congress.",
