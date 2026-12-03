@@ -1,0 +1,42 @@
+HOSTA: Good morning Pearce. It's Friday the fourth of December.
+HOSTB: And the big one is the budget. [surprise-oh] The Treasurer is warning of substantial cuts, with less tax coming in.
+HOSTA: Money first. The A S X two hundred rose point six per cent on Thursday to nine thousand one hundred twenty-two. That's six wins in a row, the longest run since May last year.
+HOSTB: Miners and banks led it. But C S L dropped more than eight per cent, which dragged healthcare down almost four.
+HOSTA: On Wall Street, the S and P five hundred edged up point one per cent and the Nasdaq added point three. The Dow slipped point two.
+HOSTB: The Aussie dollar is around sixty-six cents. And Bitcoin fell to a two-year low, just under sixty thousand US dollars.
+HOSTA: Crypto took the hit as nerves about AI and security spread. More on that in a minute.
+HOSTB: Oh, and the US ten-year bond yield is still holding above five per cent, according to 24/7 Wall St. That's a headwind for shares, including the ones in your super.
+HOSTA: Now that budget story. Jim Chalmers, the Treasurer, says his mid-year update will include substantial cuts in at least half a dozen areas, according to the ABC.
+HOSTB: Why? [question-en] Because the economy is weaker, and the income tax take is dropping.
+HOSTA: The Australian reports deficits will blow out by about fourteen billion dollars over four years. That's their number, and the official figures aren't out yet.
+HOSTB: That matters to you, because cuts can hit services, and a weaker budget limits help if the economy slides.
+HOSTA: It also follows Wednesday's growth figure of just point three per cent. A slower economy means less tax from wages and company profits.
+HOSTB: And if unemployment rises, as The Australian says, that's the one that touches a first job. [sigh] Not great timing for graduates.
+HOSTA: Which links to rates. Swaps traders put the chance of the Reserve Bank holding on Tuesday at ninety-nine point seven per cent, reported Business Recorder.
+HOSTB: So a pause is basically priced in. The cash rate stays at four point eight five per cent.
+HOSTA: Staying with politics. The Herald Sun reports Labor is split after the Victorian election loss, with Chalmers and Anthony Albanese, the prime minister, said to differ on how to respond.
+HOSTB: [dissatisfaction-hnn] That's one paper's version of events. Neither has confirmed a rift on the record in what I've seen.
+HOSTA: Fair. The Crikey newsletter also says speculation about Albanese's future continues. Speculation, not a fact.
+HOSTB: Tech now, and this one is big. OpenAI, Anthropic, Google, Microsoft, Apple and Amazon all signed a rare joint statement.
+HOSTA: They're urging every organisation to switch to newer encryption, called post-quantum cryptography, as soon as possible. The U S National Security Agency made a similar call.
+HOSTB: [surprise-ah] Wait, so is my bank login about to break?
+HOSTA: Not today. Anthropic and outside experts say its own finding has little practical impact. But some cryptographers think officials know more than they've said.
+HOSTB: And Reuters says cybersecurity shares rose. The money is already moving.
+HOSTA: The idea is simple. Future computers, and maybe AI, could crack today's locks. So banks, apps and governments need to fit new locks before that happens.
+HOSTB: [confirmation-en] And that takes years, which is why they want to start now.
+HOSTA: A disclosure, again: Anthropic makes the AI that helps write this brief.
+HOSTB: Related, Nvidia's boss, Jensen Huang, faced a public Senate Banking Committee hearing over chips reaching China.
+HOSTA: The Associated Press says he faced tough questions from senators. Nvidia's shares swung up and down through the day.
+HOSTB: If you're investing in tech through an index fund, that single company moves a lot of your money.
+HOSTA: Health next. Politico reports the head of the U S National Institutes of Health wants more research published openly as preprints, before peer review.
+HOSTB: Supporters say it speeds up science and opens it to poorer countries. Critics worry about weak studies getting out.
+HOSTA: So when you see a health headline, check whether it's been peer reviewed. That's worth doing already.
+HOSTB: [confirmation-en] Good habit.
+HOSTA: Last one. Iran is warning it will hit back across the region if its energy sites are attacked, according to CNBC.
+HOSTB: And ship attacks near the Strait of Hormuz keep going, with oil rising for a third day.
+HOSTA: That feeds into petrol prices here, so don't expect relief soon.
+HOSTB: Add a weaker budget and a slowing economy, and it's a tough mix for anyone renting or paying off a car.
+HOSTB: One to watch. U S jobs figures land tonight Australian time. Then the Reserve Bank decides on Tuesday.
+HOSTA: A hot jobs number could push the Fed toward another hike, and that would ripple into our markets.
+HOSTB: That's your Friday, Pearce.
+HOSTA: See you tomorrow morning.
