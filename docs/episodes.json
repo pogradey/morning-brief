@@ -1,5 +1,157 @@
 [
  {
+  "date": "2026-12-05",
+  "title": "Tech shares slide as OpenAI revenue worries bite and US jobs shrink",
+  "lede": "Wall Street's Nasdaq fell about 2.4% on AI jitters, while a surprise 6,000 US job loss complicates the Fed. At home, a weaker budget and jobs market frame Tuesday's RBA decision.",
+  "markets": [
+   {
+    "name": "ASX 200",
+    "value": "9,162",
+    "move": "+0.44%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "24,187",
+    "move": "-2.37%"
+   },
+   {
+    "name": "US 10-year yield",
+    "value": "5.02%",
+    "move": "easing"
+   },
+   {
+    "name": "WTI crude",
+    "value": "~$83",
+    "move": "lower"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "below US$50,000",
+    "move": "-8.5%"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Markets",
+    "headline": "Chip stocks drag the Nasdaq down 2.4% on OpenAI and Nvidia worries",
+    "summary": "The Nasdaq Composite closed at 24,187, down 2.37%, led by semiconductor stocks, with the S&P 500 and Dow also lower. A Wall Street Journal report said OpenAI is trailing its internal revenue targets, and Nvidia chief Jensen Huang faced tough questions from US senators; Nvidia is reportedly delaying a regulatory filing. The BBC said this week's calls from AI firms to upgrade encryption have also unsettled investors. Gold rose about 1%, the US 10-year yield eased to about 5.02%, and Bitcoin fell more than 8%.",
+    "why": "Big AI and chip companies make up a large share of global index funds, so a tech sell-off can hit your super and investments even if you never buy them directly.",
+    "sources": [
+     {
+      "title": "JournalArta Markets",
+      "url": "https://journalarta.com/en/2026/12/05/nasdaq-composite-falls-2-37-as-chip-stocks-slide-at-friday-close/"
+     },
+     {
+      "title": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cqgm340l8x41o"
+     },
+     {
+      "title": "Investor's Business Daily",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "US economy unexpectedly loses 6,000 jobs, but unemployment falls to 4%",
+    "summary": "US nonfarm payrolls fell by 6,000 in November against forecasts of roughly +86,000 to +90,000, according to CNBC and FXStreet. The unemployment rate dropped to 4.0% because the labour force shrank, and average hourly earnings rose 0.2% on the month and 3% over the year. Job losses were concentrated in transport and retail. Analysts at RBC and CoinDesk still expect the Federal Reserve to raise rates next week.",
+    "why": "A hiking Fed keeps global borrowing costs and the US dollar elevated, which feeds into Australian rates and share markets.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+     },
+     {
+      "title": "RBC Economics",
+      "url": "https://www.rbc.com/en/economics/us-analysis/us-data-flashes/surprising-november-payroll-decline-wont-deter-the-fed-from-hiking/"
+     },
+     {
+      "title": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "Budget update to carry revenue write-downs as Australian filled jobs fall",
+    "summary": "Prime Minister Anthony Albanese says this month's mid-year budget update will include multibillion-dollar revenue write-downs, and that the government has learned its lesson on cost of living after the Victorian loss, The Nightly reports. Separately, seasonally adjusted filled jobs fell 0.4% to 16.3 million in the September quarter after a 0.9% rise in June, MT Newswires reported. ANZ said the data suggests the next RBA move will be down, though that is the bank's view, not the RBA's. Business groups are urging Treasurer Jim Chalmers to cut spending to avoid rate rises, per the Weekly Times. The RBA decides on Tuesday, with the cash rate at 4.85%.",
+    "why": "A weaker jobs market makes entry-level roles harder to land, but it also raises the odds of relief on loans and rent pressure later.",
+    "sources": [
+     {
+      "title": "The Nightly",
+      "url": "https://thenightly.com.au/politics/australian-cost-of-living-crisis-albanese-claims-budget-update-will-address-economic-pressure-c-23251880"
+     },
+     {
+      "title": "MT Newswires via Yahoo Finance",
+      "url": "https://au.finance.yahoo.com/news/australian-shares-end-higher-woolworths-053610350.html"
+     },
+     {
+      "title": "Weekly Times",
+      "url": "https://www.weeklytimesnow.com.au/news/national/business-warns-jim-chalmers-spending-cuts-needed-to-stop-rate-hikes/news-story/388f2ae65873308afd1613b1b7d12040"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "Woolworths investigates breach of customer database covering about 14 million",
+    "summary": "Woolworths Group said it is investigating unauthorised access to a customer database holding records for about 14 million rewards members and customers, MT Newswires reported. Separately, the Federal Court found the retailer misled shoppers on pricing for 12 products advertised at a discount. Woolworths shares slipped on the news. The company has not yet said what information was accessed.",
+    "why": "If you use Everyday Rewards, change your password and treat unexpected texts or emails about your account as suspect.",
+    "sources": [
+     {
+      "title": "MT Newswires via Yahoo Finance",
+      "url": "https://au.finance.yahoo.com/news/australian-shares-end-higher-woolworths-053610350.html"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "King Charles and tech giants launch voluntary principles for human-centred AI",
+    "summary": "At Buckingham Palace, King Charles hosted executives from Nvidia, OpenAI, Google DeepMind, Anthropic, Microsoft and Amazon to launch shared principles saying AI should serve people, benefits should be shared fairly, and humans should keep responsibility for the highest-stakes decisions. Bloomberg says the guidelines are industry-backed and not designed to shape regulation. Separately, the Financial Times reported that Anthropic and OpenAI systems are vulnerable to Chinese state hackers, according to a Reuters link; the companies' responses were not reviewed. Disclosure: Anthropic makes the AI that helps write this brief.",
+    "why": "Voluntary rules show how seriously AI firms take the risks, and whatever follows will shape the AI tools used in your future jobs.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/"
+     },
+     {
+      "title": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Iran asks Britain to help broker peace as Hormuz tanker attacks continue",
+    "summary": "Iran has asked Britain to help break the deadlock in peace talks with the US, The Telegraph reports. President Donald Trump said this week the US no longer needs a deal and will maintain its blockade, CNBC and CBS reported. Iran claims more tankers have hit sea mines near the Strait of Hormuz. US crude fell about 1.75% on Friday to roughly US$83 a barrel.",
+    "why": "Oil near these levels keeps petrol and freight costs high, which feeds into the inflation figures the RBA watches.",
+    "sources": [
+     {
+      "title": "The Telegraph",
+      "url": "https://www.telegraph.co.uk/world-news/2026/12/04/iran-asks-britain-to-broker-us-peace-deal/"
+     },
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html"
+     },
+     {
+      "title": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+     }
+    ]
+   }
+  ],
+  "watch": "The RBA decides on Tuesday, then the US Federal Reserve announces its rate call on Wednesday Australian time; a weak US jobs report meets an expected hike.",
+  "seconds": 302,
+  "words": 776,
+  "engine": "kokoro",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-05.mp3",
+  "bytes": 2335248
+ },
+ {
   "date": "2026-12-04",
   "title": "Chalmers warns of substantial budget cuts as tax take falls",
   "lede": "Treasurer Jim Chalmers says his mid-year update will include substantial cuts as weaker growth cuts the income tax take. Meanwhile the ASX rallied for a sixth day and tech giants urged an urgent move to stronger encryption.",
