@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-06",
+  "title": "OpenAI and Anthropic flag weaknesses in the maths behind encryption",
+  "lede": "The two AI labs say they independently found weaknesses in existing cryptography and took them to the US government, adding to a rough week for tech and crypto. Next week brings the Reserve Bank and the US Fed.",
+  "markets": [
+    {"name": "ASX 200 (Fri close)", "value": "~9,160", "move": "+0.4%"},
+    {"name": "S&P 500 (Fri close)", "value": "7,297", "move": "-1.5% day, flat on week"},
+    {"name": "Nasdaq (Fri close)", "value": "24,187", "move": "-2.4% day, ~flat on week"},
+    {"name": "AUD/USD", "value": "0.663", "move": "-0.3%"},
+    {"name": "Bitcoin", "value": "~US$50,000", "move": "down sharply on the week"}
+  ],
+  "stories": [
+    {
+      "tag": "AI",
+      "headline": "OpenAI and Anthropic say they found weaknesses in existing cryptography",
+      "summary": "In a joint statement released on 5 December, OpenAI and Anthropic said researchers at each company independently found weaknesses in existing cryptography and brought them to the US government. The labs say the weaknesses are in the underlying mathematics and have always existed. Anthropic published four papers on lattice cryptography on 30 November indicating no immediate real-world threat. The US National Security Agency has urged a fast move to post-quantum cryptography, and Amazon, Google and Microsoft have backed adopting NIST's post-quantum standards. Specific technical details have not been published. Disclosure: Anthropic makes the AI that helps write this brief.",
+      "why": "Expect banks, apps and governments to roll out new encryption over the next few years, mostly invisibly. It is also one reason crypto and tech shares have been jumpy.",
+      "sources": [{"title": "Crypto Briefing", "url": "https://cryptobriefing.com/openai-anthropic-encryption-overhaul-math-flaws/"}, {"title": "StoneX", "url": "https://www.stonex.com/en-gb/news-and-analysis/bitcoin-forecast-quantum-computing-fears-drag-btc-to-50-000/"}]
+    },
+    {
+      "tag": "Markets",
+      "headline": "Tech sell-off wipes out Wall Street's week as OpenAI revenue worries bite",
+      "summary": "The S&P 500 fell 1.5% on Friday to 7,297.07, ending the week almost exactly flat, and the Nasdaq dropped 2.4% to 24,186.78, according to the Associated Press. The Dow lost about 0.8%. A Wall Street Journal report that OpenAI is falling short of its own revenue targets revived fears that AI spending is running ahead of returns, Reuters reported. Nvidia, whose chief executive Jensen Huang faced tough questions from US senators this week, fell sharply. Bitcoin hit a two-year low and traded around US$50,000.",
+      "why": "Index funds and super funds hold large slices of these same tech companies, so AI sentiment moves your balance.",
+      "sources": [{"title": "AP News", "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06"}, {"title": "Reuters", "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"}, {"title": "BBC News", "url": "https://www.bbc.com/news/articles/cqgm340l8x41o"}]
+    },
+    {
+      "tag": "Economy",
+      "headline": "Reserve Bank expected to hold at 4.85% as budget pressure builds",
+      "summary": "The Reserve Bank board meets on Tuesday, and traders put a hold at 4.85% as close to certain, reported earlier this week. Prime Minister Anthony Albanese says this month's mid-year budget update will address cost of living after Labor's heavy loss in the Victorian election, according to The Nightly, and earlier reports point to multibillion-dollar revenue write-downs. Official figures showed filled jobs fell 0.4% in the September quarter, and ANZ says that points to the next rate move being down. That is ANZ's view, not the Reserve Bank's.",
+      "why": "A hold keeps pressure off rents and loans for now, while a weaker jobs market makes entry-level hiring harder.",
+      "sources": [{"title": "The Nightly", "url": "https://thenightly.com.au/politics/australian-cost-of-living-crisis-albanese-claims-budget-update-will-address-economic-pressure-c-23251880"}]
+    },
+    {
+      "tag": "World",
+      "headline": "Trump defends Iran war weeks after Republicans lose Congress",
+      "summary": "Speaking at the Reagan Presidential Library on Friday, President Donald Trump defended the war with Iran, saying he was right to launch it. The speech came weeks after Republicans lost control of both the House and Senate in midterm elections seen as a rebuke of the war, according to the Associated Press. Trump wants about US$1.5 trillion in military spending and has struggled to win Republican support for it. He has not explained how he plans to end the conflict, and the Guardian reports he is standing by the war despite the midterm result.",
+      "why": "The war keeps oil elevated, which feeds petrol prices and the inflation figures the Reserve Bank watches.",
+      "sources": [{"title": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/amp/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum"}, {"title": "The Guardian", "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war"}]
+    },
+    {
+      "tag": "Health",
+      "headline": "Weight-loss drugs linked to lower breast cancer recurrence in early analysis",
+      "summary": "An analysis led by Dr Morgan Grams of NYU Grossman School of Medicine, published in JACC CardioOncology and reported by Reuters, covered more than 350,000 patients who had surgery for early-stage breast cancer between 2015 and 2024, including about 1,800 prescribed a GLP-1 drug soon after surgery. Users had a 26% lower risk of recurrence and a 23% lower risk of death from any cause over roughly 21 months of follow-up, with no extra heart problems or fractures. The results come from simulated trials built on existing records, and the researchers say formal clinical trials are needed.",
+      "why": "A promising lead, not health advice: results from records often shrink once proper trials run.",
+      "sources": [{"title": "Reuters via WTVB", "url": "https://wtvbam.com/2026/12/04/glp-1-weight-loss-drugs-may-delay-breast-cancer-recurrence-analysis-suggests/"}]
+    },
+    {
+      "tag": "Tech",
+      "headline": "King Charles hosts tech chiefs to launch voluntary AI principles",
+      "summary": "King Charles hosted the heads of Nvidia, OpenAI, Anthropic, Google DeepMind, Microsoft and Amazon to launch shared principles for human-centred AI. The framework says AI should serve people and the environment, benefits should be shared fairly and humans should keep responsibility for important decisions. Reuters says the guidelines are voluntary, not law.",
+      "why": "Where humans stay responsible is the line to watch if your future job involves working with AI.",
+      "sources": [{"title": "Reuters", "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/"}, {"title": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails"}]
+    }
+  ],
+  "watch": "The Reserve Bank decision on Tuesday afternoon, then the US Federal Reserve on Wednesday Australian time. A hold here against a possible hike there could move the Aussie dollar."
+}

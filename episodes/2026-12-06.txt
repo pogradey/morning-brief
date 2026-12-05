@@ -1,0 +1,37 @@
+HOSTA: Good morning Pearce. It's Sunday the sixth of December.
+HOSTB: And the big one is encryption. [surprise-oh] OpenAI and Anthropic say they found weaknesses in the maths that protects the internet.
+HOSTA: Money first, and it's the weekly wrap. The A S X two hundred finished Friday around nine thousand one hundred and sixty, near its recent highs.
+HOSTB: On Wall Street, Friday's tech sell-off wiped out the week. The S and P five hundred ended almost exactly where it started, at about seven thousand two hundred ninety-seven.
+HOSTA: The Nasdaq dropped two point four per cent on Friday, but it's still about flat for the week. The Aussie dollar is near sixty-six and a half US cents.
+HOSTB: And Bitcoin is around fifty thousand, down from nearly sixty thousand a week ago. Quantum fears are being blamed, according to StoneX.
+HOSTA: Why the Friday slide? [question-en] A Wall Street Journal report says OpenAI is falling short of its own revenue targets.
+HOSTB: That revived fears that AI spending is running ahead of the money coming back, according to Reuters. Nvidia, whose boss Jensen Huang faced tough Senate questions this week, fell hard.
+HOSTA: And if you're in an index fund or super, those same companies are a big slice of it.
+HOSTB: Which loops into the encryption story, as the same labs are now at the centre of it.
+HOSTA: Now the encryption story. The two labs say researchers at each company independently found weaknesses in existing cryptography, then brought them to the US government.
+HOSTB: [question-en] So is the internet broken?
+HOSTA: No. Their statement says the weaknesses are in the underlying maths and have always existed. Anthropic's own papers point to no immediate real-world threat.
+HOSTB: But the National Security Agency has urged a fast move to post-quantum encryption. That's why banks and apps are being told to upgrade now.
+HOSTA: For you, that mostly means invisible updates to your banking and messaging apps over the next few years. And a disclosure: Anthropic makes the AI that helps write this brief.
+HOSTB: Next, Australia. The Reserve Bank decides on Tuesday, and traders see a hold at four point eight five per cent as almost certain.
+HOSTA: The pressure is on the budget instead. Anthony Albanese, the prime minister, says this month's mid-year update will address cost of living, after Labor's Victorian loss, according to The Nightly.
+HOSTB: Earlier reports say it'll include big revenue write-downs. That means less tax coming in than planned.
+HOSTA: And filled jobs fell point four per cent in the September quarter. That's why ANZ thinks the next rate move is down.
+HOSTB: [confirmation-en] That's ANZ's view, not the bank's. But for your rent and any loan, a hold is good news.
+HOSTA: Over to the US. Donald Trump has defended his war with Iran, saying "I was right", at the Reagan Presidential Library on Friday.
+HOSTB: That's weeks after Republicans lost both the House and the Senate in the midterm elections, in what the Associated Press calls a rebuke of the war.
+HOSTA: He told the crowd he is "so happy" he made that call. He also wants about one point five trillion US dollars for the military, and has struggled to get Republican support.
+HOSTB: And he hasn't said how he plans to end the war. [sigh] Meanwhile the oil price keeps petrol expensive here.
+HOSTA: That's the thread running through your cost of living. Fuel feeds inflation, and inflation is what the Reserve Bank watches.
+HOSTB: Health now. A new analysis suggests weight-loss drugs like Ozempic may lower the risk of breast cancer coming back.
+HOSTA: Researchers at New York University looked at records of more than three hundred and fifty thousand women. Those on these drugs had a twenty-six per cent lower risk of recurrence, according to Reuters.
+HOSTB: [question-en] Wait, so should people take them for that?
+HOSTA: No. It's built from existing records, not a real trial. The researchers themselves say proper trials are needed.
+HOSTB: So it's a promising lead, not health advice. Early results like this often shrink once real trials run. If you see this in headlines, that's the difference to look for.
+HOSTA: One more in tech. King Charles hosted the bosses of Nvidia, OpenAI, Anthropic and others to launch shared principles for human-centred AI.
+HOSTB: They're voluntary, not law. They say humans should keep responsibility for important decisions, according to Reuters.
+HOSTA: Which is the line to watch if your future job involves working with AI.
+HOSTB: One to watch. The Reserve Bank decision on Tuesday afternoon, then the US Federal Reserve on Wednesday our time.
+HOSTA: A hold here, and a possible hike there, as traders expect. Think of it as a gap between two central banks. That gap can move our dollar.
+HOSTB: That's your Sunday, Pearce.
+HOSTA: See you tomorrow morning.
