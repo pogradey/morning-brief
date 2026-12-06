@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-07",
+  "title": "Rates week: RBA, Fed and Canada decide as AI encryption fears linger",
+  "lede": "Central banks in Australia, the US and Canada all decide on interest rates this week, with the RBA expected to hold at 4.85% while the Fed is expected to hike. Meanwhile the AI-encryption story deepens and shipping trouble in the Strait of Hormuz keeps oil elevated.",
+  "markets": [
+    {"name": "ASX 200 (Fri close)", "value": "~9,160", "move": "near recent highs"},
+    {"name": "Nasdaq (Fri)", "value": "", "move": "-2.4%"},
+    {"name": "S&P 500 (week)", "value": "~7,297", "move": "roughly flat"},
+    {"name": "AUD/USD", "value": "~66.5c", "move": ""},
+    {"name": "Bitcoin", "value": "~US$50,000", "move": "down from ~US$60,000 a week ago"},
+    {"name": "Brent crude (Fri)", "value": "~US$92.50", "move": ""}
+  ],
+  "stories": [
+    {
+      "tag": "Economy",
+      "headline": "RBA expected to hold at 4.85% as Fed is priced to hike",
+      "summary": "The Reserve Bank board decides on Tuesday 8 December at 2:30pm AEDT, with analysts almost universally expecting the cash rate to stay at 4.85%. The US Federal Reserve decides on Wednesday US time (Thursday morning in Sydney). Before Friday's US jobs report, markets fully priced a quarter-point hike to 4.00%-4.25%, and the RBNZ and Bank of Canada also look set to raise rates, according to Pound Sterling Live. A hold here while the US hikes widens the gap between the two economies, which can pressure the Australian dollar.",
+      "why": "A hold keeps your loan and rent pressure steady, but a weaker dollar makes imports and overseas travel dearer.",
+      "sources": [
+        {"title": "Savings.com.au", "url": "https://www.savings.com.au/news/rba-set-to-hold-cash-rate-after-year-of-five-hikes"},
+        {"title": "Pound Sterling Live", "url": "https://www.poundsterlinglive.com/gbp-live-today/24000-a-week-dominated-by-central-banks-looms-for-fx"}
+      ]
+    },
+    {
+      "tag": "AI",
+      "headline": "AI labs speed up post-quantum encryption plans; NSA reportedly slowed model releases",
+      "summary": "Anthropic and OpenAI said in a joint statement on Saturday they are bringing forward their migration to post-quantum cryptography to the first half of 2027. They stress the weaknesses their models found do not affect NIST's post-quantum standards and are not an immediate threat to the public. The statement follows a 2 December NSA warning urging an immediate transition. Axios reports the labs privately told the NSA their unreleased models could plausibly crack current encryption with enough computing power, and that the agency has at times slowed model releases. That is a single outlet's report and the companies have not confirmed those details.",
+      "why": "For you this mostly means quiet app and bank updates over the next few years. Disclosure: Anthropic makes the AI that helps write this brief.",
+      "sources": [
+        {"title": "Economic Times (Reuters)", "url": "https://economictimes.indiatimes.com/news/international/business/anthropic-openai-announce-security-overhaul-after-ai-models-uncover-internet-encryption-flaws/articleshow/136491704.cms"},
+        {"title": "Decrypt", "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"},
+        {"title": "Axios (via MLQ)", "url": "https://mlq.ai/news/nsa-at-times-slows-ai-model-releases-after-labs-warn-encryption-could-plausibly-be-cracked-axios-reports/"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "Tanker explosions and a downed US jet raise Hormuz tensions",
+      "summary": "Iran's Revolutionary Guard Navy says five oil tankers in the eastern Strait of Hormuz exploded and caught fire on Saturday, claiming the ships committed violations. Iran separately says tankers have struck mines. That is Iran's account and is not independently verified. CNN reports the US is investigating whether a US fighter jet that went down near the strait was a friendly-fire incident; the pilot was rescued. Brent crude was around US$92.50 on Friday.",
+      "why": "Fuel feeds inflation, which is exactly what the Reserve Bank watches, so shipping trouble reaches your petrol and grocery bills.",
+      "sources": [
+        {"title": "The National", "url": "https://www.thenationalnews.com/news/mena/2026/12/06/live-iran-war-tankers-fire-hormuz/"},
+        {"title": "CNN", "url": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued"},
+        {"title": "Iran International", "url": "https://www.iranintl.com/en/liveblog/202612052272"}
+      ]
+    },
+    {
+      "tag": "Politics",
+      "headline": "Mid-year budget update to address cost of living, with revenue write-downs reported",
+      "summary": "Prime Minister Anthony Albanese has said this month's mid-year budget update will address cost of living, according to The Nightly. Earlier reports say it will include large revenue write-downs, meaning less tax than planned. Official figures last week showed filled jobs fell 0.4% in the September quarter, and ANZ reads that as pointing to the next RBA move being down. That is ANZ's view, not the bank's.",
+      "why": "A softer jobs market means tougher entry-level hiring, but also raises the odds of loan relief later.",
+      "sources": [
+        {"title": "The Nightly", "url": "https://www.thenightly.com.au"},
+        {"title": "Savings.com.au", "url": "https://www.savings.com.au/news/rba-set-to-hold-cash-rate-after-year-of-five-hikes"}
+      ]
+    },
+    {
+      "tag": "Health",
+      "headline": "NIH study: tumour models from patients respond to drugs like human trials",
+      "summary": "Researchers at the US National Institutes of Health report that cancer models grown directly from patient tumour tissue responded to anti-cancer drugs at similar rates to those seen in human clinical trials. The work, published in Nature Cancer, evaluated 71 xenografts across eight cancer types, tested against five chemotherapies and two targeted agents. It is a laboratory study, so it does not change treatment today.",
+      "why": "If the approach holds up, new cancer drugs could be tested faster and matched better to patients.",
+      "sources": [
+        {"title": "Inside Precision Medicine", "url": "https://www.insideprecisionmedicine.com/topics/oncology/nih-study-strengthens-case-for-patient-derived-models-in-cancer-drug-development/"},
+        {"title": "News-Medical", "url": "https://www.news-medical.net/news/20261204/Patient-derived-tumor-models-demonstrate-clinical-relevance-in-drug-testing.aspx"}
+      ]
+    }
+  ],
+  "watch": "The RBA decision on Tuesday at 2:30pm AEDT, then the US Fed decision on Thursday morning Sydney time, which could move the Australian dollar. Also due this month: the federal mid-year budget update."
+}

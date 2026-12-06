@@ -1,0 +1,38 @@
+HOSTA: Good morning Pearce. It's Monday the seventh of December.
+HOSTB: And the big one is a big week for interest rates. [surprise-oh] Central banks in Australia, the US and Canada all decide in the next few days.
+HOSTA: Money first, and because it's Monday, it's the weekly picture. The A S X two hundred finished Friday around nine thousand one hundred and sixty. That's near its recent highs.
+HOSTB: On Wall Street, Friday's tech sell-off wiped out the week. The S and P five hundred ended roughly where it started, and the Nasdaq dropped two point four per cent on Friday.
+HOSTA: The Aussie dollar is around sixty-six and a half US cents. And Bitcoin is near fifty thousand US dollars, down from almost sixty thousand a week earlier.
+HOSTB: Brent crude was about ninety-two dollars on Friday. [sigh] That's the number that sits behind your petrol price, and it stays high.
+HOSTA: Now those central banks. The Reserve Bank decides tomorrow afternoon, and economists expect a hold at four point eight five per cent.
+HOSTB: Then the US Federal Reserve decides on Wednesday, which is Thursday morning here. Before Friday's jobs report, markets fully priced a quarter-point hike, according to Pound Sterling Live.
+HOSTA: The same report says New Zealand and Canada look set to hike too.
+HOSTB: [question-en] So why does that matter to me in Sydney?
+HOSTA: Because a hold here while the US hikes widens the gap between the two. That can push our dollar down, which makes imports and overseas travel dearer.
+HOSTB: But for your rent or any loan, no move from the Reserve Bank is good news. It means your repayments stay put.
+HOSTA: Next, the encryption story keeps growing. Anthropic and OpenAI said on Saturday they are bringing forward their move to post-quantum encryption to the first half of next year.
+HOSTB: That's the new kind of digital lock designed to stand up to future computers. And they stressed again that the weaknesses they found aren't an immediate threat to the public.
+HOSTA: But Axios reports the labs privately told the National Security Agency their unreleased models could plausibly crack current encryption with enough computing power.
+HOSTB: Axios also says the agency has at times slowed model releases. [surprise-ah] That's a big deal if it's right.
+HOSTA: It's one outlet's report, and I haven't seen the companies confirm the details. For you, the practical bit is boring. Expect your banking and messaging apps to quietly update.
+HOSTB: And a disclosure, again: Anthropic makes the AI that helps write this brief.
+HOSTA: Over to the Middle East. Iran's Revolutionary Guard Navy says five oil tankers exploded and caught fire in the Strait of Hormuz on Saturday.
+HOSTB: It claims the ships broke its rules. That's Iran's account, and the incident isn't independently verified yet.
+HOSTA: Separately, CNN reports the US is investigating whether one of its own fighter jets was shot down by friendly fire near the strait. The pilot was rescued.
+HOSTB: [question-en] And the oil price?
+HOSTA: It's been volatile, and the Strait carries a big slice of the world's crude. Any more shipping trouble tends to push it higher.
+HOSTB: Which feeds petrol, freight and groceries here. And that's the inflation the Reserve Bank keeps watching.
+HOSTA: Staying home. Anthony Albanese, the prime minister, has said this month's mid-year budget update will address cost of living, according to The Nightly.
+HOSTB: Earlier reports say it will also include big revenue write-downs. That means less tax coming in than planned, because jobs and growth are softer.
+HOSTA: Filled jobs fell point four per cent in the September quarter. ANZ reads that as a sign the next rate move here is down, not up.
+HOSTB: [confirmation-en] That's one bank's view, not the Reserve Bank's. But it explains why a hold tomorrow is so widely expected.
+HOSTA: For you, a softer jobs market means tougher entry-level hiring. It also raises the odds of relief on loans later.
+HOSTA: Health now. A study from the United States National Institutes of Health tested cancer models grown from patients' own tumours.
+HOSTB: And those models responded to drugs at similar rates to human clinical trials, according to the researchers. That was across seventy-one tumour samples.
+HOSTA: Why does it matter? Testing drugs on a patient's own tumour cells could mean faster, better matched treatment, and fewer failed trials.
+HOSTB: [confirmation-en] So it's early, and it's a lab study. But it could shorten how long new cancer drugs take to reach people.
+HOSTA: One to watch. The Reserve Bank decision tomorrow at two thirty in the afternoon.
+HOSTB: Then the Fed's call on Thursday morning our time, which could move the Aussie dollar overnight.
+HOSTA: Also this month, the federal budget update. Watch for how deep the cuts go.
+HOSTB: That's your Monday, Pearce.
+HOSTA: See you tomorrow morning.
