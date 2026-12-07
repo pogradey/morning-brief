@@ -1,5 +1,174 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "RBA decides this afternoon as tech sell-off deepens",
+  "lede": "The Reserve Bank announces its final rate decision of 2026 at 2:30pm AEDT, with a hold at 4.85% widely expected. Overnight, Nvidia, Tesla and AI shares dragged Wall Street lower ahead of a Fed decision.",
+  "markets": [
+   {
+    "name": "ASX 200 (Mon close)",
+    "value": "~9,142",
+    "move": "-0.2%"
+   },
+   {
+    "name": "S&P 500 (Mon)",
+    "value": "~7,212",
+    "move": "-1.1%"
+   },
+   {
+    "name": "Nasdaq 100 (Mon)",
+    "value": "~26,386",
+    "move": "-1.9%"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "~US$47,000",
+    "move": "near US$40,000 over the weekend"
+   },
+   {
+    "name": "Brent crude",
+    "value": "~US$90.6",
+    "move": "-1.1%"
+   },
+   {
+    "name": "US 10-year yield",
+    "value": "5.01%",
+    "move": "steady"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Economy",
+    "headline": "RBA expected to hold at 4.85% in final decision of 2026",
+    "summary": "The Reserve Bank's Monetary Policy Board announces its last decision of the year at 2:30pm AEDT today, and economists widely expect the cash rate to stay at 4.85%. Growth is slowing, and auction clearance rates have hit six-year lows. Commonwealth Bank economists say December is not a live meeting after two back-to-back hikes, and the next meeting is on 8 and 9 February 2027. The main risk is a hawkish tone about inflation, which remains above target.",
+    "why": "A hold keeps your rent and any loan repayments where they are for now.",
+    "sources": [
+     {
+      "title": "MPA",
+      "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033"
+     },
+     {
+      "title": "CommBank",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"
+     },
+     {
+      "title": "Proactive Investors",
+      "url": "https://www.proactiveinvestors.com.au/a/a65344f3/australian-housing-downturn-deepens-as-auction-clearance-rates-hit-six-y"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "Nvidia delays quarterly report and drags Wall Street lower",
+    "summary": "Nvidia fell about 6.5% on Monday after delaying its quarterly filing, saying the conduct of CEO Jensen Huang and a former executive showed \"material weaknesses\" in its internal financial controls, according to the Associated Press. Huang is under scrutiny over a potential national security risk tied to an alleged Chinese spy and advanced chips reaching China. Tesla fell about 10% after talks to merge with SpaceX were called off, and Micron dropped about 7.7%. The S&P 500 fell around 1.1% and the Nasdaq 100 about 1.9%.",
+    "why": "If you hold an index fund or super, these companies are a big slice of it.",
+    "sources": [
+     {
+      "title": "Associated Press via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+     },
+     {
+      "title": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/07/anthropic-ceo-dario-amodei-warned-against-an-ai-pause-without-china-the-stock-is-down-8-after-a-27-run-over-the-past-week/"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Anthropic's CEO: no US pause on AI unless China joins",
+    "summary": "Anthropic CEO Dario Amodei said the US should not pause AI development unless China also agrees to slow down, which he called unlikely, according to the New York Post. He said he would back a truly global, verifiable pause. Anthropic shares fell about 8% on Monday after a sharp rally over the past week. Disclosure: Anthropic makes the AI that helps write this brief.",
+    "why": "It shows the biggest AI companies are still arguing over how fast to go, which shapes the jobs you will be applying for.",
+    "sources": [
+     {
+      "title": "New York Post",
+      "url": "https://nypost.com/2026/12/07/business/anthropic-ceo-dario-amodei-warns-us-shouldnt-pause-ai-development-unless-china-does-too/"
+     },
+     {
+      "title": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/07/anthropic-ceo-dario-amodei-warned-against-an-ai-pause-without-china-the-stock-is-down-8-after-a-27-run-over-the-past-week/"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "US Fed decides Wednesday as a hike is expected",
+    "summary": "The US Federal Reserve decides on Wednesday US time, which is Thursday morning in Sydney, and markets expect a quarter-point hike, according to CNBC and other outlets. US November inflation figures follow on Thursday, with economists expecting annual price growth of about 3.7%, per the Associated Press. A hike in the US while the RBA holds widens the gap between the two, which can push the Australian dollar lower.",
+    "why": "A weaker Aussie dollar makes imports and overseas travel dearer.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+     },
+     {
+      "title": "Associated Press via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "Mid-year budget update due Friday",
+    "summary": "The Mid-Year Economic and Fiscal Outlook is due on Friday 11 December. Treasurer Jim Chalmers says it will include more than 100 savings measures. Commonwealth Bank economists expect the underlying cash deficit to shrink to about $25bn in 2026-27 from $31.5bn forecast in May, with no new cost-of-living help beyond the announced PBS price freeze. Chalmers told parliament growth would be well below 2% for two years and unemployment would peak above 5%.",
+    "why": "A softer job market means tougher entry-level hiring, though the bank says the update should not change the RBA's thinking.",
+    "sources": [
+     {
+      "title": "CommBank",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html"
+     },
+     {
+      "title": "The Australian",
+      "url": "https://www.theaustralian.com.au/nation/politics/jim-chalmers-will-present-an-ugly-set-of-macro-economic-conditions-in-this-fridays-budget-update/news-story/3b8036df9351567b8f33823c01f1eae9"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Hormuz tensions rise as US disables blockade-runner",
+    "summary": "The US military says it disabled a commercial tanker trying to breach its blockade of Iranian ports. Iran's Revolutionary Guard Navy says five tankers caught fire in the Strait of Hormuz on Saturday, an account not independently verified. The US also says one of its F-16s was mistakenly targeted by another US aircraft; the pilot was rescued. Iran's foreign minister says the strait could reopen within two days if its demands are met. Brent crude was around $90.6 on Monday.",
+    "why": "Shipping trouble feeds oil, petrol and grocery prices, and the inflation the RBA watches.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+     },
+     {
+      "title": "BBC",
+      "url": "https://www.bbc.com/news/articles/cje39dnq1lplo"
+     },
+     {
+      "title": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "Lilly: retatrutide beats Zepbound in head-to-head trial",
+    "summary": "Eli Lilly says its experimental drug retatrutide cut body weight by 25.7% versus 20.3% for Zepbound at 80 weeks in the 863-adult TRIUMPH-5 phase 3 trial. Lilly calls it the first therapy to beat Zepbound head to head. These are topline results announced by the company, not yet peer reviewed, and retatrutide is not approved.",
+    "why": "It points to stronger weight-loss drugs ahead, but wait for full data before drawing conclusions.",
+    "sources": [
+     {
+      "title": "Eli Lilly",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
+     },
+     {
+      "title": "HCPLive",
+      "url": "https://www.hcplive.com/view/triumph-5-retatrutide-tops-tirzepatide-on-weight-loss-in-obesity"
+     }
+    ]
+   }
+  ],
+  "watch": "RBA decision at 2:30pm today, the Fed on Thursday morning our time, US inflation data Thursday, and the federal mid-year budget update on Friday.",
+  "seconds": 276,
+  "words": 770,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-08.mp3",
+  "bytes": 2258256
+ },
+ {
   "date": "2026-12-07",
   "title": "Rates week: RBA, Fed and Canada decide as AI encryption fears linger",
   "lede": "Central banks in Australia, the US and Canada all decide on interest rates this week, with the RBA expected to hold at 4.85% while the Fed is expected to hike. Meanwhile the AI-encryption story deepens and shipping trouble in the Strait of Hormuz keeps oil elevated.",
