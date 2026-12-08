@@ -1,5 +1,182 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "RBA holds at 4.85% but warns 2027 will be a 'difficult year'",
+  "lede": "The Reserve Bank kept rates on hold, but its governor says inflation is still too high and relief is not close. Friday's budget update and the US Fed decision tonight are the next tests.",
+  "markets": [
+   {
+    "name": "ASX 200",
+    "value": "9,136",
+    "move": "-0.1%"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7,257",
+    "move": "+0.5%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "24,026",
+    "move": "+0.8%"
+   },
+   {
+    "name": "AUD/USD",
+    "value": "US 65.8c",
+    "move": "-0.04%"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "US$47,500",
+    "move": "-0.4%"
+   },
+   {
+    "name": "Brent crude",
+    "value": "US$90.5",
+    "move": "+0.6%"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Economy",
+    "headline": "RBA holds cash rate at 4.85% as governor warns of a 'difficult year'",
+    "summary": "The Reserve Bank board voted unanimously to hold the cash rate at an 18-year high of 4.85%, avoiding a sixth hike in a year after five increases in 2026. Governor Michele Bullock said the decision 'does not mean our job is done', that inflation (4.9% in the year to October) remains too high, and that 2027 will be 'a difficult year for many Australians'. She said it was unclear whether another rise would be needed, and that she would not call a recession a failure if it was what it took to bring inflation down, though that is not the intention. Unemployment hit 4.9% in October.",
+    "why": "Mortgage and rent pressure does not ease soon: a hold means repayments stay put, but cuts look a long way off.",
+    "sources": [
+     {
+      "title": "The Guardian Australia",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026"
+     },
+     {
+      "title": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
+     },
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "NAB: business conditions weakest since 2009 outside the pandemic",
+    "summary": "NAB's monthly survey showed business conditions falling 9 points to -11 in November, the weakest reading outside the pandemic since 2009 and the sharpest monthly drop since 2000. Confidence fell to -19. Sales, profits and hiring all dropped, led by construction, retail and transport and utilities, while cost pressures stayed high. NAB expects 4.85% to be the peak cash rate and the next move to be a cut.",
+    "why": "Firms pulling back on hiring is the early sign of a tougher entry-level job market.",
+    "sources": [
+     {
+      "title": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens"
+     },
+     {
+      "title": "InvestingLive",
+      "url": "https://investinglive.com/central-banks/australian-business-conditions-plunge-to-11-weakest-outside-pandemic-since-2009/"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "Mid-year budget update Friday: 100-plus savings, softer jobs outlook",
+    "summary": "Treasurer Jim Chalmers will hand down the Mid-Year Economic and Fiscal Outlook on Friday, saying it will 'focus primarily on savings', with more than 100 measures across portfolios and about half a dozen worth over $1 billion each. Treasury figures released ahead of it indicate another 60,000 people could lose their jobs next financial year as growth slows. Deloitte Access Economics forecasts weaker revenue and higher spending that could add around $40 billion to the budget bottom line by the end of the decade. Details of the specific savings have not been confirmed.",
+    "why": "Slower growth and rising unemployment affect graduate hiring, and the cuts could touch services you use.",
+    "sources": [
+     {
+      "title": "Yahoo Finance Australia",
+      "url": "https://au.finance.yahoo.com/news/mid-year-budget-update-forecasts-suggest-rba-interest-rate-relief-may-come-sooner-than-expected-020143749.html"
+     },
+     {
+      "title": "The Guardian Australia",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "Fed set to hike as US inflation data looms",
+    "summary": "US stocks rebounded on Tuesday after a two-day tech sell-off, with the S&P 500 up 0.5% and the Nasdaq composite up 0.8%. The Federal Reserve ends its two-day meeting on Wednesday (Thursday morning in Sydney) and is expected to raise rates by a quarter point. Mizuho's chief US economist expects several more hikes in 2027. US consumer prices, due Thursday, are forecast to have risen 3.7% over the year, fuelled by the war with Iran and its effect on oil. The 10-year Treasury yield held at 5.01%.",
+    "why": "A US hike while the RBA holds can push the Australian dollar lower, making imports and travel dearer.",
+    "sources": [
+     {
+      "title": "Associated Press via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/08/wall-street-opens-higher-ending-two-day-sell-off/"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "US charges Chinese executive over Nvidia chips sent to China",
+    "summary": "The Justice Department unsealed an indictment charging three defendants, including Chinese executive Shuwei 'Sam' Shao, with conspiring to divert servers containing Nvidia chips to China, including to a military-linked conglomerate, via Singapore-based Megaspeed. Megaspeed is at the centre of scrutiny of Nvidia CEO Jensen Huang over his relationship with a former Megaspeed executive. The Justice Department has said it has no evidence Huang broke the law. Nvidia shares fell 0.5% on Tuesday after dropping 5.7% on Monday.",
+    "why": "Nvidia is a large holding in most index funds and super funds, so the fallout reaches your balance.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+     },
+     {
+      "title": "Axios",
+      "url": "https://www.axios.com/2026/12/08/nvidia-megaspeed-doj-jensen-huang-charges"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Anthropic delays next model; Microsoft urges mandatory AI safety testing",
+    "summary": "Anthropic CEO Dario Amodei said on Monday the company will delay pretraining of its next model from November to January, by at least six weeks, to improve security and alignment, and may extend the delay if safety progress falls short. Separately, Microsoft president Brad Smith called for US legislation requiring safety testing of the most advanced AI systems. Disclosure: Anthropic makes the AI that helps write this brief.",
+    "why": "Rules for frontier AI could shape which AI tools you use at work and how fast they arrive.",
+    "sources": [
+     {
+      "title": "TRT World",
+      "url": "https://www.trtworld.com/article/8594b9f1db71"
+     },
+     {
+      "title": "Microsoft On the Issues",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "LNG tanker hit in Strait of Hormuz as Iran peace talks stall",
+    "summary": "An outbound liquefied natural gas tanker caught fire after being struck by an 'unknown projectile' in the Strait of Hormuz on Monday, according to U.K. Maritime Trade Operations; the crew is safe. US Vice President JD Vance said the risk to American troops is not at a level where major combat operations are justified. Iran's foreign minister Abbas Araghchi said peace talks are dragging because of a lack of trust. Brent crude was about US$90.5 on Tuesday.",
+    "why": "Hormuz disruption keeps oil high, feeding petrol and grocery prices and the inflation central banks are fighting.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
+     },
+     {
+      "title": "Associated Press via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/08/wall-street-opens-higher-ending-two-day-sell-off/"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "Personalised mRNA cancer vaccine cuts melanoma recurrence in phase 3",
+    "summary": "Full phase 3 INTerpath-001 results show Moderna and Merck's personalised mRNA vaccine intismeran autogene, added to Keytruda (pembrolizumab), significantly improved recurrence-free and distant-metastasis-free survival in resected stage IIB to IV melanoma. The trial of 1,137 patients found a 42% lower risk of recurrence or death (hazard ratio 0.58). Overall survival data are not yet mature, and the therapy still needs regulatory approval.",
+    "why": "It is strong evidence that custom cancer vaccines can work, though it is not yet a treatment you can get.",
+    "sources": [
+     {
+      "title": "The ASCO Post",
+      "url": "https://ascopost.com/articles/2026/12-december/mrna-based-individualized-neoantigen-therapy-for-melanoma-benefits-recurrence-distant-metastasis-free-survival/"
+     },
+     {
+      "title": "OncoDaily",
+      "url": "https://oncodaily.com/technology/cancer-vaccine647235"
+     }
+    ]
+   }
+  ],
+  "watch": "The Fed decision lands Thursday morning Sydney time, then US inflation data later that day, and the federal mid-year budget update on Friday. Together they set the tone for rates, the Aussie dollar and the jobs outlook.",
+  "seconds": 275,
+  "words": 768,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-09.mp3",
+  "bytes": 2236608
+ },
+ {
   "date": "2026-12-08",
   "title": "RBA decides this afternoon as tech sell-off deepens",
   "lede": "The Reserve Bank announces its final rate decision of 2026 at 2:30pm AEDT, with a hold at 4.85% widely expected. Overnight, Nvidia, Tesla and AI shares dragged Wall Street lower ahead of a Fed decision.",
