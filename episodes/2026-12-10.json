@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-10",
+  "title": "US Fed raises rates and signals two more hikes in 2027",
+  "lede": "The Federal Reserve lifted interest rates by a quarter of a point overnight and flagged more to come. Closer to home, Woolworths is battling cyber attacks and the ASX slipped.",
+  "markets": [
+    {"name": "ASX 200", "value": "9,084", "move": "-0.56%"},
+    {"name": "S&P 500", "value": "7,258", "move": "flat"},
+    {"name": "Nasdaq", "value": "24,063", "move": "+0.2%"},
+    {"name": "AUD/USD", "value": "65.87c", "move": "+0.14c"},
+    {"name": "Bitcoin", "value": "~US$50,000", "move": "steady"},
+    {"name": "Brent crude", "value": "US$89.70", "move": "-1.2%"},
+    {"name": "US 10-yr yield", "value": "4.96%", "move": "flat"}
+  ],
+  "stories": [
+    {
+      "tag": "Economy",
+      "headline": "Fed raises rates a quarter point and signals two more hikes in 2027",
+      "summary": "The US Federal Reserve raised its benchmark rate by 0.25 percentage points, and the decision was unanimous, according to the Courier-Mail. Chair Kevin Warsh said inflation is too high. Officials now project two more hikes in 2027, up from none in the median forecast three months ago, the Associated Press reported. The S&P 500 fell as much as 1.4% after the announcement but closed flat at 7,258; the 10-year Treasury yield ended near 4.96%. Back home, Wednesday's ASX session was before the decision, and markets price about a one-in-five chance of an RBA cut by March 2027.",
+      "why": "Higher US rates can weigh on the Australian dollar and lift import prices, and they make an RBA cut less likely, which keeps loan repayments high.",
+      "sources": [
+        {"title": "Associated Press (via Yahoo Finance)", "url": "https://ca.finance.yahoo.com/news/asian-stocks-mostly-fall-despite-073819626.html"},
+        {"title": "The Courier-Mail", "url": "https://www.couriermail.com.au/business/us-fed-lifts-rates-cyber-threats-pressure-woolies-nab-shares/live-coverage/9a55c1cc637b0f883ad9ca1fbe0ff0da"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "Woolworths shuts online store after cyber attacks",
+      "summary": "Woolworths shares fell almost 4% on Wednesday after it closed its online store in response to recent cyber attacks. RBC Capital Markets estimates the closure could cost about $4.2 million a day. The full extent of the breach has not been confirmed in the reporting available. Elsewhere in the cyber theme, Megaport's earlier breach proved less significant than feared, helping IT stocks gain 3.6% on the day.",
+      "why": "If you shop online at Woolworths, expect disruption and watch your account for suspicious activity.",
+      "sources": [
+        {"title": "AAP via CommBank Newsroom", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-dip-as-miners-banks-woolworths-sell-off.html"}
+      ]
+    },
+    {
+      "tag": "Markets",
+      "headline": "Northern Star rejects $39.3bn Gold Fields offer; Rio signs US$2.8bn silver deal",
+      "summary": "Gold miner Northern Star fell more than 9% after rejecting a $39.3 billion takeover offer from Gold Fields, leaving a market value of $33.9 billion. Rio Tinto agreed a deal with Franco-Nevada worth US$2.8 billion (A$4.2 billion) for silver from its Kennecott copper operation in Utah. The ASX 200 fell 0.56% to 9,084, with raw materials down 1.4%.",
+      "why": "Miners are a big share of the ASX, so these moves show up in index funds and super balances.",
+      "sources": [
+        {"title": "AAP via CommBank Newsroom", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-dip-as-miners-banks-woolworths-sell-off.html"}
+      ]
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic tightens safeguards against AI-assisted code breaking",
+      "summary": "Anthropic says it has expanded cyber-security safeguards on its Claude models to stop them being used to advance methods of breaking the cryptography that protects banking and online data. It follows a US National Security Agency warning last week that undisclosed findings by leading AI companies could pose a significant threat, though the NSA said there was no immediate, widespread threat. OpenAI and Anthropic later said they were behind those findings. Microsoft president Brad Smith told the BBC the world is on \"borrowed time\" and called for global action. Disclosure: Anthropic makes the AI that helps write this brief.",
+      "why": "It concerns the security of your banking and personal data, and shows governments treating AI as a security issue.",
+      "sources": [
+        {"title": "BBC News", "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"}
+      ]
+    },
+    {
+      "tag": "Tech",
+      "headline": "Google reportedly building AI \"minis\" for recurring work tasks",
+      "summary": "Google is expanding access to the enterprise version of Gemini and developing workplace assistants called \"minis\" for recurring tasks, according to a Bloomberg report relayed by Dawan Africa. They fit the wider push toward AI agents that carry out tasks with limited human supervision. Details and timing are not confirmed.",
+      "why": "Repetitive entry-level work is the kind of task agents target, so it is worth watching as you plan a career.",
+      "sources": [
+        {"title": "Dawan Africa (citing Bloomberg)", "url": "https://www.dawan.africa/news/google-teases-ai-minis-for-recurring-work-tasks"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "Iran negotiator claims he ordered strike on US warships during April talks",
+      "summary": "Iran's chief negotiator Mohammad Bagher Ghalibaf says he ordered commanders to target US warships if they crossed a set point during the April Islamabad talks with Vice President JD Vance. The claim, reported by Fox News and the New York Post, is not independently confirmed. A June memorandum of understanding was declared over by President Trump on 8 July, and in November he said the US does not need a deal. Brent crude is about US$89.70.",
+      "why": "Oil near US$90 feeds petrol, groceries and the inflation central banks are fighting.",
+      "sources": [
+        {"title": "Fox News", "url": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately"},
+        {"title": "New York Post", "url": "https://nypost.com/2026/12/09/us-news/iran-negotiator-says-he-ordered-us-warship-strike-amid-jd-vance-talks-target-immediately/"}
+      ]
+    },
+    {
+      "tag": "Health",
+      "headline": "GLP-1 drugs tested well beyond diabetes",
+      "summary": "Researchers are testing whether GLP-1 weight-loss drugs lower cardiovascular risk by treating metabolic liver disease. A large study of veterans found weight loss, better blood glucose and fewer cardiovascular events, mirroring many trials. Evidence for substance use and neurodegenerative disorders remains preliminary.",
+      "why": "Worth tracking if these drugs become more widely prescribed, but early evidence is not proof.",
+      "sources": [
+        {"title": "Medical Xpress", "url": "https://medicalxpress.com/news/2026-12-glp-drugs-diabetes.html"}
+      ]
+    },
+    {
+      "tag": "Politics",
+      "headline": "NSW Newspoll shows Labor in a strong position",
+      "summary": "A new NSW Newspoll shows Labor in a strong position, helped by optional preferential voting, according to analysis in The Conversation.",
+      "why": "It signals how the NSW state contest could shape up for Sydney voters.",
+      "sources": [
+        {"title": "The Conversation", "url": "https://theconversation.com/labor-in-strong-position-in-nsw-newspoll-owing-to-optional-preferential-voting-298583"}
+      ]
+    }
+  ],
+  "watch": "Friday: Treasurer Jim Chalmers hands down the mid-year budget update, so watch the jobs forecasts. US inflation figures are also due this week."
+}

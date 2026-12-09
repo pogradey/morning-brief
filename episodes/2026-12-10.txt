@@ -1,0 +1,40 @@
+HOSTA: Good morning Pearce. It's Thursday the tenth of December.
+HOSTB: And the big one is the US Federal Reserve. [surprise-oh] It raised interest rates overnight, and says more are coming.
+HOSTA: Markets first. The A S X two hundred fell half a per cent on Wednesday to about nine thousand and eighty-four, with miners and Woolworths leading it down.
+HOSTB: On Wall Street, the S and P five hundred swung sharply after the decision, then finished flat at about seven thousand two hundred and fifty-eight. The Nasdaq gained two tenths of a per cent, according to the Associated Press.
+HOSTA: The Aussie dollar is around sixty-six US cents. Bitcoin is near fifty thousand US dollars, and Brent crude is about eighty-nine seventy.
+HOSTB: And the US ten-year yield is sitting just under five per cent. [sigh] Still high.
+HOSTA: So, the Fed. It lifted its rate by a quarter of a point, and the decision was unanimous, according to the Courier-Mail.
+HOSTB: Chair Kevin Warsh said inflation is too high, and officials now expect two more hikes in twenty twenty-seven. Three months ago they expected none.
+HOSTA: [question-en] Wasn't the president pushing for cuts?
+HOSTB: Reportedly, yes. The Fed did the opposite.
+HOSTA: For you, higher US rates can pull our dollar down and push up what imported stuff costs. Here, the market puts a March rate cut at about one in five, after the Reserve Bank's cautious hold.
+HOSTB: Next, a story that touches everyone's groceries. Woolworths has shut its online store after cyber attacks.
+HOSTA: Its shares slid nearly four per cent on Wednesday. Analysts at RBC estimate the closure could cost around four point two million dollars a day.
+HOSTB: [question-en] Do we know how bad the breach is?
+HOSTA: Not from what's been published. Treat the damage as unconfirmed. But if you shop online there, expect disruption, and keep an eye on your account.
+HOSTB: In deals, the gold miner Northern Star rejected a thirty-nine billion dollar takeover offer from Gold Fields, and its shares dropped more than nine per cent.
+HOSTA: Rio Tinto also signed a deal worth two point eight billion US dollars with Franco-Nevada, for silver from its Utah copper mine.
+HOSTB: If you hold an index fund or super, miners are a big slice of the A S X, so days like this show up in your balance.
+HOSTB: One more market note. Tech stocks jumped on the A S X, up three point six per cent, led by data centre firm NextDC.
+HOSTA: That's after Megaport's own breach turned out smaller than feared. Cyber is moving prices this week.
+HOSTA: Over to AI, and it ties in with that cyber theme. Anthropic says it has expanded safeguards to stop its Claude models being used to break the cryptography that protects banking and online data.
+HOSTB: That's after the US National Security Agency warned last week that undisclosed findings by leading AI companies could pose a significant threat. OpenAI and Anthropic later said they were behind those findings.
+HOSTA: The NSA said there's no immediate, widespread threat. And a disclosure: Anthropic makes the AI that helps write this brief.
+HOSTB: Microsoft's president, Brad Smith, told the BBC the world is on "borrowed time", and he wants global action on AI risks.
+HOSTA: [question-en] Why should you care?
+HOSTB: Because it's your banking and your data. Governments are now treating this as a security issue, not a tech curiosity.
+HOSTA: Also in tech, Google is reportedly building AI "minis" for recurring work tasks, according to Bloomberg.
+HOSTB: That's AI agents doing repeat jobs with little supervision. For a graduate, that's the kind of entry-level work to watch.
+HOSTA: World news now. Iran's chief negotiator, Mohammad Bagher Ghalibaf, says he ordered commanders to target US warships during the April talks with Vice President J D Vance.
+HOSTB: That's his claim, reported by Fox News and the New York Post, and it isn't independently confirmed.
+HOSTA: The wider picture is that the June peace deal collapsed in July. President Trump has since said the US doesn't need a deal.
+HOSTB: And that's why oil stays near ninety. [dissatisfaction-hnn] It feeds your petrol, your groceries, and the inflation numbers central banks watch.
+HOSTA: Health, briefly. Researchers say GLP-one weight-loss drugs are being tested beyond diabetes, including for liver disease and heart risk.
+HOSTB: Early findings look promising for weight loss, blood sugar and fewer heart events in a large study of veterans. But evidence for addiction and brain conditions is still preliminary, according to Medical Xpress.
+HOSTA: So not a miracle. Worth watching as trials report.
+HOSTB: Politics, quickly. A new NSW Newspoll shows Labor in a strong position, helped by optional preferential voting, according to The Conversation.
+HOSTA: One to watch. Tomorrow, the Treasurer, Jim Chalmers, hands down the mid-year budget update. Watch the jobs forecasts.
+HOSTB: And US inflation figures are due this week. Hot numbers would reinforce those Fed hikes.
+HOSTA: That's your Thursday, Pearce.
+HOSTB: See you tomorrow morning.
