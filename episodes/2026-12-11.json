@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-11",
+ "title": "Wall Street sinks about 3% as Fed hikes and AI jitters bite",
+ "lede": "US stocks fell about 3% after the Fed's hike and sticky inflation, putting the ASX on track for a weak open. At home, the mid-year budget update showed a smaller deficit but a weaker jobs outlook, while a wave of cyber attacks hit Woolworths and Monash IVF.",
+ "markets": [
+  {
+   "name": "ASX 200 (Thu close)",
+   "value": "9,097",
+   "move": "+0.1%"
+  },
+  {
+   "name": "ASX 200 futures",
+   "value": "9,006",
+   "move": "-1.3%"
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,047",
+   "move": "-2.9%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "23,334",
+   "move": "-3.0%"
+  },
+  {
+   "name": "AUD/USD",
+   "value": "US65.1c",
+   "move": "-1.4%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "US$47,477",
+   "move": "-5.1%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "US$90.17",
+   "move": "+0.5%"
+  },
+  {
+   "name": "Gold",
+   "value": "US$3,712",
+   "move": "-3.2%"
+  }
+ ],
+ "stories": [
+  {
+   "tag": "Markets",
+   "headline": "Wall Street drops about 3% after Fed hike and 3.7% inflation",
+   "summary": "The S&P 500 fell 2.9% to 7,047 and the Nasdaq lost 3.0% on Thursday, with the Dow down about 1,587 points, CNBC reported. The sell-off followed Wednesday's quarter-point Fed rate hike and signals of more increases in 2027, then US inflation of 3.7% over the year in November, in line with forecasts, with core inflation at 2.9%. Worries about AI valuations added to the selling. ASX 200 futures point to a fall of about 1.3% at the open, and the Australian dollar slid to about US65 cents.",
+   "why": "If you hold an index fund or super, expect a red balance today. A weaker Aussie dollar also makes imports and overseas travel dearer.",
+   "sources": [
+    {
+     "title": "CNBC (Wall Street)",
+     "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "CNBC (CPI)",
+     "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+     "title": "ABC News markets blog",
+     "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+    }
+   ]
+  },
+  {
+   "tag": "Politics",
+   "headline": "Mid-year budget: smaller deficit, weaker jobs outlook, an unannounced $6bn tax",
+   "summary": "Treasurer Jim Chalmers forecasts a 2026-27 deficit of $25.1bn, down from $31.5bn in May, helped by an $8.5bn tax windfall from higher super returns, the ABC reports. The government claims $13.2bn in net savings by 2030, including a one-year NDIS freeze worth $3.5bn and $9bn from delaying infrastructure and scrapping 22 projects. A $6bn tax measure has not been detailed. Unemployment is forecast at 5.25% next year and growth at 1.75%, with inflation back at target only in 2028.",
+   "why": "A softer jobs forecast means a tougher entry-level market, and slower rate relief means loan and rent pressure lasts longer.",
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244"
+    },
+    {
+     "title": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/treasurer-jim-chalmers-announces-savings-in-the-mid-year-economic-and-fiscal-outlook/m1dhowkqi"
+    }
+   ]
+  },
+  {
+   "tag": "Tech",
+   "headline": "Cyber attacks hit Woolworths and Monash IVF; regulators call emergency briefing",
+   "summary": "Woolworths' online shopping and app remain offline after a second incident, with online orders being refunded; stores are open. It earlier said data on about 14 million Everyday Rewards customers was accessed, per reports. Monash IVF says hackers set a ransom deadline of 9am AEDT Sunday and claim data on about 18,000 patients. APRA and ASIC called banks, super funds and insurers to an emergency briefing with the Australian Signals Directorate on Thursday.",
+   "why": "Use unique passwords, turn on two-factor login and be wary of texts claiming to be from Woolworths.",
+   "sources": [
+    {
+     "title": "ABC News live blog",
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+    },
+    {
+     "title": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/08/woolworths-suspends-online-shopping-after-detecting-unauthorised-activity"
+    }
+   ]
+  },
+  {
+   "tag": "Tech",
+   "headline": "Nvidia cuts CEO Jensen Huang's salary to $1 as shares sink",
+   "summary": "A filing on 9 December showed Nvidia's board cut Huang's base salary to $1 and acknowledged broader probes. He forfeited about $189m in unvested awards after resigning in November over a conflict-of-interest breach, and a shareholder is suing over his return. Shares are down roughly 46% from the October peak, per Yahoo Finance.",
+   "why": "Nvidia is a large slice of US indexes, so its slide shows up in index funds and super.",
+   "sources": [
+    {
+     "title": "NBC News",
+     "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779"
+    },
+    {
+     "title": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html"
+    }
+   ]
+  },
+  {
+   "tag": "Economy",
+   "headline": "Federal Court clears way for Santos Narrabri gas project",
+   "summary": "The ABC reports the Federal Court dismissed an appeal against Santos's Narrabri gas project in NSW, so it can proceed. Reported by one outlet so far; details of the ruling were not available.",
+   "why": "East-coast gas supply and prices are a factor in household energy bills.",
+   "sources": [
+    {
+     "title": "ABC News business",
+     "url": "https://www.abc.net.au/news/business"
+    }
+   ]
+  }
+ ],
+ "watch": "Monash IVF's ransom deadline is 9am Sunday, and Woolworths has not said when online shopping returns. Watch the ASX open today for how the Wall Street fall lands."
+}
