@@ -1,5 +1,136 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "ASX suffers worst day since March as Australia's cyber attacks spread",
+  "lede": "The ASX 200 fell 2.4% on Friday, its worst day since March, before Wall Street rebounded overnight. Meanwhile, a wave of cyber attacks has hit Wesfarmers, a federal department, Queensland Justice, Woolworths and Monash IVF.",
+  "markets": [
+   {
+    "name": "ASX 200",
+    "value": "8,875",
+    "move": "-2.4%"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7,065",
+    "move": "+0.3%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "23,584",
+    "move": "+1.1%"
+   },
+   {
+    "name": "Brent crude",
+    "value": "~US$85",
+    "move": "about -5%"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Markets",
+    "headline": "ASX 200 drops 2.4%, worst day since March; Wall Street bounces",
+    "summary": "The ASX 200 fell about 2.44% on Friday to 8,874.8, its second-worst day of 2026, after Thursday's Wall Street rout over inflation and rate-hike fears. Materials fell almost 4%, with BHP deep in the red; only utilities and consumer staples rose. The index is down about 3.1% for the week. Overnight, the S&P 500 rose 0.27% to 7,065 and the Nasdaq gained 1.07% to 23,584 as oil fell and investors reconsidered the tech losses, according to Reuters. Brent crude was quoted around US$85, down about 5%. President Trump called the Fed's rate hike 'insane' on Thursday.",
+    "why": "If you hold an index fund or super, your balance is lower than a week ago. One good day on Wall Street after the year's broadest sell-off is not yet a trend.",
+    "sources": [
+     {
+      "title": "Stockhead",
+      "url": "https://stockhead.com.au/news/closing-bell-miners-dig-a-hole-everyone-gets-in/"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+     },
+     {
+      "title": "Small Caps weekly wrap",
+      "url": "https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week"
+     },
+     {
+      "title": "The New Republic",
+      "url": "https://newrepublic.com/feeds/168326/breaking-news"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "Cyber attacks spread: Bunnings, a federal department, Queensland Justice, Woolworths, Monash IVF",
+    "summary": "Wesfarmers confirmed a third party accessed a Bunnings database holding details of about 70,000 customers and suppliers. The federal Attorney-General's Department said personal information in its Family Dispute Resolution register was accessed; it is understood to be contained. Queensland's Department of Justice is investigating, with the state minister citing phishing and human error rather than a system breach. Woolworths' online shopping remains offline and it has not confirmed what data was taken in its second incident. Hackers have demanded a ransom from Monash IVF over data on more than 18,000 clients.",
+    "why": "Change any reused passwords, turn on two-factor login, and treat texts or emails mentioning these companies with suspicion, since scammers follow breaches.",
+    "sources": [
+     {
+      "title": "SBS News",
+      "url": "https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t"
+     },
+     {
+      "title": "Daily Mail Australia",
+      "url": "https://www.dailymail.com/news/article-16361347/cyber-attacks-australia-bunnings-woolworths-nab-monash.html"
+     },
+     {
+      "title": "Herald Sun",
+      "url": "https://www.heraldsun.com.au/news/victoria/chemist-warehouse-pulls-website-offline-as-cyberattacks-hit-major-australian-retailers/news-story/94af97ca5fad4c362c257020dcac86b8"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "AI financing worries: Nscale reportedly pauses Anthropic data centre as Nvidia slides",
+    "summary": "Nvidia-backed Nscale has reportedly suspended construction of its Monarch Compute Campus in West Virginia, central to a US$45bn computing agreement with Anthropic. Nvidia fell about 5.5% and other AI infrastructure stocks including CoreWeave and Nebius also dropped on 10 December as investors questioned debt-funded data centre expansion. One report says OpenAI's revenue is about 20% below its internal fourth-quarter target, which is a single report. Disclosure: Anthropic makes the AI that helps write this brief.",
+    "why": "The AI build-out is propping up a large share of the market, and your super probably owns a slice of it.",
+    "sources": [
+     {
+      "title": "Beinsure",
+      "url": "https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/"
+     },
+     {
+      "title": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-11-132900064.html"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Trump hosts G20 in Miami as Iran and Ukraine talks stall",
+    "summary": "Trump hosts the G20 at his Miami resort, and China has confirmed Xi Jinping will attend. Euronews says the Iran conflict is at an impasse and Ukraine peace talks have not produced a ceasefire. Overnight Russian strikes killed at least seven people in Ukraine, and a car blast in central Kyiv killed a Ukrainian brigadier general and others, Interfax-Ukraine reported. Gadi Eisenkot has taken office as Israel's prime minister.",
+    "why": "Oil is the link to your costs: hints of a Gulf thaw pull fuel prices down and stalls push them up.",
+    "sources": [
+     {
+      "title": "Euronews",
+      "url": "https://www.euronews.com/2026/12/11/europe-tonight-trumps-miami-g20-gamble-as-israels-new-pm-eyes-an-eu-reset"
+     },
+     {
+      "title": "TRT World",
+      "url": "https://www.trtworld.com/article/564ca29970b1"
+     },
+     {
+      "title": "Colorado Politics",
+      "url": "https://www.coloradopolitics.com/2026/12/11/xi-jinping-will-attend-g20-in-miami-who-else-will-be-there/"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "NIH plans to test GLP-1 drugs for long Covid",
+    "summary": "The US National Institutes of Health plans to investigate GLP-1 drugs, the class that includes weight-loss medicines, as a possible treatment for long Covid, according to Politico's Prescription Pulse newsletter. It is a planned trial, not evidence of benefit, and results are likely some way off.",
+    "why": "It shows how widely GLP-1 drugs are being studied, but a trial is a test, not a treatment.",
+    "sources": [
+     {
+      "title": "Politico",
+      "url": "https://www.politico.com/newsletters/prescription-pulse/2026/12/11/nih-to-probe-glp-1-for-long-covid-relief-01205721"
+     }
+    ]
+   }
+  ],
+  "watch": "The Monash IVF ransom deadline is 9am Sunday, Woolworths hasn't said when online shopping returns, and Monday's ASX open will show whether Wall Street's bounce holds.",
+  "seconds": 239,
+  "words": 619,
+  "engine": "kokoro",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-12.mp3",
+  "bytes": 1835880
+ },
+ {
   "date": "2026-12-11",
   "title": "Wall Street sinks about 3% as Fed hikes and AI jitters bite",
   "lede": "US stocks fell about 3% after the Fed's hike and sticky inflation, putting the ASX on track for a weak open. At home, the mid-year budget update showed a smaller deficit but a weaker jobs outlook, while a wave of cyber attacks hit Woolworths and Monash IVF.",
