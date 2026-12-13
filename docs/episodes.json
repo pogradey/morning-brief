@@ -1,5 +1,150 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "Monash IVF ransom deadline passes as Australia's cyber attack wave grinds on",
+  "lede": "The deadline hackers set for Monash IVF patient data passed on Sunday with no word from the company, while Woolworths warns of supply gaps into next week. The G20 opens in Miami with Trump and Xi meeting on Tuesday.",
+  "markets": [
+   {
+    "name": "ASX 200 (Fri close)",
+    "value": "~8,875",
+    "move": "-3%+ for the week"
+   },
+   {
+    "name": "S&P 500 (Fri close)",
+    "value": "7,066",
+    "move": "+0.3% (week -3.2%)"
+   },
+   {
+    "name": "Nasdaq (Fri close)",
+    "value": "23,588",
+    "move": "+1.1% (week -2.5%)"
+   },
+   {
+    "name": "Dow (Fri close)",
+    "value": "48,994",
+    "move": "-0.3% (week -3.5%)"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "~US$47,800",
+    "move": "-0.2%"
+   },
+   {
+    "name": "Brent crude",
+    "value": "~US$85",
+    "move": "fell about 6% on Friday"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Politics",
+    "headline": "Monash IVF ransom deadline passes with no update as cyber attacks hit nearly 30 Australian organisations",
+    "summary": "Hackers threatened to publish data on about 18,000 Monash IVF patients, said to include health records, pregnancy results, financial records and donor information, unless a ransom was paid by 9am Sydney time on Sunday. The company, which holds an interim NSW Supreme Court injunction against sharing the data, had not said whether it would pay and issued no update on Sunday morning. Woolworths says supply gaps will continue into next week, worst in Queensland, with online shopping and the Everyday Rewards app still offline. David Jones is also investigating a breach. Nine News counts close to 30 companies and agencies hit. CommBank says its Saturday outage was a technical fault, not a cyber incident.",
+    "why": "Change reused passwords, turn on two-factor login, and treat any message mentioning these brands as a possible scam.",
+    "sources": [
+     {
+      "title": "Nine News",
+      "url": "https://www.nine.com.au/australia-news/cyberattacks-nervous-wait-for-thousands-of-australians-as-monash-ivf-ransom-deadline-looms-20261213-p61lz8.html"
+     },
+     {
+      "title": "AAP",
+      "url": "https://aapnews.aap.com.au/news/fears-cyberattacks-here-to-stay-as-hacks-deepen"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "Chalmers' mid-year budget update: $13.2bn in net savings, smaller deficit, NDIS and infrastructure cuts",
+    "summary": "Treasurer Jim Chalmers delivered the Mid-Year Economic and Fiscal Outlook on Friday, calling it the most responsible mid-year update on record, with $13.2 billion in net savings over four years. This year's deficit is forecast at $25.1 billion (0.8% of GDP), down from $31.5 billion in May. The update winds back or delays spending on the NDIS, infrastructure and other areas, and includes higher unemployment forecasts and higher visa fees. Commentators are split on whether the savings are big enough to help the Reserve Bank bring down inflation.",
+    "why": "If inflation stays high, interest rates and rent stay under pressure for longer.",
+    "sources": [
+     {
+      "title": "SBS News",
+      "url": "https://www.sbs.com.au/news/article/treasurer-jim-chalmers-announces-savings-in-the-mid-year-economic-and-fiscal-outlook/m1dhowkqi"
+     },
+     {
+      "title": "The Conversation",
+      "url": "https://theconversation.com/the-governments-budget-savings-are-modest-it-could-have-done-more-298714"
+     },
+     {
+      "title": "Capital Brief",
+      "url": "https://www.capitalbrief.com/briefing/treasurer-claims-budget-update-most-responsible-on-record-f73e621b-c523-4c7a-b2e3-af04b4e8b8de/"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "ANU poll: satisfaction with Australia's direction falls to 44%, financial stress at a record",
+    "summary": "The Australian National University's ANUpoll surveyed 3,574 people in October and November. Satisfaction with the direction of the country fell to 44% from 46.6% in June, the third poll in a row with more people dissatisfied than satisfied. Financial stress reached 35.9%, the highest in the series, and confidence in the federal government is 26.3%. The Liberal Party became the most popular of the five parties, while Labor's rating slipped to 4.09 out of 10.",
+    "why": "Cost of living is driving the mood, which shapes how aggressive the government and opposition are on housing, tax and spending.",
+    "sources": [
+     {
+      "title": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-14/anupoll-dissatisfaction-grows/107494582"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "G20 opens in Miami; Trump to host Xi for dinner on Tuesday",
+    "summary": "The two-day G20 leaders' summit starts Monday at Trump National Doral Miami. Chinese President Xi Jinping arrived on Sunday and will have dinner with President Donald Trump on Tuesday, their fourth meeting this year, which US officials describe as a stocktaking of trade ties. The White House says no major announcements are expected. Trump says Russian President Vladimir Putin will join by video.",
+    "why": "A holding US-China trade truce keeps tariffs steady and supports the Australian dollar; a breakdown would do the opposite.",
+    "sources": [
+     {
+      "title": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/asia-pacific/chinese-president-xi-jinping-arrives-in-miami-for-g20-summit/4157603"
+     },
+     {
+      "title": "South China Morning Post",
+      "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+     },
+     {
+      "title": "DW",
+      "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Nvidia and Anthropic's money ties raise AI financing questions",
+    "summary": "Nvidia bought about US$10 billion of Anthropic shares alongside Anthropic's record IPO last month, days before Nvidia's board reinstated chief executive Jensen Huang on 23 November after an 11-day absence, Fortune reports. The two companies are financially linked even as they disagree on chip exports to China. Commentators warn that Nvidia investing in and lending to its customers creates financial risk if the AI boom stalls. Disclosure: Anthropic makes the AI that helps write this brief.",
+    "why": "AI stocks make up a large share of index funds, so AI financing worries can move your super balance.",
+    "sources": [
+     {
+      "title": "Fortune",
+      "url": "https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang/"
+     },
+     {
+      "title": "Taipei Times (opinion)",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/14/2003869412"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "Lilly's retatrutide beats Zepbound in head-to-head obesity trial",
+    "summary": "Eli Lilly says retatrutide produced 25.7% weight loss at 80 weeks in a Phase 3 trial, versus 20.3% for Zepbound. More people stopped treatment due to side effects on retatrutide (7.9% versus 3.9%). Lilly plans to file for US approval in the first quarter of 2027, and detailed results are yet to be published in a peer-reviewed journal.",
+    "why": "A stronger obesity drug is years from reaching Australia, but it signals where weight-loss treatment is heading.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
+     }
+    ]
+   }
+  ],
+  "watch": "The G20 talks today and tomorrow and the Trump-Xi dinner on Tuesday, plus whether Monash IVF's data surfaces online. US markets also face Oracle and Micron earnings and retail sales this week.",
+  "seconds": 278,
+  "words": 770,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-14.mp3",
+  "bytes": 2320680
+ },
+ {
   "date": "2026-12-13",
   "title": "Monash IVF ransom deadline hits as cyber attacks spread across Australia",
   "lede": "Hackers set a 9am Sunday deadline to publish data on about 18,000 Monash IVF patients, as nearly 30 Australian companies and agencies have now been hit. Wall Street ended its worst week in months, and a fragile holiday ceasefire in Ukraine is on the table before the G20 in Miami.",
@@ -2613,23 +2758,5 @@
   ],
   "audio": "audio/2026-11-27.mp3",
   "bytes": 2262744
- },
- {
-  "date": "2026-11-13",
-  "title": "Sound check: your brief starts tomorrow",
-  "markets": [],
-  "stories": [
-   {
-    "tag": "Tech",
-    "headline": "This is a sound check, not news",
-    "why": "Real episodes start with the next morning run.",
-    "sources": []
-   }
-  ],
-  "watch": "Tomorrow's first real episode.",
-  "seconds": 35,
-  "words": 102,
-  "audio": "audio/2026-11-13.mp3",
-  "bytes": 275688
  }
 ]
