@@ -1,0 +1,37 @@
+HOSTA: Good morning Pearce. It's Tuesday the fifteenth of December.
+HOSTB: And the big one is still the cyber crisis. [surprise-oh] Monash IVF's stolen patient data is now online, and Woolworths has put a number on the damage.
+HOSTA: Money first. The A S X two hundred finished Monday flat, at about eight thousand eight hundred and sixty-six. Woolworths fell five per cent.
+HOSTB: Wall Street was uglier. The S and P five hundred dropped one point two per cent to about six thousand nine hundred and eighty-four, and the Nasdaq fell a similar amount. The Dow lost about one per cent.
+HOSTA: It started the day green, then tech sold off again over worries about how the A I buildout gets paid for. The US ten-year yield is around four point eight five per cent.
+HOSTB: [question-en] And the big test came after the bell?
+HOSTA: Yes. Oracle beat on revenue, about twenty-two billion US dollars versus twenty-one point three expected, and cloud infrastructure grew roughly a hundred and forty per cent. The shares rose around three per cent after hours.
+HOSTB: For your super, that's the first sign the A I sell-off might steady. One result won't settle it.
+HOSTA: Right. Micron reports on Thursday, and it's another big test for chip stocks, which are heavily weighted in index funds.
+HOSTB: [sigh] So a volatile week for anyone watching their balance.
+HOSTA: Now the hacks. Monash IVF confirmed hackers published stolen patient data after it refused to pay. The hackers claim it covers more than eighteen thousand people, though the company hasn't confirmed that figure.
+HOSTB: It includes Medicare numbers and bank details, and the company has a New South Wales court injunction against sharing it. Its chief executive called it a deeply personal violation.
+HOSTA: Woolworths says it has lost about one hundred and eighty million dollars in sales since the eighth. Online shopping is still off, and it can't say when it'll return.
+HOSTB: Bloomberg reports the outage is also rattling farm supply chains just before Christmas. Suppliers can't deliver, so shelves are thin in some stores.
+HOSTA: Coles says it's boosting stock in Queensland, Tasmania and Western Australia, where shortages are worst.
+HOSTB: [dissatisfaction-hnn] And Origin Energy and Bunnings have both reported new breaches. Australia Post data is reportedly for sale online.
+HOSTA: So treat any message mentioning these brands as a possible scam. Use two-factor login, and change reused passwords.
+HOSTB: Related, the Prime Minister met the bosses of OpenAI, Anthropic and Google at the G twenty in Miami on Sunday.
+HOSTA: Anthony Albanese says humans must stay in control, and wants those companies working with our security agencies. OpenAI says it found no link between its models and the attacks.
+HOSTB: And a quick disclosure, Anthropic makes the A I that helps write this brief.
+HOSTA: Fair. Leaders at the summit also found some early agreement on the need for A I guardrails, according to the Associated Press.
+HOSTB: Early is the key word there. Nothing binding yet.
+HOSTA: Next, interest rates. NAB now expects the Reserve Bank to start cutting in May, not August, with four cuts next year taking the cash rate to three point eight five per cent.
+HOSTB: That's one bank's forecast, not a decision, and other economists see a slower, bumpier path. But if it's right, mortgage repayments ease in the second half of next year.
+HOSTA: [question-en] The catch?
+HOSTB: The Fed hiked last week, and the cyber attacks are already adding to economic uncertainty, according to Treasurer Jim Chalmers. Rates could still surprise.
+HOSTA: Health now. The US drug regulator has approved Eli Lilly's weight-loss pill, Foundayo, for type 2 diabetes as well.
+HOSTB: It's a once-a-day pill you can take with food, unlike the Ozempic pill, which needs fasting. In trials it cut blood sugar markers by up to one point nine percentage points.
+HOSTB: That matters because plenty of people skip daily tablets when they come with rules about eating.
+HOSTA: Common side effects are the usual gut ones, like nausea and diarrhoea. It's a US approval, so check local availability and talk to a doctor.
+HOSTB: World news. President Trump hosts Xi Jinping for dinner in Miami at the end of the G twenty, which is Wednesday morning our time.
+HOSTA: The White House says no major announcements are expected, but both sides want to extend the trade truce, which runs out on the tenth of January.
+HOSTB: [confirmation-en] For you, a truce that holds keeps tariffs steady, which helps the Aussie dollar and our exporters.
+HOSTA: One to watch. The Trump and Xi dinner, plus US producer prices tonight and retail sales on Wednesday.
+HOSTB: Those numbers decide how hard the Fed keeps pushing, and what that means for your shares.
+HOSTA: That's your Tuesday, Pearce.
+HOSTB: See you tomorrow morning.
