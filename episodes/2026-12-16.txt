@@ -1,0 +1,37 @@
+HOSTA: Good morning Pearce. It's Wednesday the sixteenth of December.
+HOSTB: And the big one is still the cyber crisis. [surprise-oh] Woolworths shelves are emptying, and the hacks keep spreading.
+HOSTA: Money first. The A S X two hundred fell point three per cent on Tuesday to about eight thousand eight hundred and thirty-eight. The big banks did most of the damage.
+HOSTB: The Aussie dollar slipped to about sixty-four and a half US cents. Brent crude is near eighty-five dollars, close to its lowest since early August.
+HOSTA: Wall Street was worse. The Dow lost one point six per cent, the S and P five hundred fell one point three, and the Nasdaq dropped almost one per cent.
+HOSTB: [question-en] Even though Oracle jumped?
+HOSTA: Yes. Oracle surged after a stronger revenue forecast, but it didn't lift the rest of tech. Nvidia hit a fresh low for the year.
+HOSTB: And Bitcoin slid to about forty-four thousand US dollars. Rough week for anyone holding risk.
+HOSTA: Now the hacks. Woolworths told the stock exchange it has lost about one hundred and eighty million dollars in sales. Online shopping is still off, and shelves are bare in some capital cities.
+HOSTB: It's spreading to suppliers too. Inghams, the big chicken producer, says it could take a hit of up to twenty million dollars, largely because of the Woolworths outage.
+HOSTA: Meanwhile Monash IVF's stolen patient data has been published online, despite a court injunction. News dot com dot au reports that stolen Woolworths customer data, covering fourteen million people, is up for sale on a hacker forum.
+HOSTB: Woolworths shares are still down almost ten per cent since the first breach, according to the Straits Times. A federal M P is now telling it to keep less customer data in the first place.
+HOSTA: And the list keeps growing. News dot com dot au reports that NSW Legal Aid, NSW Police and TAFE are the latest to be hit, and that Australia Post data is being sold for about fifteen thousand US dollars.
+HOSTB: [dissatisfaction-hnn] That's a lot of people. Expect scam texts. If a message mentions these brands, don't click, and turn on two-factor login.
+HOSTA: Next, why your super is wobbling. US wholesale prices came in hotter than hoped.
+HOSTB: Headline producer prices fell point one per cent in November, but only because energy got cheaper. The core measure rose point four per cent, and is up four point nine per cent on last year.
+HOSTA: So the Fed could raise rates again in January, according to Yahoo Finance. Goldman Sachs has lifted its chance of a US recession to twenty per cent.
+HOSTB: For you, higher US rates tend to hit share prices and the Aussie dollar, and that flows into index funds and super.
+HOSTA: Staying with Nvidia. Reuters reports, citing two sources, that it has paused China shipments of several chips that comply with US export rules.
+HOSTB: Nobody has said why, and Nvidia hasn't commented. On Thursday, US Commerce Secretary Howard Lutnick faces a Senate committee over Chinese access to Nvidia chips.
+HOSTA: Now the G twenty in Miami, where A I is suddenly the main topic. Finland's president warned of an A I catastrophe within six months.
+HOSTB: [surprise-ah] Six months?
+HOSTA: That's his warning. Britain's Prime Minister Andy Burnham said a dangerous A I incident could be weeks away. Canada's Mark Carney wants a new international body on A I risks.
+HOSTB: And Donald Trump says the US rejects a globalist regime, but floated working with China on guardrails. Anthony Albanese told tech bosses to be part of the fix for the hacking wave.
+HOSTA: Quick disclosure, Anthropic makes the A I that helps write this brief.
+HOSTB: Fair. For you, nothing binding has been agreed. But rules on A I will shape your jobs and the apps you use.
+HOSTA: Health next. The US drug regulator approved Galleri, the first blood test that screens for multiple cancers at once.
+HOSTB: [question-en] Does it actually catch them?
+HOSTA: Not always. One trade report says it misses about two in three cancers, and many specialists say its benefit isn't proven. It supplements routine screening for people over fifty.
+HOSTB: So it's not a replacement for the tests your doctor recommends. It's a US approval, so check what's available here.
+HOSTA: World news. Donald Trump hosts Xi Jinping for a private dinner in Miami, which lands about now in Sydney.
+HOSTB: The White House says to expect no announcements. Trump says he thinks they'll extend the trade truce, which runs out on the tenth of January.
+HOSTA: [confirmation-en] A truce that holds keeps tariffs steady, which helps exporters and the Aussie dollar. We don't know the outcome yet.
+HOSTB: One to watch. Whatever comes out of that dinner, plus Lutnick's Senate appearance on Thursday.
+HOSTA: Both could move chip stocks, and that moves your super.
+HOSTB: That's your Wednesday, Pearce.
+HOSTA: See you tomorrow morning.
