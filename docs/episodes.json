@@ -1,5 +1,174 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "Woolworths online shopping off until 2027 as the hack wave grows",
+  "lede": "Woolworths says online shopping and its rewards app will stay offline until the new year, with about 50 Australian organisations hit this month. Wall Street rebounded, but the ASX 200 fell again and the Australian dollar hit an 18-month low.",
+  "markets": [
+   {
+    "name": "ASX 200",
+    "value": "8,721.8",
+    "move": "-1.32%"
+   },
+   {
+    "name": "AUD/USD",
+    "value": "64.24 US cents",
+    "move": "down from 64.55"
+   },
+   {
+    "name": "S&P 500",
+    "value": "6,973",
+    "move": "+1.16%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "23,449",
+    "move": "+1.48%"
+   },
+   {
+    "name": "Dow",
+    "value": "47,914",
+    "move": "+0.42%"
+   },
+   {
+    "name": "Brent crude",
+    "value": "about US$84",
+    "move": "reported, intraday"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Economy",
+    "headline": "Woolworths says online shopping won't return until 2027",
+    "summary": "Woolworths said its online shopping and rewards services will stay offline until the new year while systems remain down and the criminal investigation continues. Reuters reports the hacks have cost about A$180m in lost sales, and the Guardian estimates about $30m a day. Hackers accessed a database of 14 million customer records, though AFP reports credit card details were not accessed. Shelves remain bare in parts of Sydney and Brisbane. Slater and Gordon says it is considering a class action. The BBC, citing a list from cyber firm IronSights, says around 50 Australian organisations have been hit this month.",
+    "why": "Expect scam texts and emails that mention these brands. Skip links, switch on two-factor login and change any reused passwords.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/"
+     },
+     {
+      "title": "BBC",
+      "url": "https://www.bbc.com/news/articles/c804w0xqr0dqo"
+     },
+     {
+      "title": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+     },
+     {
+      "title": "France 24 (AFP)",
+      "url": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "Wall Street bounces, but the ASX and Aussie dollar keep sliding",
+    "summary": "The S&P 500 rose 1.16% to 6,973 and the Nasdaq gained 1.48%, recovering part of Tuesday's sell-off. The ASX 200 fell 1.32% to 8,721.8, its seventh fall in eight sessions, led by the big banks. The Australian dollar slipped to about 64.2 US cents, an 18-month low, according to TMGM. US retail sales were reported flat. One adviser told CNBC the Fed is hiking, earnings are flattening and cash pays about 4%, so the rebound may not last. Bloomberg reports Bitcoin is down about 50% in 2026.",
+    "why": "A weaker Aussie dollar makes overseas travel and imports dearer, and index funds in your super are still swinging with the tech sector.",
+    "sources": [
+     {
+      "title": "Commonwealth Bank / AAP",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-fall-fourth-day-cyber-ai-worries.html"
+     },
+     {
+      "title": "India Gazette (Wall Street close)",
+      "url": "https://www.indiagazette.com/news/279508346/u-s-stocks-rebound-wednesday-after-days-of-extensive-losses"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+     },
+     {
+      "title": "TMGM",
+      "url": "https://www.tmgm.com/eng/analysis/market-news/article/australian-dollar-slides-to-18-month-low-ahead-of-employment-data-202612161555"
+     },
+     {
+      "title": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/bitcoin-s-50-rout-in-2026-deals-blow-to-its-hedging-credentials"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Beijing says Trump promised more chip exports after Xi dinner",
+    "summary": "Donald Trump and Xi Jinping dined for nearly two and a half hours in Miami after the G20. China's foreign ministry readout says Trump told Xi the US is willing to export more chips to China and that US policy on Taiwan has not changed. The White House had not released its own account. The excerpts reported do not mention extending the US-China trade truce, which expires on 10 January. Nvidia is under bipartisan scrutiny over chips reaching China, and Reuters reports it paused some China shipments, citing two sources.",
+    "why": "A chip deal would help Nvidia, which sits inside most index funds. The truce deadline matters for tariffs, exporters and the Aussie dollar.",
+    "sources": [
+     {
+      "title": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/"
+     },
+     {
+      "title": "Politico",
+      "url": "https://www.politico.com/news/2026/12/16/china-trump-semiconductors-taiwan-xi-dinner-01214203"
+     },
+     {
+      "title": "Newsweek",
+      "url": "https://www.newsweek.com/trumps-chip-offer-to-xi-sets-up-new-clash-with-congress-12830546"
+     },
+     {
+      "title": "AP News",
+      "url": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "Lutnick faces the Senate over Nvidia chips reaching China",
+    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Thursday US time about export controls. Senators Elizabeth Warren, Andy Kim, John Kennedy and Jim Banks wrote to him asking him to revoke or suspend active export licences for Nvidia AI chips bound for China and Southeast Asian intermediaries. US and Singaporean authorities are investigating Megaspeed over possible chip smuggling. Nvidia chief executive Jensen Huang told the same committee earlier this month that he did not know how chips ended up in China.",
+    "why": "Tighter export rules would hit Nvidia's sales and could move chip stocks, which are heavily weighted in index funds.",
+    "sources": [
+     {
+      "title": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm742kd8j9qyo"
+     },
+     {
+      "title": "Newsweek",
+      "url": "https://www.newsweek.com/trumps-chip-offer-to-xi-sets-up-new-clash-with-congress-12830546"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "US states sue Anthropic, OpenAI, Meta and others over AI safety oversight",
+    "summary": "A bipartisan group of state attorneys general sued leading AI companies on Wednesday in federal court in Rhode Island. CNBC counts four states; Reuters counts five. The suit names Anthropic, OpenAI, Meta, SpaceX, Google and Alphabet, plus Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai. The states want a court to require independent safety oversight of high-risk models and have sought a preliminary injunction. They are not seeking money. The companies had not responded when it was reported. Disclosure: Anthropic makes the AI that helps write this brief.",
+    "why": "It is the first big attempt to regulate frontier AI through the courts, and the outcome could shape the AI tools you use at work.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+     },
+     {
+      "title": "Investing.com (Reuters)",
+      "url": "https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "Merck says its cholesterol pill plus a statin beat either alone",
+    "summary": "Merck says a 996-patient Phase 3 trial found its oral PCSK9 inhibitor Lipfendra (enlicitide) combined with the statin rosuvastatin cut LDL cholesterol more at week 8 than either drug alone, with no new safety signals. The topline company release gave no percentages and full results have not been published. Lipfendra alone was approved in the US in July, and Europe's CHMP recommended approval on 11 December. It is not yet available in Australia.",
+    "why": "If it holds up, a pill could replace injections for people whose cholesterol stays high on a statin. Ask your doctor if it runs in your family.",
+    "sources": [
+     {
+      "title": "Mugglehead (reporting Merck release)",
+      "url": "https://mugglehead.com/merck-lipfendra-rosuvastatin-coralreef-combination-phase-3/"
+     }
+    ]
+   }
+  ],
+  "watch": "Australia's November jobs report is due at 11:30am Sydney time. Economists expect unemployment to hold at 4.9% and employment to rise about 25,000. A 5.0% reading would likely hit the Aussie dollar and keep Reserve Bank rate cuts further away.",
+  "seconds": 280,
+  "words": 774,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-17.mp3",
+  "bytes": 2319336
+ },
+ {
   "date": "2026-12-16",
   "title": "Woolworths shelves empty as Australia's hack wave spreads",
   "lede": "Woolworths says the cyber crisis has cost it about $180m in sales, and the list of hacked organisations keeps growing. Wall Street fell again as hot US wholesale inflation revived talk of a January Fed hike.",
