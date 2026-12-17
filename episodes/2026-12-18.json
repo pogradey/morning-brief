@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-18",
+  "title": "Wall Street surges as Lutnick's Nvidia hearing finds no smoking gun",
+  "lede": "US stocks had their best day in weeks after Commerce Secretary Howard Lutnick's Senate grilling over Nvidia chips produced no new bombshell. Back home, unemployment fell to 4.8% but the jobs mix was weak, and the Woolworths cyber crisis kept widening.",
+  "markets": [
+    {"name": "ASX 200", "value": "8,724.4", "move": "+0.03%"},
+    {"name": "AUD/USD", "value": "about 64.05 US cents", "move": "near 18-month low"},
+    {"name": "S&P 500", "value": "7,197", "move": "+3.2% (preliminary)"},
+    {"name": "Nasdaq", "value": "24,423", "move": "+4.2% (preliminary)"},
+    {"name": "Dow", "value": "up more than 1,000 points", "move": "about +2%"}
+  ],
+  "stories": [
+    {
+      "tag": "Markets",
+      "headline": "Wall Street jumps 3% as Nvidia soars after Lutnick hearing",
+      "summary": "The S&P 500 gained about 3.2% to roughly 7,197 and the Nasdaq rose about 4.2%, according to preliminary Reuters data, while the Dow added more than 1,000 points. Nvidia rose about 10% as investors concluded Commerce Secretary Howard Lutnick's combative Senate Banking Committee hearing on how advanced chips reached China produced no smoking gun. CNN reports Nvidia added roughly US$300bn in market value. Strategists warned it is too early for an all-clear: the S&P 500 is still about 8% below its October high. After the close, Micron beat estimates with revenue up more than 360% to US$63.6bn, but its shares fell about 4% in after-hours trading.",
+      "why": "Nvidia sits inside most index funds and super options, so one hearing moved your balance. Micron's after-hours slide hints at how jumpy this rally is.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"},
+        {"title": "CNN", "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks"},
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"}
+      ]
+    },
+    {
+      "tag": "Politics",
+      "headline": "Lutnick deflects blame as senators seek Nvidia board testimony",
+      "summary": "Lutnick defended his record in a combative hearing, shifting blame to other officials and the previous administration, and said the Chinese businesswoman at the centre of the Nvidia probe will soon be indicted by the Justice Department. Republican chairman Tim Scott said the committee will seek testimony from Nvidia's board and general counsel. Senators from both parties pressed Lutnick on why Megaspeed, a major Nvidia customer, was not added to a US export blacklist for months despite being investigated for suspected chip diversion to China.",
+      "why": "The scandal is not over, so chip stocks, and the index funds that hold them, can still swing on the next hearing.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/"},
+        {"title": "AP", "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"},
+        {"title": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "Unemployment falls to 4.8%, but full-time work drops",
+      "summary": "The seasonally adjusted unemployment rate fell to 4.8% in November from 4.9%, below the 4.9% economists expected, the Australian Bureau of Statistics said. Employment rose by about 18,000 after two months of falls, but full-time employment fell by about 42,000 while part-time employment rose by about 60,000. The number of unemployed fell by 4,200 to 747,800, and youth unemployment edged down to 11.2%, according to the Guardian. The trend unemployment rate held at 4.8%. The Reserve Bank held the cash rate this month, citing a cooling labour market more than inflation.",
+      "why": "A softer full-time job market is why the RBA isn't rushing in either direction, and it matters for job-hunting, rent and your rate outlook.",
+      "sources": [
+        {"title": "Australian Bureau of Statistics", "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"},
+        {"title": "The Guardian Australia", "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living"},
+        {"title": "Mortgage Professional Australia", "url": "https://www.mpamag.com/au/news/general/unemployment-rate-dips-to-48-as-rba-keeps-eye-on-jobs/601399"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "Woolworths hack: a $700m sales hit, a Senate inquiry and more breaches",
+      "summary": "Woolworths shares are down about 11% since the first breach, wiping about A$5.8bn from its value, Bloomberg reports. Citi analyst Adrian Lemme estimates the prolonged online shutdown could strip around A$700m from sales. The AFR reports chief executive Amanda Bardwell cannot guarantee hackers have been fully expelled. The wave is spreading: NIB says its World Nomads service was compromised, Origin disclosed a second breach, and TAFE NSW reported one. Woolworths will face a Senate inquiry, the Sydney Morning Herald reports, and Prime Minister Anthony Albanese says he will convene National Cabinet on AI and the breaches.",
+      "why": "Expect scam texts and emails using the stolen details. Don't click links, and switch on two-factor login.",
+      "sources": [
+        {"title": "Bloomberg via Claims Journal", "url": "https://www.claimsjournal.com/news/national/2026/12/17/341896.htm"},
+        {"title": "Australian Financial Review", "url": "https://www.afr.com/companies/retail/woolworths-ceo-can-t-guarantee-hackers-expelled-from-its-systems-20261217-p61n5t"},
+        {"title": "The Sydney Morning Herald", "url": "https://www.smh.com.au/politics/federal/food-security-and-farmer-compensation-on-agenda-for-senate-woolworths-probe-20261217-p61na3.html"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "G20 ends with Trump-Xi chip talk, but the trade truce is still unconfirmed",
+      "summary": "After a private dinner with Xi Jinping, China's Xinhua said the two countries agreed to cooperate in the chip sector. Trump said the US is willing to cooperate on 'non-elite' chips, that Taiwan was barely discussed, and that Xi is inclined to act on AI guardrails. It remains unclear whether they made progress extending the trade truce, which expires on 10 January. Trump also announced trade pacts with India and Vietnam, but Western leaders' demands that Russia end the war in Ukraine overshadowed them.",
+      "why": "If the tariff truce lapses, exporters and the Australian dollar are exposed. 10 January is the date to watch.",
+      "sources": [
+        {"title": "The Jakarta Post (Reuters)", "url": "https://www.thejakartapost.com/world/2026/12/17/g20-leaders-diverge-from-trump-us-and-china-discuss-trade"},
+        {"title": "Newsquawk", "url": "https://www.newsquawk.com/daily/5910-eu-market-open-equities-continue-gains-on-ai-deal-flurry-ahead-of-super-thursday"}
+      ]
+    },
+    {
+      "tag": "Tech",
+      "headline": "Google to pay record US$1bn over AI search for kids",
+      "summary": "Google agreed to pay US$1bn to settle Federal Trade Commission claims that it turned on AI features in search by default for children under 13 without proper notice to parents, according to court documents reported by Reuters. It is the largest settlement under the US children's privacy law (COPPA). Google will let school administrators worldwide choose a version of search without AI Overviews, AI Mode or Lens, and parents will get the same controls through Family Link.",
+      "why": "Regulators are now putting a price on AI rollouts, and rules like these will shape the AI tools you use at work and school.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"},
+        {"title": "The Record", "url": "https://therecord.media/google-ai-overview-ftc"}
+      ]
+    },
+    {
+      "tag": "Health",
+      "headline": "Galleri cancer blood test: new trial figures",
+      "summary": "Following the US approval of Galleri, the first multi-cancer detection blood test, Oregon Health and Science University, the trial's largest enrolment site, says 77% of people who tested positive were ultimately diagnosed with cancer, and the test correctly predicted the cancer's location 94.3% of the time. The trial evidence comes from PATHFINDER 2 and the UK's NHS-Galleri study. The release is from an institution involved in the research. The test is approved for adults 50 and over as an addition to, not a replacement for, routine screening.",
+      "why": "This adds detail to yesterday's mixed picture: it's US-approved and an add-on, so keep up the screening your doctor recommends.",
+      "sources": [
+        {"title": "OHSU", "url": "https://news.ohsu.edu/2026/12/17/fda-approves-cancer-detection-blood-test-backed-by-ohsu-knight-cancer-institute-research"}
+      ]
+    }
+  ],
+  "watch": "Micron shares trade again on Wall Street tonight (Sydney time) after falling about 4% after hours; it will show whether the chip rally holds before the ASX opens on Monday. The US-China trade truce expires on 10 January."
+}
