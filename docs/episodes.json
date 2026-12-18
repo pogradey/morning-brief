@@ -1,5 +1,161 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "Cyber crisis spreads to farmers as Albanese calls emergency National Cabinet",
+  "lede": "The cyber attacks that crippled Woolworths are now hurting farmers and suppliers, and the Prime Minister will convene National Cabinet next week. Markets had a mixed week: Wall Street rallied hard while the ASX fell for a second straight week.",
+  "markets": [
+   {
+    "name": "ASX 200",
+    "value": "8,770.9",
+    "move": "+0.53% (down for the week)"
+   },
+   {
+    "name": "AUD/USD",
+    "value": "about 64.5 US cents",
+    "move": "slightly higher"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7,300",
+    "move": "+1.4% (+3.3% for the week)"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "24,888",
+    "move": "+1.9% (+5.5% for the week)"
+   },
+   {
+    "name": "Bitcoin",
+    "value": "about US$45,600",
+    "move": "-1.1%"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Economy",
+    "headline": "Cyber attacks hit farmers and suppliers as Albanese calls National Cabinet",
+    "summary": "The Financial Times reports Woolworths lost A$180 million in sales between 8 and 13 December, with analysts warning festive-period revenue could end up about A$1 billion lower; shares are down about 15% this month. Dairy farmers are dumping milk, Inghams says it faces a hit of up to A$20 million, and pork producers were told to halve deliveries. Home Affairs Minister Tony Burke says investigators are focused on organised crime but have not ruled out state-sponsored actors, and warned more attacks are likely. Prime Minister Anthony Albanese will convene an emergency National Cabinet next week, and Nationals senator Ross Cadell has begun steps towards a Senate inquiry into farmer compensation.",
+    "why": "With inflation already at 4.9%, supply disruption can push food prices higher. Expect scam texts: avoid links and turn on two-factor login.",
+    "sources": [
+     {
+      "title": "Financial Times",
+      "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535"
+     },
+     {
+      "title": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/food-security-and-farmer-compensation-on-agenda-for-senate-woolworths-probe-20261217-p61na3.html"
+     },
+     {
+      "title": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-17/labor-resists-urging-citizens-to-stockpile-cyber-attacks/107509882"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "ASX bounces but still falls for the week; Wall Street surges despite Micron",
+    "summary": "The S&P/ASX 200 closed up 0.53% at 8,770.9 on Friday as banks snapped a seven-session losing run, but it still recorded a second straight weekly decline, according to IBTimes Australia citing Reuters and Market Index. On Wall Street the S&P 500 rose 1.4% to 7,300.19 and the Nasdaq 1.9% to 24,888.18, taking the week's gains to 3.3% and 5.5% respectively, per Investing.com. Micron beat estimates but its outlook underwhelmed and shares fell about 6%.",
+    "why": "Your index funds and super track these moves, and the ASX still looks fragile heading into the holidays.",
+    "sources": [
+     {
+      "title": "IBTimes Australia",
+      "url": "https://www.ibtimes.com.au/australian-shares-banks-technology-stocks-rebound-1880875"
+     },
+     {
+      "title": "Investing.com (Reuters)",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
+     },
+     {
+      "title": "Kalkine Media",
+      "url": "https://kalkinemedia.com/au/stocks/bluechip/asx-200-closes-higher-as-banks-and-tech-stocks-rebound-but-week-ends-in-the-red"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "Westpac warns the economy may have shrunk this quarter",
+    "summary": "Westpac economists have warned Australia's economy may have contracted in the current quarter, reported by Stockhead via IBTimes Australia. It is a single-source report. Thursday's jobs data showed unemployment falling to 4.8% in November, which local media say trimmed hopes of Reserve Bank rate cuts.",
+    "why": "A weak economy without rate relief is a hard mix for borrowers and renters.",
+    "sources": [
+     {
+      "title": "IBTimes Australia",
+      "url": "https://www.ibtimes.com.au/australian-shares-banks-technology-stocks-rebound-1880875"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Nvidia makes cloud providers report suspected export-control breaches",
+    "summary": "CNBC reports, citing documents it has seen, that Nvidia now asks AI cloud providers to report known or suspected violations of US export controls and to vet their customers' customers. The move follows tighter US rules on Chinese access to advanced chips and the chip-smuggling scandal in Washington. Providers say the extra checks are likely to slow some chip shipments.",
+    "why": "Nvidia sits inside most index funds, so shipment delays can show up in your super.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "US and China dispute what Trump told Xi about Taiwan; no truce extension yet",
+    "summary": "China's foreign ministry said Trump told Xi Jinping the US 'does not support the views and actions' of Taiwan's leader, triggering outrage in Taipei. The US State Department says that account is inaccurate and its Taiwan policy is unchanged, the Guardian reports. Barron's reports no extension of the US-China trade truce was agreed at the G20, while China says both sides will work to extend it. The truce expires on 10 January.",
+    "why": "A lapsed truce could revive tariffs, which would hit exporters and the Australian dollar.",
+    "sources": [
+     {
+      "title": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+     },
+     {
+      "title": "Barron's",
+      "url": "https://www.barrons.com/articles/united-states-china-trade-india-vietnam-27018257"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "Congress overrides Trump veto on Epstein files bill",
+    "summary": "The Senate voted 98-1 and the House 415-5 to override Donald Trump's veto of a bill forcing release of more Jeffrey Epstein records, the first veto override of his second term, according to the Associated Press. Within hours, survivors filed lawsuits pressing the Justice Department to release more files while protecting their identities, the BBC reports, and a senior Democrat has asked for a searchable release by 24 December.",
+    "why": "It shows Republicans in Congress will break with the president, which shapes what US laws and trade measures pass next year.",
+    "sources": [
+     {
+      "title": "Associated Press",
+      "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+     },
+     {
+      "title": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "Moderna and Merck report early signs for personalised cancer vaccine in bladder cancer",
+    "summary": "Moderna and Merck say their personalised mRNA cancer vaccine, intismeran autogene, combined with Keytruda, showed early signs of efficacy in high-risk muscle-invasive bladder cancer in a mid-stage trial, with an early look finding delayed recurrence. The companies did not disclose detailed results, including whether patients lived longer. This is a company announcement, not a peer-reviewed study.",
+    "why": "Promising but unproven; if a family member has bladder cancer, their specialist can say whether trials apply.",
+    "sources": [
+     {
+      "title": "SSBCrack News",
+      "url": "https://news.ssbcrack.com/moderna-shares-jump-after-positive-bladder-cancer-vaccine-trial-update-with-merck/"
+     }
+    ]
+   }
+  ],
+  "watch": "National Cabinet meets next week on the cyber attacks and AI guardrails. Whatever it announces could change how companies must store your data.",
+  "seconds": 279,
+  "words": 768,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-19.mp3",
+  "bytes": 2301528
+ },
+ {
   "date": "2026-12-18",
   "title": "Wall Street surges as Lutnick's Nvidia hearing finds no smoking gun",
   "lede": "US stocks had their best day in weeks after Commerce Secretary Howard Lutnick's Senate grilling over Nvidia chips produced no new bombshell. Back home, unemployment fell to 4.8% but the jobs mix was weak, and the Woolworths cyber crisis kept widening.",
