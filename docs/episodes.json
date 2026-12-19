@@ -1,5 +1,124 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "Woolworths says online shopping may not return until closer to Easter",
+  "lede": "Woolworths' cyber crisis is dragging on, with its chief executive now saying services could be back \"well before Easter\". Meanwhile Wall Street ended a big week, a new obesity drug beat Zepbound in a trial, and the US-China trade truce is still unclear.",
+  "markets": [
+   {
+    "name": "S&P 500 (Fri close)",
+    "value": "7,301",
+    "move": "+3.3% for the week"
+   },
+   {
+    "name": "Nasdaq (Fri close)",
+    "value": "24,888",
+    "move": "+5.5% for the week"
+   },
+   {
+    "name": "Dow (Fri close)",
+    "value": "about 49,575",
+    "move": "+1.2% for the week"
+   },
+   {
+    "name": "ASX 200 (Fri close)",
+    "value": "about 8,770",
+    "move": "markets closed at weekend"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Economy",
+    "headline": "Woolworths outage: services back 'well before Easter', analysts cut estimates",
+    "summary": "Woolworths chief executive Amanda Bardwell told Nine that online services would return in weeks and ideally well before Easter, later than the \"new year\" in her Wednesday letter. Woolworths has admitted a $180 million sales hit, and JP Morgan estimates $849 million in lost sales this half. Citi has advised selling the shares. About $7.6 billion has come off Woolworths' market value since the data theft, The Nightly reports. Nationals senator Ross Cadell wants a Senate inquiry, tentatively slated for February, and says suppliers have reported refused deliveries. Home Affairs Minister Tony Burke says south-east Queensland is worst hit and has asked shoppers not to hoard.",
+    "why": "Fresh food prices and availability over Christmas are the thing to watch, so buy what you need rather than stockpiling.",
+    "sources": [
+     {
+      "title": "The Nightly",
+      "url": "https://thenightly.com.au/australia/woolworths-cyber-attack-food-shortages-hoarding-warning-and-online-shopping-outage-could-last-until-easter-c-23309981"
+     },
+     {
+      "title": "Woolworths Group",
+      "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "Google touts cyber-security AI model as attacks surge",
+    "summary": "Google says its new security model, Titanium, beats leading rival models on several cyber benchmarks, according to AI newsletters. Google chose the benchmarks, and the claim has not been independently tested. It lands as Prime Minister Anthony Albanese blames AI for supercharging the wave of attacks on Australian organisations, and as the Nightly reports a Melbourne University professor saying no ransom demand has been made against Woolworths.",
+    "why": "The same technology is being used to attack and defend, and cyber security is a growing field if you work in tech.",
+    "sources": [
+     {
+      "title": "The Neuron (AI daily digest)",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+     },
+     {
+      "title": "SmartCompany",
+      "url": "https://www.smartcompany.com.au/information-technology/australia-cyber-crisis-albanese-national-cabinet-latest-updates-woolworths-yotpo-more/"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "Lilly's retatrutide beats Zepbound in head-to-head obesity trial",
+    "summary": "Eli Lilly says retatrutide cut body weight by 25.7% over 80 weeks in its TRIUMPH-5 trial of 863 adults, against 20.3% for Zepbound (tirzepatide). The figures come from Lilly's topline announcement of 7 December and full results are not yet published. More people stopped retatrutide because of side effects: 7.9% against 3.9%. Lilly plans to apply to the US FDA by the first quarter of 2027.",
+    "why": "It shows weight-loss drugs are still improving fast, though nothing is available in Australia yet.",
+    "sources": [
+     {
+      "title": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+     },
+     {
+      "title": "Fierce Biotech",
+      "url": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "Mid-year budget update: smaller deficit now, bigger later",
+    "summary": "The mid-year budget update, released on 11 December, puts the 2026-27 underlying cash deficit at $25.1 billion, down from $31.5 billion in May. Later years are worse: $34.2 billion in 2027-28, rising to $46.6 billion in 2028-29. Tax receipts were revised down by $21.1 billion over three years, and Treasury forecasts growth of 1.5% in 2026-27. The package includes $13.2 billion in net savings over four years, according to Kalkine.",
+    "why": "Bigger future deficits mean less room for tax cuts and more pressure on spending, and they complicate the Reserve Bank's job.",
+    "sources": [
+     {
+      "title": "Kalkine",
+      "url": "https://kalkine.com.au/news/economic-news/251-billion-now-466-billion-in-202829-the-deficit-path-in-chalmers-mid-year-update"
+     },
+     {
+      "title": "The Nightly",
+      "url": "https://thenightly.com.au/politics/myefo-bigger-deficits-higher-unemployment-despite-132-billion-in-net-savings-c-23283167"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Trump-Xi dinner: two versions, no signed trade deal",
+    "summary": "China's Commerce Ministry says both sides will work to extend the US-China trade truce, which expires on 10 January 2027. The US side says its policy on chips and Taiwan has not changed, and Beijing's readout did not mention the truce. Reports say Nvidia has paused some China shipments. No deal has been signed.",
+    "why": "If the truce lapses, tariffs could jump again, which would hit exporters and the Australian dollar.",
+    "sources": [
+     {
+      "title": "NBC News",
+      "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119"
+     },
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+     }
+    ]
+   }
+  ],
+  "watch": "National Cabinet meets this week on cyber attacks and AI. Whatever comes out could change what companies must do to protect your data.",
+  "seconds": 280,
+  "words": 776,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-20.mp3",
+  "bytes": 2287536
+ },
+ {
   "date": "2026-12-19",
   "title": "Cyber crisis spreads to farmers as Albanese calls emergency National Cabinet",
   "lede": "The cyber attacks that crippled Woolworths are now hurting farmers and suppliers, and the Prime Minister will convene National Cabinet next week. Markets had a mixed week: Wall Street rallied hard while the ASX fell for a second straight week.",
