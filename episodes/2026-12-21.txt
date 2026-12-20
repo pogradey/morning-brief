@@ -1,0 +1,37 @@
+HOSTA: Good morning Pearce. It's Monday the twenty-first of December.
+HOSTB: And the big one today is a milestone. [surprise-oh] Anthropic, the A I company, joins the Nasdaq one hundred index this morning, Sydney time.
+HOSTA: Money first. Wall Street ended a strong week on Friday. The S and P five hundred rose one point five per cent to about seven thousand three hundred, according to US market reports.
+HOSTB: The Nasdaq jumped one point nine per cent, and for the week it climbed about five per cent. That pulls it back out of correction territory. The Dow finished near forty-nine thousand six hundred.
+HOSTA: Friday was also quadruple witching, when a huge batch of options expires at once. Citigroup estimates it was the biggest on record. So some of that move was plumbing, not news.
+HOSTB: [question-en] And the A S X?
+HOSTA: It finished Friday around eight thousand seven hundred and seventy, up a little after a rough fortnight, reports vary slightly on the exact figure. It opens today with a lift from Wall Street, so watch whether the bounce holds.
+HOSTB: Now that Anthropic story. The company listed in November, and Nasdaq says it's now fast-tracked into the Nasdaq one hundred.
+HOSTA: Index funds that copy the Nasdaq one hundred have to buy it. J P Morgan estimates about twelve point seven billion US dollars of buying. That's an analyst estimate, not a fixed number.
+HOSTB: [surprise-ah] Twelve billion, just from funds that have no opinion?
+HOSTA: Exactly. Funds that track an index buy whatever is in it. Some US state financial officials asked Nasdaq to delay this, but there's no sign it was granted.
+HOSTB: For you, if you own a Nasdaq or US tech fund, you now own a slice of it automatically. That's worth knowing, not a reason to buy anything.
+HOSTA: Next, interest rates. The Reserve Bank held the cash rate at four point eight five per cent at its last meeting of the year. It was a unanimous vote.
+HOSTB: That's after five rate rises in twenty twenty-six. [dissatisfaction-hnn] Ouch.
+HOSTA: Governor Michele Bullock called it a hold, and admitted more increases can't be ruled out next year. Westpac still expects the first cut in August twenty twenty-seven.
+HOSTB: And the next inflation figures land on the twenty-seventh of January. That number decides what happens next.
+HOSTA: For you, if you have a mortgage or you're renting, don't expect relief before the middle of next year.
+HOSTB: Now the cyber crisis. Woolworths' online shopping and app are still offline, and the company's latest update says services will come back in stages.
+HOSTA: How long is the open question. SBS reports it could stretch into next year, and The Nightly reports it could last until Easter. Woolworths hasn't given a firm date.
+HOSTB: Stores are open. Online orders were cancelled and refunded automatically, and gift cards can't be used or bought online right now.
+HOSTA: Reports also say stolen customer data is being offered for sale. So watch for scam texts and emails that mention Woolworths, and don't click the links.
+HOSTB: Home Affairs Minister Tony Burke has asked people not to stockpile, and says stock is still moving through the supply chain.
+HOSTA: [question-en] Why does that matter to you?
+HOSTB: Panic buying is what creates empty shelves. Buy what you need this week, and keep two-factor login switched on for your accounts.
+HOSTA: And the politics keeps growing. Opposition leader Angus Taylor says Australia is under cyber siege, calling it a serious national security crisis.
+HOSTB: Prime Minister Anthony Albanese blames A I for supercharging the attacks. He met the bosses of OpenAI, Anthropic and Google in the US to ask for help protecting Australian businesses.
+HOSTA: More than a dozen organisations have reported attacks, including Australia Post, Bunnings and Virgin Australia, according to reports.
+HOSTB: So the same A I industry is both blamed for the problem and asked to fix it.
+HOSTA: And that gets awkward quickly. Companies that build the tools are now being asked what responsibility they carry.
+HOSTB: For you, if you work in tech, cyber security looks like one of the safer career bets right now.
+HOSTA: Quick check on the world. The trade truce between the United States and China runs out on the tenth of January.
+HOSTB: Both sides have given different accounts of Trump's dinner with Xi Jinping, and there's still no signed extension that we can see.
+HOSTA: If it lapses, tariffs could jump again, which hits Australian exporters and the Aussie dollar.
+HOSTB: One to watch. National Cabinet is due to meet this week on the cyber attacks and A I.
+HOSTA: Whatever comes out could change what companies owe you if your data leaks.
+HOSTB: That's your Monday brief, Pearce.
+HOSTA: See you tomorrow morning.
