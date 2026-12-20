@@ -1,5 +1,132 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "Anthropic joins the Nasdaq-100 as Wall Street ends a strong week",
+  "lede": "Anthropic enters the Nasdaq-100 today, forcing index funds to buy, while Woolworths' online shutdown drags on with no firm return date. Rates are on hold at 4.85% and relief looks a long way off.",
+  "markets": [
+   {
+    "name": "ASX 200 (Fri)",
+    "value": "~8,770",
+    "move": "up slightly"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7,301",
+    "move": "+1.5%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "24,888",
+    "move": "+1.9%"
+   },
+   {
+    "name": "Dow",
+    "value": "49,575",
+    "move": "+1.2%"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Markets",
+    "headline": "Wall Street ends a strong week, helped by a record options expiry",
+    "summary": "US stocks rose on Friday. The S&P 500 gained about 1.5% to 7,301, the Nasdaq rose 1.9% to 24,888 and the Dow added 1.2% to 49,575. For the week the S&P 500 rose over 3% and the Nasdaq about 5%, moving back out of correction territory. Friday was also quadruple witching, with Citigroup estimating the largest options expiry on record, so part of the move may be mechanical. The ASX 200 closed Friday near 8,770, though sources differ slightly on the exact figure.",
+    "why": "A strong US lead helps the ASX today, but a day of record options expiry is not proof the rebound will last.",
+    "sources": [
+     {
+      "title": "La Nación (AP)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+     },
+     {
+      "title": "CommBank",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "Anthropic joins the Nasdaq-100 today, triggering index fund buying",
+    "summary": "Anthropic, which listed in November, enters the Nasdaq-100 before the US open on 21 December under a fast-entry rule. Funds that track the index must buy the shares. JPMorgan estimates about US$12.7bn of passive buying, an analyst estimate. Financial officials from five Democratic-run US states had asked Nasdaq to delay the inclusion, and there is no sign the request was granted. CoreWeave leaves the index.",
+    "why": "If your super or ETFs track the Nasdaq-100 or US tech, you now hold a slice of it automatically.",
+    "sources": [
+     {
+      "title": "Bloomberg Tax",
+      "url": "https://news.bloombergtax.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+     },
+     {
+      "title": "Business Today Malaysia",
+      "url": "https://www.businesstoday.com.my/2026/12/12/anthropic-to-join-tech-heavyweights-nasdaq-100-index-on-dec-21/"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "RBA holds at 4.85% after five rises this year",
+    "summary": "The Reserve Bank's Monetary Policy Board left the cash rate at 4.85% in a unanimous vote at its last meeting of the year, as all 26 economists surveyed by Bloomberg expected. 2026 saw five rate rises. Governor Michele Bullock described it as a hold and acknowledged uncertainty about whether more increases might be needed in 2027. Westpac still expects the first cut in August 2027. The next quarterly inflation data is due on 27 January 2027.",
+    "why": "If you have a mortgage or rent, don't count on relief before the middle of next year.",
+    "sources": [
+     {
+      "title": "NAB",
+      "url": "https://www.nab.com.au/news/interest-rates/rba-leaves-the-cash-rate-unchanged-as-expected"
+     },
+     {
+      "title": "Westpac",
+      "url": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/amp/"
+     },
+     {
+      "title": "AMP",
+      "url": "https://www.amp.com.au/resources/insights-hub/oliver-s-insights-the-rba-holds-rates-at-4-85-amp"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "Woolworths online shutdown drags on with no firm return date",
+    "summary": "Woolworths' website and app remain offline after a criminal cyber attack. Its 16 December update says services will return in stages. SBS reports a return could stretch into 2027, while The Nightly reports the shutdown could last until Easter. Stores are open, online orders were cancelled and refunded, and gift cards can't be used or bought online. Reports say stolen customer data is being offered for sale. Home Affairs Minister Tony Burke has urged shoppers not to stockpile.",
+    "why": "Expect scam texts and emails using Woolworths' name, and keep two-factor login on. Buy what you need rather than stockpiling.",
+    "sources": [
+     {
+      "title": "Woolworths Group",
+      "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html"
+     },
+     {
+      "title": "SBS News",
+      "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh"
+     },
+     {
+      "title": "The Nightly",
+      "url": "https://thenightly.com.au/australia/woolworths-cyberattack-online-shutdown-could-last-until-easter-as-tony-burke-urges-shoppers-not-to-panic-buy-c-23312322"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "Albanese blames AI for the cyber attack wave as the Opposition calls it a crisis",
+    "summary": "Prime Minister Anthony Albanese says AI is supercharging the attacks and met the chiefs of OpenAI, Anthropic and Google in the US to seek help protecting Australian organisations. Opposition leader Angus Taylor says Australia is under cyber siege and called it a serious national security crisis. Reports say more than a dozen organisations, including Australia Post, Bunnings and Virgin Australia, have been hit.",
+    "why": "Companies may soon face stricter rules on protecting your data and what they owe you after a leak.",
+    "sources": [
+     {
+      "title": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+     },
+     {
+      "title": "The New Daily",
+      "url": "https://www.thenewdaily.com.au/news/national/2026/12/16/pm-to-call-cyber-attack-summit"
+     }
+    ]
+   }
+  ],
+  "watch": "National Cabinet is due to meet this week on the cyber attacks and AI. Outcomes could change what companies must do to protect your data.",
+  "seconds": 272,
+  "words": 764,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-21.mp3",
+  "bytes": 2250960
+ },
+ {
   "date": "2026-12-20",
   "title": "Woolworths says online shopping may not return until closer to Easter",
   "lede": "Woolworths' cyber crisis is dragging on, with its chief executive now saying services could be back \"well before Easter\". Meanwhile Wall Street ended a big week, a new obesity drug beat Zepbound in a trial, and the US-China trade truce is still unclear.",
