@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-22",
+  "title": "RBA minutes land today as Wall Street runs to a fourth straight gain",
+  "lede": "The Reserve Bank's December minutes, due at 11:30am, could signal whether rates rise or fall in 2027. Meanwhile Wall Street rallied again and the Woolworths cyber crisis rolls on.",
+  "markets": [
+    {"name": "ASX 200", "value": "8,875", "move": "+1.0%"},
+    {"name": "S&P 500", "value": "7,349", "move": "+0.7%"},
+    {"name": "Nasdaq", "value": "25,017", "move": "+0.5%"},
+    {"name": "AUD/USD", "value": "US64.87c", "move": "+0.4%"},
+    {"name": "Brent oil", "value": "US$90.59", "move": "+0.6%"},
+    {"name": "Gold", "value": "US$3,613", "move": "-1.2%"},
+    {"name": "Bitcoin", "value": "US$44,735", "move": "-3.6%"}
+  ],
+  "stories": [
+    {
+      "tag": "Economy",
+      "headline": "RBA minutes due today after a unanimous hold at 4.85%",
+      "summary": "The Reserve Bank held the cash rate at 4.85% on 8 December, with a unanimous vote. Governor Michele Bullock said she is not certain the rate is high enough to bring inflation down and that a further rise in the new year is uncertain. November's meeting was closer, with a reported 6-3 split in favour of a hike. Westpac still expects a first cut around August 2027. The minutes of the December meeting are due at 11:30am AEDT and may show which way the board is leaning. The next board meeting is on 8 and 9 February.",
+      "why": "If you have a mortgage or rent, treat rate cuts as a forecast, not a promise. The minutes could move the dollar and bank shares.",
+      "sources": [{"title": "Westpac", "url": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/"}, {"title": "CommBank", "url": "https://www.commbank.com.au/articles/newsroom/2026/11/rba-rate-pause-split-vote-december-2026.html"}, {"title": "ABC News", "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"}]
+    },
+    {
+      "tag": "Markets",
+      "headline": "Wall Street gains for a fourth straight session; US inflation gauge due this week",
+      "summary": "US stocks rose on Monday to start the holiday-shortened week. The S&P 500 gained about 0.7% to 7,349, the Nasdaq about 0.5% to 25,017 and the Dow about 0.5% to 49,800, according to CNBC. Last week the S&P 500 rose about 3.3% and the Nasdaq about 5.5%. The Fed's preferred inflation measure is due this week, and US GDP is out on Wednesday. US markets close early Thursday and are shut Friday. Hotter inflation could leave the Fed less room to cut in 2027.",
+      "why": "US rates steer the Aussie dollar and share prices, including the funds inside your super.",
+      "sources": [{"title": "CNBC", "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"}, {"title": "TipRanks", "url": "https://www.tipranks.com/news/wall-street-wraps-up-mondays-trading-as-investors-await-the-feds-preferred-inflation-report"}]
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic shares fall on first day in the Nasdaq 100",
+      "summary": "Anthropic joined the Nasdaq 100 before the open on 21 December. ABC News reports its shares fell on the first day. J.P. Morgan estimated about US$12.7 billion of forced buying from index-tracking funds, but analysts cite the move as largely expected. SpaceX also fell nearly 7% on the day it joined the index in July. Explanations for the drop are analyst commentary, not settled fact.",
+      "why": "If you hold a US tech or Nasdaq fund, you now own a slice automatically. Big index additions can be volatile, so one day says little.",
+      "sources": [{"title": "ABC News", "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"}, {"title": "Fast Company", "url": "https://www.fastcompany.com/91645598/w_32"}, {"title": "Dev Discourse", "url": "https://www.devdiscourse.com/article/international/4016266-anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride"}]
+    },
+    {
+      "tag": "Economy",
+      "headline": "Woolworths shares edge up, but online shopping stays offline",
+      "summary": "Woolworths shares rose about 1.5% on Monday, a rare gain after weeks of cyber-related pressure. Online shopping, the app and Everyday Rewards online services remain down, and SBS reports services will return in stages in the new year. No firm date has been given. Stores are open and online orders were refunded automatically. CEO Amanda Bardwell says the criminal investigation is in its very early stages, with the Australian Signals Directorate involved. Reports say stolen customer data has surfaced online.",
+      "why": "Be wary of texts and emails mentioning Woolworths and don't click links. Keep two-factor login on.",
+      "sources": [{"title": "SBS News", "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh"}, {"title": "Woolworths Group", "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html"}, {"title": "Kalkine", "url": "https://kalkinemedia.com/au/news/market-updates/asx-200-climbs-as-wisetech-leads-a-tech-resurgence-and-woolworths-logs-a-rare-rise"}]
+    },
+    {
+      "tag": "Politics",
+      "headline": "National Cabinet to meet on cyber attacks and AI",
+      "summary": "Prime Minister Anthony Albanese has said National Cabinet will be convened to cover the recent cyber incidents and AI safeguards. At least 14 organisations have reported hacks, including Bunnings and Australia Post. Opposition leader Angus Taylor says Australia is under cyber siege. Cyber Security Minister Tony Burke says AI has cut the time to exploit a flaw to 31 minutes. The Prime Minister has also tied the surge in attacks partly to AI, while cautioning it is not the cause of every incident.",
+      "why": "Expect tighter rules on how companies protect your data. Meanwhile, use two-factor login and a password manager.",
+      "sources": [{"title": "Business News", "url": "https://www.businessnews.com.au/article/National-Cabinet-summoned-as-cyber-attacks-spread"}, {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"}]
+    },
+    {
+      "tag": "Health",
+      "headline": "FDA proposes overhaul of clinical trial rules",
+      "summary": "The US Food and Drug Administration has proposed a clinical trial overhaul, to be posted on regulations.gov on 21 December under docket FDA-2026-N-14105. Public comments are open until 21 March 2027. Details are still thin, and the proposal is early-stage.",
+      "why": "Trial rules shape how quickly new drugs and treatments reach patients, including in Australia.",
+      "sources": [{"title": "RAPS", "url": "https://www.raps.org/resource/this-week-at-fda-fda-proposes-clinical-trial-overhaul-names-ind-pilot-participants-and-more.html"}]
+    }
+  ],
+  "watch": "The RBA's December board minutes at 11:30am AEDT today. Any hint on 2027 rates, hike or cut, could move the dollar and bank shares."
+}
