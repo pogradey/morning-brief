@@ -1,0 +1,38 @@
+HOSTA: Good morning Pearce. It's Wednesday the twenty-third of December.
+HOSTB: And the big one today is chips. [surprise-oh] A new US export bill knocked Nvidia down nearly five per cent overnight and ended Wall Street's winning run.
+HOSTA: Money first. The S and P five hundred fell zero point four per cent to about seven thousand three hundred and eighteen. The Nasdaq dropped one point one per cent.
+HOSTB: That stopped a four-day rally. Back home, the A S X two hundred rose about zero point two per cent on Tuesday, helped by telcos and consumer stocks.
+HOSTA: The Aussie dollar is steady near sixty-five US cents. Brent oil is around eighty-eight US dollars a barrel, and gold is near thirty-six hundred.
+HOSTB: And Bitcoin?
+HOSTA: About forty-five thousand US dollars. Bank of America just cut its twenty twenty-seven target to sixty-five thousand.
+HOSTB: Okay, the chips story. The US House passed a bill giving Congress power over advanced chip exports, and it forces companies to track their chips to stop smuggling.
+HOSTA: It isn't law yet. President Trump still has to sign it. On top of that, S and P Global Ratings cut Nvidia's credit rating one notch, to double A minus.
+HOSTB: [question-en] Does that change the A I boom?
+HOSTA: One analyst told Reuters it's a sentiment hit, not a threat to the build-out. Still, AMD fell almost six per cent, and the whole chip index dropped four point six.
+HOSTB: For you, if your super or an index fund holds US tech, expect bumpy days. Chips are a big slice of those funds.
+HOSTA: Now the Reserve Bank. Its minutes came out yesterday, and they cooled hopes of an early cut.
+HOSTB: The board held at four point eight five per cent, unanimously. It sees plausible cases for hikes and for cuts in twenty twenty-seven.
+HOSTA: It expects inflation to stay above three per cent until late next year. But unemployment is up at four point eight per cent, and house prices are falling faster than forecast.
+HOSTB: [dissatisfaction-hnn] So no quick relief on your mortgage or rent.
+HOSTA: Right. The number to watch is quarterly inflation on the twenty-seventh of January. The next decision is on the ninth of February.
+HOSTB: Next, the cyber crisis. National Cabinet met on Tuesday, and Prime Minister Anthony Albanese told Australians to shop normally and not panic buy.
+HOSTA: He said supplies at Woolworths are stabilising, though some shelves are still patchy. And the head of the Signals Directorate says most attacks look like overseas criminals, not a plot against Australia.
+HOSTB: UBS now estimates Woolworths could lose about one point one billion Australian dollars in sales this quarter, as shoppers move to Coles and Aldi.
+HOSTA: That's an analyst estimate. Woolworths hasn't given a date for online shopping to return, and reports say it's unlikely before the new year.
+HOSTB: So keep two-factor login on, and be wary of any Woolworths text with a link.
+HOSTA: And the A I side of it. Anthropic and OpenAI both released new models with stronger cyber skills this week, days after Google's Gemini Titanium.
+HOSTB: [surprise-ah] All three at once?
+HOSTA: According to The Hacker News, yes. Anthropic's new Opus five point six has tighter safeguards against writing exploits. OpenAI's G P T six point two Cyber is built for finding and patching bugs.
+HOSTB: That matters because the same tools that defend networks can attack them. If you work in tech, security skills are looking more valuable.
+HOSTA: One health story. The US Food and Drug Administration approved Gilead's cell therapy for multiple myeloma, a blood cancer, under its fast-track pathway.
+HOSTB: It's a personalised treatment for patients whose cancer has come back. [confirmation-en] A rival from Johnson and Johnson is already on the market, so more choice may follow.
+HOSTB: Two quick world ones. The International Monetary Fund approved one point six billion US dollars for Ukraine, as Russian attacks keep straining its economy.
+HOSTA: And in Lebanon, a judge has indicted former prime minister Hassan Diab and more than fifty officials over the twenty twenty Beirut port blast, accusing them of murder, according to Reuters.
+HOSTB: [question-en] Why does the Ukraine money matter here?
+HOSTA: Because war costs feed into global energy and grain prices. Oil near eighty-eight dollars is part of why inflation is so hard to shake.
+HOSTB: And in Washington, the White House A I task force says existing laws already protect Americans, so don't expect a rush of new A I rules.
+HOSTA: That's a contrast with Australia, where Albanese has promised national A I standards in early twenty twenty-seven.
+HOSTA: One to watch. The US inflation gauge, the P C E, is due Wednesday in the US.
+HOSTB: A hot reading would cut the Fed's room to lower rates, and that moves the Aussie dollar and your super.
+HOSTA: That's your Wednesday brief, Pearce.
+HOSTB: See you tomorrow morning.

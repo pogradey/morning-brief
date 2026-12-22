@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-23",
+  "title": "Chip export bill and an Nvidia downgrade end Wall Street's four-day rally",
+  "lede": "A US chip export bill and a credit downgrade hit Nvidia and halted Wall Street's rally. At home, the RBA minutes dimmed hopes of an early rate cut and the cyber crisis rolled on.",
+  "markets": [
+    {"name": "ASX 200", "value": "~8,890", "move": "+0.2%"},
+    {"name": "S&P 500", "value": "7,318", "move": "-0.4%"},
+    {"name": "Nasdaq", "value": "24,746", "move": "-1.1%"},
+    {"name": "AUD/USD", "value": "US64.8c", "move": "-0.1%"},
+    {"name": "Brent oil", "value": "US$88", "move": "-0.3%"},
+    {"name": "Gold", "value": "US$3,619", "move": "-0.4%"},
+    {"name": "Bitcoin", "value": "US$45,300", "move": "+0.5%"}
+  ],
+  "stories": [
+    {
+      "tag": "Markets",
+      "headline": "Chip export bill and Nvidia downgrade end Wall Street's four-day run",
+      "summary": "The S&P 500 fell 0.42% to 7,318.09 and the Nasdaq lost 1.08% to 24,745.98 after the US House passed legislation giving Congress power over advanced chip exports and requiring companies to track chips to combat smuggling. It still needs President Trump's signature. S&P Global Ratings also cut Nvidia's credit rating to AA-. Nvidia closed down 4.6%, AMD fell 5.8% and the chip index dropped 4.6%. One analyst called it a sentiment hit that is unlikely to affect the AI build-out. The ASX 200 rose about 0.2% on Tuesday. US inflation data is due Wednesday.",
+      "why": "Chips are a large slice of US tech funds, so expect bumpy days if your super or an index fund holds them.",
+      "sources": [{"title": "Reuters", "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"}, {"title": "Investing.com", "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-017-5099507"}]
+    },
+    {
+      "tag": "Economy",
+      "headline": "RBA minutes keep hikes and cuts in play for 2027",
+      "summary": "Minutes of the Reserve Bank's December meeting show a unanimous hold at 4.85%, after five rises in 2026. Members saw plausible scenarios for both higher and lower rates next year and said getting inflation back to target would probably need policy to stay restrictive for a time. Staff expect inflation to stay above 3% until late 2027. Unemployment rose to 4.9% in October and eased to 4.8% in November, and house prices are falling faster than forecast. Markets had priced about 50 basis points of cuts for 2027. December-quarter inflation is due on 27 January and the next decision is on 9 February.",
+      "why": "Treat rate cuts as a forecast, not a promise. Do not plan your mortgage or rent around relief before mid-2027.",
+      "sources": [{"title": "investingLive", "url": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/"}, {"title": "AFR", "url": "https://www.afr.com/policy/economy/minutes-show-rba-doesn-t-know-which-way-rates-will-move-next-20261222-p61o69"}]
+    },
+    {
+      "tag": "Politics",
+      "headline": "After National Cabinet, PM urges calm as Woolworths supply chain recovers",
+      "summary": "Prime Minister Anthony Albanese told Australians to shop normally after a virtual National Cabinet meeting on the cyber attacks. He said supplies are stabilising, though some stores still have shortages. ASD Director-General Abigail Bradshaw said most incidents appear to involve overseas criminals, not a deliberate strategy to target Australia. UBS estimates Woolworths could lose about A$1.1 billion in sales this quarter as shoppers move to Coles and Aldi, nearly double its earlier estimate. Woolworths' online shopping has been down for two weeks and is unlikely to return before the new year.",
+      "why": "Keep two-factor login on and be wary of texts or emails mentioning Woolworths, especially with links.",
+      "sources": [{"title": "Reuters", "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/"}, {"title": "SBS News", "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh"}]
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic, OpenAI and Google release models with stronger cyber skills",
+      "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, with the same classifiers as before to block exploit writing. OpenAI released GPT-6.2 Cyber for finding exploits and patching bugs, available to select customers, and says it achieved code execution against Chrome in 82.7% of cases on a benchmark. This follows Google's Gemini Titanium. These are company claims from the release announcements, as reported by The Hacker News.",
+      "why": "The same tools that defend networks can attack them. For anyone working in tech, security skills look increasingly valuable.",
+      "sources": [{"title": "The Hacker News", "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"}]
+    },
+    {
+      "tag": "Health",
+      "headline": "FDA approves Gilead's CAR-T therapy for multiple myeloma",
+      "summary": "The US FDA granted accelerated approval to Gilead Sciences' personalised CAR-T cell therapy Zenddmya for adults with multiple myeloma whose cancer has returned or failed earlier treatments. It is the centrepiece of Gilead's up to US$7.8 billion buyout of Arcellx. Gilead shares rose about 3 to 4%. STAT says it sets up competition with J&J and Legend Biotech's Carvykti.",
+      "why": "More approved options for a hard-to-treat blood cancer usually means more choice for patients, and competition over time.",
+      "sources": [{"title": "Reuters", "url": "https://www.reuters.com/legal/litigation/us-fda-approves-gileads-blood-cancer-cell-therapy-2026-12-22/"}, {"title": "STAT", "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/"}]
+    },
+    {
+      "tag": "World",
+      "headline": "IMF approves US$1.6bn for Ukraine; Beirut blast indictment names former PM",
+      "summary": "The IMF approved US$1.6 billion for Ukraine as Russian attacks strain its economy. In Lebanon, a judge indicted former prime minister Hassan Diab and more than 50 former officials over the 2020 Beirut port blast, accusing them of murder, according to Reuters. Separately, a White House AI task force said the US already has laws to protect Americans from AI harms.",
+      "why": "War costs feed energy and food prices, which keep global inflation sticky.",
+      "sources": [{"title": "Reuters", "url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/"}, {"title": "Reuters", "url": "https://www.reuters.com/world/beirut-blast-indictment-accuses-more-than-50-former-officials-murder-2026-12-22/"}, {"title": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"}]
+    }
+  ],
+  "watch": "The US PCE inflation gauge is due Wednesday in the US. A hot reading would limit the Fed's room to cut rates, which moves the Aussie dollar and share prices, including your super."
+}
