@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-24",
+  "title": "Hot US inflation makes another Fed rate hike look likely",
+  "lede": "US PCE inflation ran hotter than expected at 3.8%, with core at a three-year high, and investors now expect the Fed to raise rates again in January. At home, Woolworths says online shopping could return within weeks as the cyber crisis continues.",
+  "markets": [
+    {"name": "ASX 200", "value": "n/a", "move": "+0.9%"},
+    {"name": "S&P 500", "value": "~7,368 (late)", "move": "~+0.7%"},
+    {"name": "AUD/USD", "value": "US65c", "move": "+0.2%"},
+    {"name": "Brent oil", "value": "~US$94", "move": "+3.6% Tue"},
+    {"name": "Gold", "value": "US$3,590", "move": "-0.2%"},
+    {"name": "Bitcoin", "value": "US$45,500", "move": "+1.4%"}
+  ],
+  "stories": [
+    {
+      "tag": "Economy",
+      "headline": "US inflation runs hot, cementing bets on a January Fed hike",
+      "summary": "The US PCE price index, the Fed's preferred gauge, rose 3.8% in the year to November, above the 3.7% economists expected and level with October. Core PCE, which strips out food and energy, rose to 3.4% from 3.3%, the highest since November 2023. Monthly headline inflation was 0.1% against expectations of none. Investors expect another hike at the Fed's meeting on 27 January, and RSM economist Joseph Brusuelas expects hikes in January and March at a minimum. The US 10-year Treasury yield was around 5%. The Reserve Bank of Australia's latest minutes also left the door open to further rate rises in 2027.",
+      "why": "High US rates and a strong US dollar make it harder for the RBA to ease, which keeps pressure on mortgages and rent, and add volatility to super and index funds.",
+      "sources": [
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"},
+        {"title": "Invezz", "url": "https://invezz.com/news/2026/12/23/us-inflation-rises-3-8-in-november-keeping-fed-rate-hikes-in-focus/"},
+        {"title": "Proactive Investors", "url": "https://www.proactiveinvestors.com.au/a/0d1732ce/rba-leaves-door-open-to-further-rate-hikes-as-housing-downturn-clouds-ou"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "Woolworths says online shopping could return in weeks, after 14 million records stolen",
+      "summary": "Woolworths chief executive Amanda Bardwell says online shopping could return in weeks, ideally well before Easter, in stages. The company had earlier said it would not return until 2027. About 14 million customer records, including names, emails, phone numbers, birth dates and loyalty card details, were taken in two attacks on 4 and 8 December. Woolworths has a NSW Supreme Court order to stop the data being accessed or published. Some distribution centres are running manually, some stores have low stock and farmers report lost sales. Other organisations, including Bunnings, have also reported breaches.",
+      "why": "Expect scam texts and emails that mention Woolworths or Everyday Rewards: don't click links, and use two-factor login where you can.",
+      "sources": [
+        {"title": "SBS News", "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh"},
+        {"title": "The Nightly", "url": "https://thenightly.com.au/business/woolworths-cyber-attack-grocery-giant-issues-update-and-another-apology-to-customers-c-23289694"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "China reportedly weighs wider rare earth export curbs over US chips bill",
+      "summary": "Reuters sources say China is weighing broader rare earth export curbs in a showdown over the US chips export bill. The report is not confirmed. Rare earths are used in phones, electric cars and defence equipment. Australian producers Lynas and Iluka rose about 5.8% and 5.7% on Wednesday as the ASX 200 gained 0.88%, while US rare earth miners also jumped.",
+      "why": "Tighter Chinese supply could lift prices for Australian miners but raise costs for tech and car makers.",
+      "sources": [
+        {"title": "HuffPost (Reuters)", "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a"},
+        {"title": "Investing.com", "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955"}
+      ]
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic reportedly in talks to borrow about US$17bn for Nvidia chips",
+      "summary": "Bloomberg reports Anthropic is in talks to borrow roughly US$17 billion to buy Nvidia chips. Nothing has been signed. Nvidia fell more than 4% on Tuesday after S&P Global cut its credit rating to AA- and a US chip export bill passed the House, then recovered about 3% on Wednesday according to FXEmpire. Commentators question whether AI financing is going in circles.",
+      "why": "If your super or index fund holds a lot of US tech, AI financing worries can mean bumpy returns.",
+      "sources": [
+        {"title": "Digg (Bloomberg)", "url": "https://digg.com/ai/2q5333j1"},
+        {"title": "FXEmpire", "url": "https://www.fxempire.com/forecasts/article/sp500-nvidia-rebound-lifts-index-despite-hot-pce-inflation-1654842"}
+      ]
+    },
+    {
+      "tag": "Health",
+      "headline": "US Congress passes bill to speed Medicare coverage of breakthrough devices",
+      "summary": "Congress has passed the Ensuring Patient Access to Critical Breakthrough Products Act of 2026, which is designed to speed Medicare coverage of breakthrough medical devices. It is US law and does not apply directly in Australia. The report comes from a trade outlet.",
+      "why": "It signals faster access to new devices in the US, which often shapes what companies launch globally.",
+      "sources": [
+        {"title": "Respiratory Therapy", "url": "https://respiratory-therapy.com/public-health/healthcare-policy/medicare-medicaid/congress-passes-breakthrough-products-act-medicare/"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "Russian strikes reportedly kill civilians on eve of Christmas ceasefire",
+      "summary": "Russian missile barrages reportedly killed civilians in Ukrainian cities on the eve of a Christmas ceasefire, according to HuffPost. Details were thin at the time of writing.",
+      "why": "The war still shapes energy prices and so inflation, including in Australia.",
+      "sources": [
+        {"title": "HuffPost", "url": "https://www.huffpost.com/entry/russia-ukraine-attacks-christmas-ceasefire-eve_n_6b2bc39ce4b0b00ab0500963"}
+      ]
+    }
+  ],
+  "watch": "The Fed meets on 27 January, when bets on another rate hike get tested. Today the ASX closes early for Christmas Eve and stays shut tomorrow."
+}
