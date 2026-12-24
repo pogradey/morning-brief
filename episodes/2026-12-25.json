@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-25",
+  "title": "US and China extend trade truce six months as chip fight looms",
+  "lede": "The US and China agreed to extend their trade truce to 10 July, calming markets into Christmas. But a new US chip-export bill and possible Chinese retaliation keep the risk alive.",
+  "markets": [
+    {"name": "ASX 200", "value": "9,027", "move": "+0.65%"},
+    {"name": "S&P 500", "value": "7,431", "move": "+0.71%"},
+    {"name": "Nasdaq", "value": "25,187", "move": "+0.63%"},
+    {"name": "Dow", "value": "50,539", "move": "+0.86%"},
+    {"name": "AUD/USD", "value": "65.13c", "move": "up from 64.91c"},
+    {"name": "WTI oil", "value": "~$80.50", "move": "slipping"}
+  ],
+  "stories": [
+    {
+      "tag": "World",
+      "headline": "US and China extend trade truce to 10 July",
+      "summary": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the Busan trade deal, which caps tariffs and maintains Chinese supplies of critical minerals to the US, will now run until 10 July instead of expiring on 10 January. China's commerce ministry confirmed the extension. It came as Congress passed legislation restricting China's access to advanced AI chips. Reuters reports Beijing is weighing retaliation, including broader rare earth export curbs, citing sources. A US official said the chip bill was not a factor in the extension.",
+      "why": "A trade war pushes up prices and rattles share markets and the Aussie dollar, which flows into your super and your cost of living.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"},
+        {"title": "BBC News", "url": "https://www.bbc.com/news/articles/cwr55m6j35r9o"}
+      ]
+    },
+    {
+      "tag": "Markets",
+      "headline": "ASX 200 back above 9,000; Wall Street ends higher on Christmas Eve",
+      "summary": "The ASX 200 rose 58.4 points, or 0.65%, to 9,026.9 in a half-day session, its sixth straight gain and first close above 9,000 since 10 December. Fortescue jumped 6.5%. The index is up 3.6% for the year excluding dividends. On Wall Street the Dow rose 0.86% to 50,539, the S&P 500 0.71% to 7,431 and the Nasdaq 0.63% to 25,187, though the Philadelphia semiconductor index lost 4.4% for the week. Volumes were well below average. The ASX reopens on Tuesday 29 December.",
+      "why": "Thin holiday volumes can exaggerate moves, so one quiet week says little about where your super or investments are heading.",
+      "sources": [
+        {"title": "Commonwealth Bank Newsroom (AAP)", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/asx-christmas-eve-gain.html"},
+        {"title": "Reuters", "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "Woolworths online shopping stays offline after two cyber attacks",
+      "summary": "Woolworths detected unauthorised intrusions on 4 and 8 December and has suspended online shopping in Australia and New Zealand until the new year, with services to return in stages once they are safe. The company says credit card details, bank information and passwords were not compromised. It is directing customers to DoorDash for some products. Coles reportedly expects higher earnings from the disruption. ABC News reports the attack continues to disrupt supply chains and leave some supermarket shelves empty.",
+      "why": "Expect patchy shelves and more delivery fees, and watch for scam texts or emails that mention Woolworths.",
+      "sources": [
+        {"title": "ABC News", "url": "https://www.abc.net.au/news/2026-12-24/christmas-cyber-attack-warning-for-australian-travellers/107534222"},
+        {"title": "Retail Insight Network via Yahoo Finance", "url": "https://finance.yahoo.com/news/australia-coles-expects-higher-earnings-100410832.html"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "Christmas ceasefire in Ukraine largely holding, peace talks still stuck",
+      "summary": "Ukraine and Russia both say the Christmas truce is largely holding despite violations reported by each side. Volodymyr Zelensky said the situation was calm in most sectors of the front line, and Vladimir Putin said it was being observed by both sides. Russia's defence ministry set the pause from 24 December to 26 December, with further pauses planned for New Year and Orthodox Christmas. Peace talks remain deadlocked.",
+      "why": "The war keeps energy prices, and so inflation, on edge, which feeds into interest rates and your cost of living.",
+      "sources": [
+        {"title": "France 24", "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"},
+        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"}
+      ]
+    },
+    {
+      "tag": "AI",
+      "headline": "Anthropic shares rise 2.7% as AI chip stocks stay volatile",
+      "summary": "Anthropic closed 2.7% higher on Thursday after touching a post-debut high in early trade, Reuters reported. The company raised $81.3 billion in November in the largest stock-market listing on record. Nvidia rose 0.7% and Marvell fell 2.4%, while the Philadelphia semiconductor index shed 4.4% over the week as investors waited to see whether President Trump would sign the chip-export bill.",
+      "why": "Big AI stocks now sit inside many index funds and super portfolios, so swings in them can move your balance.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"}
+      ]
+    },
+    {
+      "tag": "Health",
+      "headline": "Personalised melanoma vaccine gets FDA priority review",
+      "summary": "The US FDA has granted priority review to a personalised melanoma vaccine, based on the Phase 3 INTerpath-001 trial of 1,137 patients with high-risk, completely resected melanoma. Recurrence-free survival was 82.2% with the vaccine plus Keytruda versus 70.0% with Keytruda and placebo. Serious side-effect rates were similar between groups, per a patient-group summary of the trial. This is a trial result and an application under review, not an approval.",
+      "why": "Australia has some of the highest skin cancer rates in the world, so progress on melanoma treatment is worth following.",
+      "sources": [
+        {"title": "AIM at Melanoma Foundation", "url": "https://www.aimatmelanoma.org/fda-grants-priority-review-to-personalized-melanoma-vaccine/"}
+      ]
+    }
+  ],
+  "watch": "The ASX reopens on Tuesday 29 December. Also watch whether President Trump signs the US chip-export bill, and whether China retaliates, as the trade truce now runs to 10 July."
+}
