@@ -20,8 +20,7 @@ HOSTA: So if you get a text or email about Woolworths, don't click anything. The
 HOSTB: Staying with money. Coles' gain isn't all profit, and it depends whether shoppers stay once Woolworths is back.
 HOSTA: And Woolworths shares closed down three point six per cent after its update, ABC News reported.
 HOSTB: Right. Competition between the two usually helps your grocery bill, so it's worth watching.
-HOSTA: Now politics. The Nightly reports Anthony Albanese's primary vote has dropped, with the Coalition now ahead.
-HOSTB: It also reported his net approval at minus thirty-one. Albanese says he'll serve a full term to the May twenty twenty-eight election, and calls his government scandal-free.
+HOSTA: Now politics. The Nightly reports Anthony Albanese's primary vote has dropped, with the Coalition now ahead. It also reported his net approval at minus thirty-one. Albanese says he'll serve a full term to the May twenty twenty-eight election, and calls his government scandal-free.
 HOSTB: [question-en] Does a poll this far out matter?
 HOSTA: Not for an election, and the next one is a long way off. But a weak government may find big changes harder, like tax, housing or A I rules.
 HOSTB: Also, the final report of the royal commission on antisemitism and social cohesion landed on the eighteenth of December. Expect that debate to run into the new year.
