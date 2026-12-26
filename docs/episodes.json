@@ -1,5 +1,131 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "Trump says he will sign the chip bill as China warns of retaliation",
+  "lede": "President Trump now says he will sign the bill that tightens AI chip exports to China, and Beijing is threatening countermeasures. At home, Australia's cyber attack wave is still keeping Woolworths online and several government sites offline.",
+  "markets": [
+   {
+    "name": "S&P 500 (Thu close)",
+    "value": "~7,430",
+    "move": "+0.7%"
+   },
+   {
+    "name": "ASX 200 (Thu close)",
+    "value": "9,027",
+    "move": "+0.65%"
+   },
+   {
+    "name": "Wall Street / ASX",
+    "value": "Closed Fri; ASX shut Mon, reopens Tue",
+    "move": ""
+   }
+  ],
+  "stories": [
+   {
+    "tag": "World",
+    "headline": "Trump says he will sign the AI chip export bill; China threatens countermeasures",
+    "summary": "President Trump told NBC on Thursday that he plans to sign the bill that gives Congress more power over advanced AI chip exports, requires companies to track their chips, and tightens allied sales of chipmaking equipment to China. He also said it could cause problems, and the Washington Post reports he suggested he may limit how it is applied. China's foreign ministry says the law severely undermines relations and warns of countermeasures. Reuters reported, citing sources, that Beijing is weighing broader rare earth export curbs. That is not confirmed. As of the latest reports found, the bill had not been signed.",
+    "why": "Rare earths go into phones, electric cars and chips. A fight over them could lift prices and swing the tech stocks inside your super.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+     },
+     {
+      "title": "Axios",
+      "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+     },
+     {
+      "title": "Gizmodo (AFP quotes)",
+      "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Russia strikes Kyiv as the Christmas ceasefire ends",
+    "summary": "A 48-hour Christmas truce ended late Friday and Russia launched new strikes within the hour. Ukraine's air force said Russia fired 73 drones and 23 ballistic missiles, and shot down 56 drones. Kyiv's authorities said one person was killed, 13 injured and parts of the city lost water. The Kremlin had rejected President Zelensky's proposal to extend the truce to 8 January. Two shorter pauses are planned for 31 December to 2 January and 6 to 8 January. Each side accuses the other of thousands of violations.",
+    "why": "The war keeps energy prices elevated, which keeps inflation and interest rates sticky.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
+     },
+     {
+      "title": "NBC News",
+      "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
+     },
+     {
+      "title": "CBS News",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "Australia's cyber attack wave: Woolworths still offline, government sites switched off",
+    "summary": "Woolworths online shopping and delivery remain offline with no restart date beyond the new year, after attacks on 4 and 8 December exposed data on about 14 million customers. The company says payment information was not taken. As a precaution, the ATO website, ASIC registers and Treasury's foreign investment portal are down until 3 or 4 January; the ATO says its online services still work. Card skimming attacks have also hit Supré and Electrolux-owned sites. Officials say offshore criminals, not a foreign government, are responsible. IronSights says more than 90 organisations were hit this month (via AFP).",
+    "why": "If you shopped at the affected sites, check your card statements, and treat texts or emails mentioning a breach as suspect, since stolen details make scams convincing.",
+    "sources": [
+     {
+      "title": "Nacionale (summarising AP, ABC, SBS, AFP)",
+      "url": "https://www.nacionale.com/en/articles/whats-still-offline-after-australia-cyber-attacks-woolworths-asic-ato"
+     },
+     {
+      "title": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Nvidia shares reportedly 41% below peak as it plans its own large AI model",
+    "summary": "Nvidia's shares are reportedly down about 41% from their peak, and a company researcher says it will release a very large flagship AI model, which would put it in competition with some of its own customers. This rests on single reports, so treat it as early. The business itself is still growing quickly: Nvidia's revenue for its latest reported quarter rose 103% from a year earlier, according to its report.",
+    "why": "Index funds, and so most super funds, lean heavily on a handful of AI companies. A wobble in one of them shows up in your balance.",
+    "sources": [
+     {
+      "title": "BeInCrypto",
+      "url": "https://beincrypto.com/nvidia-stock-huang-ai-models-customers/"
+     },
+     {
+      "title": "Yahoo Finance / Motley Fool",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-release-flagship-larger-2-073440745.html"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "FDA approves Glemway, a weekly semaglutide and cagrilintide weight-loss shot",
+    "summary": "The US Food and Drug Administration approved Glemway on 21 December for adults with obesity, or overweight with a weight-related condition. In the REDEFINE 1 trial of 3,417 adults, people lost about 20% of body weight over 68 weeks versus about 3% on placebo. In REDEFINE 2, adults with type 2 diabetes lost about 14%. Common side effects were nausea, vomiting and diarrhoea, and about 7% stopped treatment because of side effects. It carries a warning about thyroid tumours.",
+    "why": "It is a US approval only, so it is not yet available in Australia, but it shows where weight-loss treatment is heading.",
+    "sources": [
+     {
+      "title": "WebMD",
+      "url": "https://www.webmd.com/drugs/updates/glemway-weight-loss"
+     },
+     {
+      "title": "Healthline",
+      "url": "https://www.healthline.com/health-news/fda-approves-glemway-glp-1-weight-loss-medication"
+     }
+    ]
+   }
+  ],
+  "watch": "Whether Trump actually signs the chip bill and how quickly China responds. Also: the ASX reopens Tuesday, and ASIC and ATO sites are due back around 4 January.",
+  "seconds": 269,
+  "words": 768,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-27.mp3",
+  "bytes": 2235912
+ },
+ {
   "date": "2026-12-26",
   "title": "Trump undecided on chip export bill as Congress sends it unanimously",
   "lede": "Congress passed a chip export bill without a single no vote, and President Trump says only \"we'll see\" on signing it. Meanwhile Woolworths' cyber crisis is handing Coles a big sales boost, and Wall Street ended a thin holiday week higher.",
