@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-28",
+  "title": "White House message warns chip bill could mean 'World War III'",
+  "lede": "A message sent on President Trump's behalf, reported by Axios, warns Republicans the chip export bill could lead to war over Taiwan, casting doubt on whether he will sign it. Meanwhile Russia is reportedly planning a big strike before the New Year truce, and Australia's cyber crisis drags on.",
+  "markets": [
+    {"name": "S&P 500 (Thu close)", "value": "7,431", "move": "+0.7% (+1.8% week)"},
+    {"name": "Dow (Thu close)", "value": "50,539", "move": "+0.9%"},
+    {"name": "Nasdaq (Thu close)", "value": "25,187", "move": "+0.6%"},
+    {"name": "ASX 200 (last close, 24 Dec)", "value": "9,027", "move": "shut today, reopens Tue"},
+    {"name": "Brent crude", "value": "~$90", "move": "approx."},
+    {"name": "US 10-year yield", "value": "~5%", "move": "approx."},
+    {"name": "Bitcoin", "value": "~US$49,300", "move": "-0.1%"}
+  ],
+  "stories": [
+    {
+      "tag": "Politics",
+      "headline": "White House message says chip bill could lead to 'World War III'",
+      "summary": "Axios reports it obtained a message sent on President Trump's behalf to Republican lawmakers over the holidays. It says the Export Controls Modernization Act makes a Chinese attack on Taiwan 'inevitable', calls for an emergency meeting, and describes Taiwan as part of China, a departure from longstanding US policy. A White House official said the bill 'largely codifies' existing policy and risks needless friction while a trade truce delivers results. Trump said on Thursday he would sign the bill, which passed Congress unanimously and becomes law at year's end unless vetoed. China's Commerce Ministry has promised countermeasures, and Reuters reported, citing sources, that Beijing is weighing wider rare earth export curbs.",
+      "why": "Rare earths are in phones and electric cars, and a US-China fight can lift prices and shake the tech stocks inside most super funds.",
+      "sources": [
+        {"title": "Axios", "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"},
+        {"title": "Reuters", "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"},
+        {"title": "BBC News", "url": "https://www.bbc.com/news/articles/c9x22ny8pjpno"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "Zelensky warns of 'massive' Russian strike before New Year truce",
+      "summary": "Volodymyr Zelensky says Ukrainian intelligence has information that Russia is preparing a large attack in the days before the next ceasefire, due on 31 December and 1 January. A third truce is planned for 5 to 7 January. Strikes on Kyiv almost immediately after the Christmas ceasefire ended left at least 3,000 apartment blocks without heating, the Guardian reports. Russia's defence ministry said Ukraine broke the truce 3,210 times in 24 hours, while Kyiv makes similar claims about Moscow. Zelensky says Russia is no more eager for peace.",
+      "why": "The war keeps energy prices elevated, which keeps inflation sticky and interest rates higher for longer.",
+      "sources": [
+        {"title": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks"},
+        {"title": "BBC News", "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"},
+        {"title": "CNN", "url": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk"}
+      ]
+    },
+    {
+      "tag": "Tech",
+      "headline": "Australia's cyber crisis: Woolworths still offline, ATO and ASIC services paused to 4 January",
+      "summary": "Woolworths online shopping remains offline with no date beyond the new year. The ATO, ASIC and other government bodies have paused some online services, most due back by 9am on Monday 4 January. ASIC calls its pause a precautionary measure rather than a response to a specific threat, iTnews reported. Card-skimming attacks have also hit Supré and Electrolux-owned stores. The ABC reports a Bunnings email raises the possibility that its data breach is larger than first thought; Bunnings has not confirmed more.",
+      "why": "If you have shopped online recently, check your card statements, and treat texts or emails using your details as scams. Don't click links.",
+      "sources": [
+        {"title": "The Guardian", "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"},
+        {"title": "Nacionale", "url": "https://www.nacionale.com/en/articles/why-are-australian-government-websites-offline-not-hacked-asd-precaution-what-still-works"},
+        {"title": "ABC News", "url": "https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158"}
+      ]
+    },
+    {
+      "tag": "AI",
+      "headline": "Nvidia's Huang outlines plan to build its own frontier AI models",
+      "summary": "Nvidia chief executive Jensen Huang has said the company plans to develop advanced AI models and keep ownership of AI hardware it rents to customers, Tom's Hardware reports. The Defiant says the bet is on specialist models that partners tune for jobs such as writing code, and another report notes viral posts framing it as a head-on clash with OpenAI and Anthropic exaggerated the plan. Nvidia is also under scrutiny over its China dealings as the chip export bill nears law.",
+      "why": "Index funds lean heavily on a handful of AI companies, so a shift in Nvidia's relationship with its biggest customers can move your super.",
+      "sources": [
+        {"title": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"},
+        {"title": "The Defiant", "url": "https://thedefiant.io/frontier/ai/nvidia-s-ai-model-bet-is-on-specialists-huang-says"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "Iran declares the Royal Australian Navy a terrorist organisation",
+      "summary": "Iran's government declared the Royal Australian Navy a terrorist organisation on Friday, in response to Australia's classification of the Islamic Revolutionary Guard Corps as a state sponsor of terrorism, the Guardian reports. Iran's foreign minister said Australia had violated the fundamental principles of international law. Australia's foreign affairs department said Iran remains a destabilising force and noted the government has sanctioned more than 230 Iran-linked people and entities.",
+      "why": "It is largely symbolic, but it adds to a tense security picture for Australia.",
+      "sources": [
+        {"title": "The Guardian", "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"},
+        {"title": "Hiru News", "url": "https://hirunews.lk/english/509741/iran-declares-australian-navy-a-terrorist-organisation-as-war-of-words-escalates"}
+      ]
+    },
+    {
+      "tag": "Politics",
+      "headline": "Wong: Australia will keep pushing global rules, including on AI, without US or China agreement",
+      "summary": "Foreign Minister Penny Wong told the ABC's Politics Now podcast that Australia will work with other middle powers on AI safety, trade and security even when the US and China do not agree. She said an international AI treaty is unlikely soon, given the US position, so Australia will develop standards with like-minded countries and then talk to AI companies and China. Prime Minister Anthony Albanese and China's Premier Li Qiang agreed in November to set up an AI safety and governance dialogue. Wong called the US alliance 'key' but said Australia needs more partners.",
+      "why": "Who sets the rules for AI helps decide how fast it changes jobs, including yours.",
+      "sources": [
+        {"title": "ABC News", "url": "https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158"}
+      ]
+    }
+  ],
+  "watch": "Whether Trump signs or vetoes the chip bill before the year ends. Also Tuesday, when the ASX reopens, and 4 January, when ATO and ASIC services are due back."
+}

@@ -1,0 +1,37 @@
+HOSTA: Good morning Pearce. It's Monday the twenty-eighth of December.
+HOSTB: And the big one today is that chip bill again. [surprise-oh] A message sent for the White House now warns it could lead to World War Three.
+HOSTA: Markets first. It's a holiday Monday, so the A S X is shut, and here's the week instead. Wall Street's last close was Thursday. The S and P five hundred finished at about seven thousand four hundred and thirty-one, up one point eight per cent for the week.
+HOSTB: The Dow ended just above fifty thousand five hundred, and the Nasdaq about twenty-five thousand two hundred. The A S X two hundred last closed at nine thousand and twenty-seven, and reopens Tuesday.
+HOSTA: Brent oil is around ninety dollars a barrel, and US ten-year yields are sitting near five per cent. Bitcoin is around forty-nine thousand US dollars.
+HOSTB: Holiday trading is thin, so small moves can look big. Don't read too much into it.
+HOSTA: The bigger question is January. Rates and inflation will drive the mood once everyone's back at their desks.
+HOSTA: Right, the chip bill. Congress passed it without a single no vote. President Trump said on Thursday he'd sign it, though he said it could cause problems.
+HOSTB: [question-en] So what actually changed since then?
+HOSTA: Axios says it obtained a message sent on Trump's behalf to Republican lawmakers over the holidays. It says the bill makes a Chinese attack on Taiwan "inevitable", and asks for an emergency meeting.
+HOSTB: Wait, it even says Taiwan is part of China? That's a break from long-standing US policy.
+HOSTA: That's Axios's reading, and it's one outlet. A White House official only said the bill risks needless friction while a trade truce is working. The bill becomes law at year's end unless he vetoes it.
+HOSTB: China has promised countermeasures. Reuters reported, from sources, that it's weighing rare earth curbs.
+HOSTA: For you, rare earths go into phones and electric cars. A fight there can lift prices and shake the tech stocks inside your super.
+HOSTB: Now Ukraine. [sigh] Zelensky says intelligence shows Russia is planning a massive strike in the days before the New Year ceasefire.
+HOSTA: That ceasefire runs from the thirty-first to the first. The Christmas one ended with strikes on Kyiv. At least three thousand apartment blocks lost heating, the Guardian reports.
+HOSTB: Russia says Ukraine broke the last truce more than three thousand times. Kyiv says the same about Moscow, so trust is thin.
+HOSTA: Zelensky says Russia isn't any more eager for peace. And why does it touch you? This war keeps energy prices up, and that keeps inflation sticky.
+HOSTB: Closer to home, the cyber attack wave isn't over. Woolworths online is still offline, with no date beyond the new year.
+HOSTA: The ATO and ASIC have switched off some online services, mostly until about nine on Monday the fourth of January. ASIC calls it a precaution, not a new breach.
+HOSTB: [dissatisfaction-hnn] And the ABC reports a Bunnings email suggests that breach may be bigger than first thought. Bunnings hasn't confirmed more.
+HOSTA: If you've shopped online lately, check your card statements. Expect scam texts that use stolen details, and don't click the links.
+HOSTB: Now tech. Nvidia's boss Jensen Huang says it will build its own advanced A I models, and rent out its hardware.
+HOSTA: That sounds like a clash with its own customers, like OpenAI. But reports say the plan is tuned models for specialist jobs, and some viral posts exaggerated it.
+HOSTB: [question-en] Why should you care?
+HOSTA: Index funds lean heavily on a few A I names. If Nvidia's plans spook its customers, your super feels it.
+HOSTB: Next, Iran. It has declared the Royal Australian Navy a terrorist organisation.
+HOSTA: The Guardian says it's payback for Australia listing Iran's Revolutionary Guard as a state sponsor of terrorism. Australia calls Iran a destabilising force.
+HOSTB: It's symbolic. But it adds to a tense year for Australia's security.
+HOSTA: Canberra says it will keep sanctioning Iran-linked people, more than two hundred and thirty so far.
+HOSTA: Last one. Foreign Minister Penny Wong told the ABC that Australia will keep pushing global rules, even when the US and China won't agree.
+HOSTB: That includes A I. She says there won't be a treaty soon, so Australia will build standards with like-minded countries, and talk with China.
+HOSTA: For you, who sets the rules for A I decides how fast it changes your job.
+HOSTB: One to watch. Whether Trump signs or vetoes the chip bill before the year ends.
+HOSTA: Also Tuesday, when the A S X reopens, and the fourth of January, when the ATO and ASIC come back.
+HOSTB: That's your Monday brief, Pearce.
+HOSTA: Stay safe online. See you tomorrow.
