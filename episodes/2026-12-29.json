@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-29",
+ "title": "US bombs military sites in Cuba; Trump lets China chip bill become law",
+ "lede": "The US struck military facilities in Havana overnight and Trump says more could follow, while Wall Street slipped. Separately, Trump will let the unanimous China chip export bill become law on 1 January without signing it.",
+ "markets": [
+  {
+   "name": "S&P 500 (Mon close, prelim.)",
+   "value": "7,419",
+   "move": "-0.2%"
+  },
+  {
+   "name": "Nasdaq Composite (Mon close, prelim.)",
+   "value": "25,094",
+   "move": "-0.4%"
+  },
+  {
+   "name": "Dow (Mon close)",
+   "value": "~50,500",
+   "move": "-0.1%"
+  },
+  {
+   "name": "ASX 200 (last close, 24 Dec)",
+   "value": "9,027",
+   "move": "reopens today"
+  },
+  {
+   "name": "AUD/USD",
+   "value": "~0.649",
+   "move": "-0.3%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "~US$88",
+   "move": "approx."
+  },
+  {
+   "name": "US 10-year yield",
+   "value": "~5.0%",
+   "move": "approx."
+  },
+  {
+   "name": "Gold",
+   "value": "~US$3,600",
+   "move": "-0.9%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "~US$48,300",
+   "move": "-2.6%"
+  }
+ ],
+ "stories": [
+  {
+   "tag": "World",
+   "headline": "US bombs Havana military sites; Trump says 'we're not finished'",
+   "summary": "US warplanes hit military facilities in Havana, including a naval shipyard, in the early hours of Monday, Reuters reports. Trump says drones and weapons were destroyed and calls Cuba a 'direct threat', though he said there were no signs of an imminent attack. Cuba's president Miguel Diaz-Canel calls it a pretext for aggression; Havana says one person was injured. Russia, China, Iran, France's Emmanuel Macron and UN chief Antonio Guterres condemned the strike. Trump says Secretary of State Marco Rubio will speak to Cuban officials this week, and that if they don't give the right answer, 'we're not finished'. Wall Street closed slightly lower.",
+   "why": "A new US military conflict adds to oil, shipping and inflation risk, which feeds into interest rates and the tech and index stocks inside your super.",
+   "sources": [
+    {
+     "title": "Reuters",
+     "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+    },
+    {
+     "title": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+    },
+    {
+     "title": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4687025-wall-street-ends-modestly-lower-as-the-us-strikes-cuba"
+    }
+   ]
+  },
+  {
+   "tag": "Tech",
+   "headline": "Trump won't sign China AI chip bill, but it becomes law on 1 January",
+   "summary": "President Trump said on Sunday he will neither sign nor veto the Export Controls Modernization Act of 2026, which passed Congress unanimously after the Nvidia chip scandal. AP reports it becomes law on 1 January without his signature, only the third time that has happened across his two terms. Trump called it 'ridiculous' and said it does 'serious damage' to US-China relations. He also claimed China has ended its pledge to buy US wheat and soybeans; the Chinese embassy had not responded to AP. Beijing has warned of retaliation, and Reuters has reported, citing sources, that it is weighing rare earth export curbs.",
+   "why": "Retaliation could hit prices for phones, electric cars and the chip stocks that make up a big slice of index funds and super.",
+   "sources": [
+    {
+     "title": "AP News",
+     "url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
+    },
+    {
+     "title": "Reuters",
+     "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+    },
+    {
+     "title": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs"
+    }
+   ]
+  },
+  {
+   "tag": "World",
+   "headline": "Zelensky warns of 'massive' Russian strike before New Year ceasefire",
+   "summary": "Ukraine's president Volodymyr Zelensky says intelligence shows Russia is preparing another large strike before the second of three short ceasefires, due to begin on New Year's Eve. Kyiv Post reports it could involve around 70 missiles, likely aimed at energy, water and transport. Russian strikes on 27 and 28 December already cut power in Kyiv and disrupted supply across seven regions, and France 24 reports at least four deaths. Zelensky also said Ukraine has received commitments on more air defence systems, without giving details.",
+   "why": "The war keeps European energy prices and global inflation higher for longer, which keeps pressure on interest rates.",
+   "sources": [
+    {
+     "title": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/"
+    },
+    {
+     "title": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/94113"
+    },
+    {
+     "title": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+    }
+   ]
+  },
+  {
+   "tag": "Economy",
+   "headline": "Australia ends 2026 after five rate rises, with recession warnings",
+   "summary": "The Guardian's year-in-review reports the Reserve Bank has lifted rates five times this year, as inflation returned after the February US strikes on Iran triggered an energy shock. It says some forecasts now point to a recession next year, with falling business activity and rising unemployment, and describes the biggest house price downturn in decades after the May budget tightened negative gearing and capital gains tax concessions. More than 60% of Australians think the country is heading in the wrong direction. These are the Guardian's reporting and forecasts, not official figures. The ASX reopens today after the holiday break.",
+   "why": "Higher rates hit renters and borrowers, and a softer job market hits new graduates first, so a savings buffer matters.",
+   "sources": [
+    {
+     "title": "The Guardian Australia",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/29/australian-politics-wrapped-inflation-drove-labor-to-distraction"
+    },
+    {
+     "title": "IBTimes Australia",
+     "url": "https://www.ibtimes.com.au/asx-christmas-boxing-day-trading-holiday-2026-1881810"
+    }
+   ]
+  },
+  {
+   "tag": "Politics",
+   "headline": "Cyber crisis continues: Woolworths online and ATO, ASIC services still offline",
+   "summary": "Woolworths online and Big W online remain down, with a staged return expected in the new year. AP reported hackers exposed the details of about 14 million Woolworths customers. The ATO, ASIC and other government services have been switched off over the holidays as a precaution and are due back about 4 January. ASIC says it is a precaution, not a new breach.",
+   "why": "If you shopped online recently, check card statements, expect scam texts using stolen details, and don't click links.",
+   "sources": [
+    {
+     "title": "The Guardian Australia",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+    },
+    {
+     "title": "Yahoo Finance Australia",
+     "url": "https://au.finance.yahoo.com/news/ato-asic-and-other-major-aussie-government-services-go-dark-over-christmas-and-nye-202458557.html"
+    }
+   ]
+  },
+  {
+   "tag": "Health",
+   "headline": "FDA approves a record 61 novel drugs in 2026",
+   "summary": "The FDA's drug centre approved 61 novel drugs in 2026 through 18 December, beating the previous record of 59 set in 2018, Becker's reports, citing the FDA's own list. That follows 55 in 2023, 50 in 2024 and 46 in 2025. Approvals included Eli Lilly's GLP-1 weight loss pill, Novo Nordisk's GLP-1 and amylin combination, the first oral carbapenem antibiotic and a first-in-class stroke prevention drug. Separately, the biologics centre approved the first mRNA flu vaccine and the first gene therapies for genetic hearing loss.",
+   "why": "New treatments for weight, infection and stroke usually reach Australia later, but they signal where options are heading.",
+   "sources": [
+    {
+     "title": "Becker's Hospital Review",
+     "url": "https://www.beckershospitalreview.com/pharmacy/fda-approves-record-number-of-new-drugs-in-2026/"
+    }
+   ]
+  }
+ ],
+ "watch": "The chip bill becomes law on Friday 1 January, Rubio is due to speak to Cuban officials this week, and ATO and ASIC services are due back around 4 January."
+}
