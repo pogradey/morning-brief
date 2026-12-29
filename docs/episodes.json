@@ -1,5 +1,145 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "Google says hacker stole Gemini code as AI worries hit Wall Street",
+  "lede": "Google says an attacker copied code from two of its Gemini AI models, adding to doubts about the AI trade as US yields hit 5.1%. Meanwhile Cuba has cut ties with Washington and the ASX is on a seven-day winning streak.",
+  "markets": [
+   {
+    "name": "S&P 500",
+    "value": "7,393",
+    "move": "-0.3%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "24,936",
+    "move": "-0.6%"
+   },
+   {
+    "name": "Dow",
+    "value": "50,456",
+    "move": "-0.05%"
+   },
+   {
+    "name": "ASX 200",
+    "value": "~9,080",
+    "move": "+0.6% (7th straight gain)"
+   },
+   {
+    "name": "US 10-year yield",
+    "value": "5.105%",
+    "move": "highest since Dec 4"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "AI",
+    "headline": "Google says attacker stole code from two Gemini models",
+    "summary": "Google said a hacker stole copies of code from two of its widely available Gemini AI models in a breach of a testing environment, Reuters reported. Alphabet shares fell 1.6%, the biggest drag on the Dow, while Nvidia lost 1.2%, Microsoft 0.4% and Micron 4.5%. Investors are already questioning the debt-funded AI buildout and its uncertain returns as interest rates rise. Google has not said how much was taken.",
+    "why": "Index funds and super are heavily weighted to a few AI names, so wobbles in AI stocks flow straight into your balance.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+     },
+     {
+      "title": "AP",
+      "url": "https://www.whec.com/ap-top-news/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Cuba cuts ties with Washington after US strikes",
+    "summary": "Reuters reports Cuba severed diplomatic ties with the US on Monday after American warplanes bombed military facilities in Havana. There has been no military retaliation so far, and markets treated the news as a risk rather than a shock. Prime Minister Anthony Albanese urged de-escalation, according to the AFR. Oil fell despite fresh attacks on shipping near the Strait of Hormuz.",
+    "why": "A wider conflict would lift oil and shipping costs, which keeps inflation and interest rates higher for longer.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+     },
+     {
+      "title": "AFR",
+      "url": "https://www.afr.com/markets/equity-markets/nextdc-rejects-goodman-digital-realty-control-push-albanese-urges-de-escalation-on-cuba-trump-s-havana-attack-is-all-about-his-legacy-20261229-p61p6q"
+     }
+    ]
+   },
+   {
+    "tag": "Tech",
+    "headline": "Trump lets AI chip export bill become law unsigned",
+    "summary": "President Trump said he will let legislation tightening exports of advanced AI chips to China become law without his signature. Congress passed it with no votes against. Reuters says the move is another overhang on the AI trade, and rare earths miners on the ASX jumped on reports of Chinese export curbs, according to AAP.",
+    "why": "A chip and rare earths fight could raise prices for phones and electric cars and shake tech stocks inside your super.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+     },
+     {
+      "title": "AAP",
+      "url": "https://aapnews.aap.com.au/news/aussie-shares-lift-as-rare-miners-rally-on-export-curbs"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "ASX extends Santa rally to seven sessions",
+    "summary": "The ASX 200 rose for a seventh straight session on Tuesday, up about 0.6% to roughly 9,080 near the close, with banks, tech and retailers leading and rare earths stocks jumping. Local investors shrugged off the US strikes on Cuba and falls on Wall Street. Trading is thin before the year ends.",
+    "why": "Thin holiday trading exaggerates moves, so it is not a signal for your investments.",
+    "sources": [
+     {
+      "title": "The Australian",
+      "url": "https://www.theaustralian.com.au/news/latest-news/asx-200-climbs-51-points-as-banks-and-tech-drive-postchristmas-rally/news-story/a1e5b1d351e02f548cf695d956fae3b5"
+     },
+     {
+      "title": "AFR",
+      "url": "https://www.afr.com/markets/equity-markets/asx-opens-higher-to-extend-santa-rally-but-janus-electric-dives-20261229-p61p5d"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "NextDC rejects Goodman and Digital Realty push for control",
+    "summary": "NextDC's board rebuffed Goodman and Digital Realty, which together hold close to 20% through a joint vehicle, saying that if they want control they must offer all shareholders a full control premium. The pair say they have no present intention of making a takeover offer but have not ruled it out.",
+    "why": "It shows how hot Australian data centre and AI infrastructure assets have become.",
+    "sources": [
+     {
+      "title": "AFR",
+      "url": "https://www.afr.com/markets/equity-markets/nextdc-rejects-goodman-digital-realty-control-push-albanese-urges-de-escalation-on-cuba-trump-s-havana-attack-is-all-about-his-legacy-20261229-p61p6q"
+     },
+     {
+      "title": "W.Media",
+      "url": "https://w.media/nextdc-pushes-back-against-goodman-and-digital-realty-as-stake-reaches-19-9/"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "RBA holds at 4.85% and keeps hikes and cuts in play for 2027",
+    "summary": "The Reserve Bank held the cash rate at 4.85% on 8 December after five rises this year. Minutes released on 22 December say the board sees plausible paths to both tighter and looser policy in 2027, and forecasts have inflation above 3% for most of next year, with unemployment rising.",
+    "why": "Do not count on cheaper loans soon: renters and borrowers should plan for rates staying high for a while.",
+    "sources": [
+     {
+      "title": "RBA minutes",
+      "url": "https://rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+     },
+     {
+      "title": "Investinglive",
+      "url": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/"
+     }
+    ]
+   }
+  ],
+  "watch": "The US Federal Reserve releases its latest meeting minutes later today (US time), which should show how likely more rate hikes are. Australia's December-quarter CPI follows on 27 January, ahead of the RBA decision on 9 February.",
+  "seconds": 265,
+  "words": 779,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-30.mp3",
+  "bytes": 2177568
+ },
+ {
   "date": "2026-12-29",
   "title": "US bombs military sites in Cuba; Trump lets China chip bill become law",
   "lede": "The US struck military facilities in Havana overnight and Trump says more could follow, while Wall Street slipped. Separately, Trump will let the unanimous China chip export bill become law on 1 January without signing it.",
@@ -4523,141 +4663,5 @@
   ],
   "audio": "audio/2026-11-30.mp3",
   "bytes": 2281680
- },
- {
-  "date": "2026-11-29",
-  "title": "Victorian Labor thrown out after 12 years as the Coalition wins a majority",
-  "lede": "Victoria's Coalition has won majority government, ending twelve years of Labor, with One Nation surging past 20% of the vote. Wall Street also had its best week in more than a year, though oil and war risks remain.",
-  "markets": [
-   {
-    "name": "ASX 200 (Fri close)",
-    "value": "8,834",
-    "move": "+3.1% wk"
-   },
-   {
-    "name": "S&P 500 (Fri close)",
-    "value": "7,297",
-    "move": "+5.6% wk"
-   },
-   {
-    "name": "Nasdaq (Fri close)",
-    "value": "24,130",
-    "move": "+6.7% wk"
-   },
-   {
-    "name": "Dow (Fri close)",
-    "value": "50,775",
-    "move": "+5.5% wk"
-   },
-   {
-    "name": "Brent crude",
-    "value": "US$95.44",
-    "move": "+3% wk"
-   }
-  ],
-  "stories": [
-   {
-    "tag": "Politics",
-    "headline": "Victorian Coalition wins majority as Labor suffers historic defeat",
-    "summary": "The Coalition has won majority government in Victoria, ending twelve years of Labor rule, the Guardian reports. Liberal leader Jess Wilson, 36, will become the state's first popularly elected female premier. Labor leader and premier Ben Carroll conceded and took full responsibility; the ABC projects he lost his seat of Niddrie. One Nation took more than 20% of the statewide primary vote, up from 0.22% in 2022, but struggled to win lower house seats. The Greens are on course for about eight seats. Early upper house counting has the Coalition on at least 15 and One Nation on eight.",
-    "why": "Voters angry about cost of living and debt just removed a government in Australia's second-biggest state, a signal federal and NSW politicians will watch closely.",
-    "sources": [
-     {
-      "title": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results"
-     },
-     {
-      "title": "Nine News",
-      "url": "https://www.nine.com.au/australia-news/vic/victoria-election-2026-ben-carroll-loses-seat-niddrie-20261128-p61i4i.html"
-     }
-    ]
-   },
-   {
-    "tag": "Markets",
-    "headline": "Wall Street posts its best week since April 2025 as AI stocks rebound",
-    "summary": "US stocks closed a half-day session on Friday sharply higher. The S&P 500 rose 1.6% to 7,297.49, the Nasdaq gained 2.3% to 24,129.50 and the Dow added 1.2% to 50,774.94. For the week the S&P 500 gained 5.6%, its strongest since April 2025, the Nasdaq 6.7% and the Dow 5.5%, as investors rushed back into AI shares hit by worries about AI spending. CNBC noted such bounces after rapid corrections may not hold. In Australia the ASX 200 closed Friday at 8,833.6, up 3.07% for the week.",
-    "why": "Index funds and super balances are heavily tied to AI stocks, so these swings flow through to your balance.",
-    "sources": [
-     {
-      "title": "Business Times (Reuters)",
-      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-battered-ai-stocks-gain-volatile-week"
-     },
-     {
-      "title": "MLQ (Reuters, CNBC)",
-      "url": "https://mlq.ai/news/dow-jumps-592-points-as-the-sp-500-logs-its-best-week-since-april-2025/"
-     },
-     {
-      "title": "Journal Arta",
-      "url": "https://journalarta.com/en/2026/11/28/asx-200-closes-unchanged-at-8833-60-as-weekly-gain-reaches-3-07/"
-     }
-    ]
-   },
-   {
-    "tag": "World",
-    "headline": "Iran keeps attacking Hormuz shipping as Brent holds near US$95",
-    "summary": "Brent crude fell 1.2% to US$95.44 a barrel on its last session but gained about 3% over the week, its first weekly rise in November. Iran continued attacking ships in the Strait of Hormuz, and an adviser to Iran's supreme leader said Tehran would keep the strait closed. The US military disabled a commercial vessel trying to breach the US blockade of Iran. WTI settled at US$83.08.",
-    "why": "Expensive oil keeps fuel and freight costs high, which feeds the inflation that has kept the Reserve Bank from cutting rates.",
-    "sources": [
-     {
-      "title": "The Vibes (Reuters)",
-      "url": "https://www.thevibes.com/articles/business/130068/oil-prices-rebound-weekly-as-hormuz-attacks-revive-supply-concerns-dollar-gains"
-     }
-    ]
-   },
-   {
-    "tag": "World",
-    "headline": "Zelensky warns of major strike on power grid as Ukraine talks stall",
-    "summary": "Ukrainian President Volodymyr Zelensky warned of an imminent major Russian attack on Ukraine's power grid, AP reports. President Donald Trump said peace talks have hit a deadlock over the fate of Ukrainian territory, and urged both sides to avoid actions that expand the war. Trump is also under scrutiny over an invitation for Russia to the G20, which irritated Germany and other European allies, according to Deutsche Welle and CBS News.",
-    "why": "A prolonged war keeps energy prices elevated and pushes up European defence spending.",
-    "sources": [
-     {
-      "title": "AP via WHEC",
-      "url": "https://www.whec.com/ap-top-news/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraines-power-grid/"
-     },
-     {
-      "title": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-irks-germany-europe-with-russian-g20-invite-press-bans/a-78583919"
-     },
-     {
-      "title": "CBS News",
-      "url": "https://www.cbsnews.com/video/trump-faces-scrutiny-over-support-for-jensen-huang-putin-g20-invite/"
-     }
-    ]
-   },
-   {
-    "tag": "Tech",
-    "headline": "California subpoenas Nvidia over whether chips reached China",
-    "summary": "California Attorney General Rob Bonta served Nvidia with an investigative subpoena on 19 November, asking whether advanced chips or confidential information may have gone to China and whether the company misled investors about that risk. It is an investigation, not a lawsuit or finding. Four days later Nvidia's board reinstated Jensen Huang as CEO, and shares were reported up nearly 29% in pre-market trading on 23 November. Nvidia said it will keep cooperating with investigations. It reported quarterly revenue of US$115.8 billion on 17 November.",
-    "why": "Nvidia is a big holding in index funds and super, so legal trouble there can move your balance.",
-    "sources": [
-     {
-      "title": "PPC Land",
-      "url": "https://ppc.land/nvidia-faces-california-subpoena-over-whether-chips-reached-china/"
-     }
-    ]
-   },
-   {
-    "tag": "Health",
-    "headline": "Experimental drug breaks cancer's shield in mice, with human trials planned for 2027",
-    "summary": "Researchers publishing in Cancer Cell report a drug called FEBP-sTβRII that breaks down the protective barriers many deadly cancers use to hide from the immune system. In mice it eliminated aggressive pancreatic tumours, prevented breast cancer spreading, created lasting immune memory and made resistant tumours vulnerable to immunotherapy. Human clinical trials are planned for 2027, so any patient benefit is years away.",
-    "why": "Pancreatic cancer is among the hardest to treat, so any new approach is worth tracking, but this is early animal work.",
-    "sources": [
-     {
-      "title": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm"
-     }
-    ]
-   }
-  ],
-  "watch": "The Reserve Bank board meets on 7 and 8 December; markets expect a hold after inflation hit 4.9%. Treasurer Jim Chalmers' mid-year budget update follows in a few weeks.",
-  "seconds": 272,
-  "words": 762,
-  "engine": "omnivoice",
-  "hosts": [
-   "Host A",
-   "Host B"
-  ],
-  "audio": "audio/2026-11-29.mp3",
-  "bytes": 2234352
  }
 ]
