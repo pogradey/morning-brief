@@ -1,0 +1,36 @@
+HOSTA: Good morning Pearce. It's Wednesday the thirtieth of December.
+HOSTB: And the big one today is tech. [surprise-oh] Google says a hacker stole code from two of its Gemini A I models, and Wall Street didn't like it.
+HOSTA: Markets first. On Wall Street, the S and P five hundred fell about zero point three per cent to seven thousand three hundred and ninety-three. The Nasdaq lost about zero point six per cent, to just under twenty-five thousand.
+HOSTB: The Dow barely moved, ending at about fifty thousand four hundred and fifty-six. Chipmakers took the hit, and Micron fell four and a half per cent.
+HOSTA: The A S X had a better day. Australian shares rose for a seventh straight session yesterday, with the A S X two hundred up about half a per cent, to roughly nine thousand and eighty, as banks and tech led.
+HOSTB: And the US ten-year yield climbed to five point one per cent, its highest since the fourth of December. Reuters says that's on bets for more Fed hikes.
+HOSTA: Quiet holiday trading, so don't read too much into one day. The Santa rally is looking shaky, though.
+HOSTB: Two down days in a row for the S and P five hundred. That usually matters to traders, but not to long-term investors like you.
+HOSTB: Right, Google. It says an attacker stole copies of code from two of its Gemini models, after a breach of a testing environment. Alphabet shares fell one point six per cent.
+HOSTA: Reuters is the source, and Google hasn't said how much was taken. Nvidia and Microsoft also slipped.
+HOSTB: A breach like this raises a bigger worry. If someone can copy the code behind a model, they might also learn to misuse it.
+HOSTB: [question-en] So why does that hit the whole market?
+HOSTA: Because investors already worry about the A I boom. It's funded by debt, the returns are unclear, and rates are rising. A hack adds to that doubt.
+HOSTB: For you, a lot of your super sits in index funds heavy on these few A I names. So when they wobble, so does your balance.
+HOSTA: Next, Cuba. Reuters reports Cuba has cut diplomatic ties with Washington, after US warplanes bombed military sites in Havana on Monday.
+HOSTB: [sigh] So that's an escalation. But Reuters says Cuba hasn't hit back militarily, and markets treated it as a risk, not a shock.
+HOSTA: Prime Minister Anthony Albanese has urged de-escalation, according to the A F R. Trump said Secretary of State Marco Rubio would ring Cuban officials this week.
+HOSTB: Why should you care?
+HOSTA: Mostly oil and shipping. Reuters says oil fell yesterday, even with fresh attacks on ships near the Strait of Hormuz. But any real conflict can lift prices again.
+HOSTB: And higher prices keep inflation sticky, which keeps interest rates high.
+HOSTA: Which brings us to the chip bill. Trump says he'll let it become law without his signature.
+HOSTB: [surprise-ah] Without even a veto? That's unusual.
+HOSTA: It is. Congress passed it with no votes against, to tighten sales of advanced A I chips to China. Reuters reports it adds another weight on the A I trade.
+HOSTB: And on the A S X, rare earths miners jumped, according to A A P, after China's reported export curbs.
+HOSTA: That's the flip side. If China restricts rare earths, miners elsewhere gain. But phones and electric cars could get pricier.
+HOSTB: Now a deal story. The data centre company NextDC has rejected Goodman and Digital Realty, who together hold nearly twenty per cent.
+HOSTA: They've built the stake without making an offer. NextDC's chair says that if they want control, they should offer every shareholder a proper premium.
+HOSTB: Goodman and Digital Realty say they have no present plan for a takeover. But they haven't ruled it out.
+HOSTA: [confirmation-en] For you, it shows how hot Australian A I infrastructure is. Data centres are now a big part of the A S X story.
+HOSTB: One more at home. The Reserve Bank held the cash rate at four point eight five per cent in December, after five rises this year.
+HOSTA: The minutes say the board sees paths to both hikes and cuts in twenty twenty-seven. They expect inflation to stay above three per cent for most of next year.
+HOSTB: [dissatisfaction-hnn] So don't plan on cheaper loans soon. If you rent or carry HECS debt, plan on this rate lasting a while.
+HOSTA: One to watch. The US Federal Reserve releases its latest meeting minutes later today, which should show how likely more rate hikes are. The Fed has raised rates twice this year.
+HOSTB: And the Australian inflation figures land on the twenty-seventh of January, ahead of the next Reserve Bank decision on the ninth of February.
+HOSTA: That's your Wednesday brief, Pearce.
+HOSTB: Stay sharp. See you tomorrow.
