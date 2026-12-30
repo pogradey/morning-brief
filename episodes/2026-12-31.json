@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-31",
+ "title": "Fed minutes point to more rate hikes in 2027 and Wall Street slides",
+ "lede": "Minutes from the US Federal Reserve's December meeting show almost every official expects further rate rises, and in some cases bigger ones. Wall Street fell about 1%, while the ASX 200 ended flat on the last full trading day of the year.",
+ "markets": [
+  {
+   "name": "ASX 200",
+   "value": "9,076",
+   "move": "-0.02%"
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,322",
+   "move": "-1.0%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": "24,659",
+   "move": "-1.1%"
+  },
+  {
+   "name": "Dow",
+   "value": "49,981",
+   "move": "-0.9%"
+  },
+  {
+   "name": "Gold (US$/oz)",
+   "value": "~3,540",
+   "move": "slid below $3,600"
+  },
+  {
+   "name": "US 10-year yield",
+   "value": "above 5%",
+   "move": "near multi-week high"
+  }
+ ],
+ "stories": [
+  {
+   "tag": "Economy",
+   "headline": "Fed minutes: almost all officials expect more rate hikes",
+   "summary": "Minutes from the Fed's 8-9 December meeting show \"almost all participants\" judged further increases in the policy rate would likely be appropriate. A couple saw merit in a 50 basis point hike instead of 25, which took the range to 4%-4.25%. Officials said inflation, above target for nearly six years, is broad based, citing data centre demand, energy prices and tariffs. Some warned tighter policy could soften the jobs market. Markets are pricing a high chance of another quarter-point rise at the 26-27 January meeting. Wall Street fell about 1% on the news. Chair Kevin Warsh has not spoken since the meeting.",
+   "why": "Higher US rates strengthen the US dollar, which pressures the Aussie dollar, and weigh on the tech stocks that make up much of an index-fund super balance.",
+   "sources": [
+    {
+     "title": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
+     "title": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+    },
+    {
+     "title": "Reuters",
+     "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+    }
+   ]
+  },
+  {
+   "tag": "World",
+   "headline": "Trump says US is talking to Cuba daily after Havana strikes",
+   "summary": "President Donald Trump said Secretary of State Marco Rubio is in daily contact with Cuban representatives after US strikes on Havana on Monday. Reuters reported, citing sources, that Trump had been briefed on Israeli intelligence about a Cuban drone threat; the US has not confirmed that. Prime Minister Anthony Albanese said he was unconvinced military action was needed, but stopped short of condemning Australia's closest ally, according to AAP. US allies have criticised the strikes, while Cuba says it will not kneel to Washington.",
+   "why": "A prolonged fight raises oil and shipping risk, which keeps prices and interest rates elevated.",
+   "sources": [
+    {
+     "title": "BBC",
+     "url": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
+    },
+    {
+     "title": "Reuters",
+     "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+    },
+    {
+     "title": "AAP via Michael West Media",
+     "url": "https://michaelwest.com.au/todays-news/"
+    }
+   ]
+  },
+  {
+   "tag": "World",
+   "headline": "Russia and Ukraine trade deadly strikes before New Year truce",
+   "summary": "Russia and Ukraine exchanged heavy strikes hours before a 48-hour New Year ceasefire due to start at 11pm local time on Wednesday. Kyiv's mayor said an office building was hit. The Kursk governor said a Ukrainian strike killed 15 people in the Russian town of Lgov. Moscow said Vladimir Putin and Donald Trump spoke for 40 minutes about Ukraine and Cuba, with new talks in Abu Dhabi under consideration for January. That is Moscow's account and has not been independently confirmed.",
+   "why": "The war keeps energy prices elevated, which feeds into inflation and interest rates.",
+   "sources": [
+    {
+     "title": "CNN",
+     "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+    },
+    {
+     "title": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+    },
+    {
+     "title": "DW",
+     "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins/live-80321708"
+    }
+   ]
+  },
+  {
+   "tag": "AI",
+   "headline": "Google reportedly set to match Nvidia's chip volumes in 2027",
+   "summary": "TrendForce reports Google expects its in-house TPU production in 2027 to match Nvidia's AI GPU volumes, as cloud giants build their own chips. Google has not confirmed the figure. Separately, The Information reported that Oracle has lined up US$15.7 billion of Broadcom-linked financing for chips OpenAI designed itself. Nvidia reported US$107.6 billion of data centre revenue in the quarter to 25 October, so its lead remains large, but more rivals are emerging.",
+   "why": "Index funds are heavy in a few AI names, so shifts in who wins the chip race can move your super balance.",
+   "sources": [
+    {
+     "title": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/"
+    },
+    {
+     "title": "247WallSt",
+     "url": "https://247wallst.com/investing/2026/12/30/google-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027/"
+    },
+    {
+     "title": "Arise News (citing The Information)",
+     "url": "https://www.arise.tv/oracle-lines-up-15-7bn-broadcom-financing-for-openai-ai-chips/"
+    }
+   ]
+  },
+  {
+   "tag": "Economy",
+   "headline": "ABC: real wages went backwards in 2026 as renters and borrowers strain",
+   "summary": "ABC business reporter Daniel Ziffer writes that real wages fell through 2026, with prices rising faster than pay. He says rents are rising at twice the pace of wages and borrowers face larger repayments after five rate rises. Reserve Bank governor Michele Bullock has rejected suggestions Australia is in recession, as the latest GDP result was positive, but said people will feel as if it is because their incomes are not growing. Unemployment was 4.8% in November.",
+   "why": "With rents high and the graduate job market tight, even a small savings buffer matters.",
+   "sources": [
+    {
+     "title": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494"
+    }
+   ]
+  },
+  {
+   "tag": "Politics",
+   "headline": "Howard and Costello criticise Albanese government deficits",
+   "summary": "Former prime minister John Howard and former treasurer Peter Costello have criticised the Albanese government's budget management, saying deficits leave Australia vulnerable if a recession arrives, according to Politico. These are their views, not established fact, and the government has previously defended its budget settings. The comments add to political pressure as the new year begins.",
+   "why": "Budget settings affect taxes, rates and how much room the government has to respond if the economy weakens.",
+   "sources": [
+    {
+     "title": "Politico",
+     "url": "https://www.politico.com/news/2026/12/30/howard-costello-albanese-deficits-australia-01227444"
+    }
+   ]
+  }
+ ],
+ "watch": "US markets are open for the final session of the year and the ASX closes early. Next up: Australian inflation figures on 27 January, the Fed's 26-27 January meeting, and the Reserve Bank's decision on 9 February."
+}
