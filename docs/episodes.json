@@ -1,5 +1,158 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "Fed minutes point to more rate hikes in 2027 and Wall Street slides",
+  "lede": "Minutes from the US Federal Reserve's December meeting show almost every official expects further rate rises, and in some cases bigger ones. Wall Street fell about 1%, while the ASX 200 ended flat on the last full trading day of the year.",
+  "markets": [
+   {
+    "name": "ASX 200",
+    "value": "9,076",
+    "move": "-0.02%"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7,322",
+    "move": "-1.0%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "24,659",
+    "move": "-1.1%"
+   },
+   {
+    "name": "Dow",
+    "value": "49,981",
+    "move": "-0.9%"
+   },
+   {
+    "name": "Gold (US$/oz)",
+    "value": "~3,540",
+    "move": "slid below $3,600"
+   },
+   {
+    "name": "US 10-year yield",
+    "value": "above 5%",
+    "move": "near multi-week high"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "Economy",
+    "headline": "Fed minutes: almost all officials expect more rate hikes",
+    "summary": "Minutes from the Fed's 8-9 December meeting show \"almost all participants\" judged further increases in the policy rate would likely be appropriate. A couple saw merit in a 50 basis point hike instead of 25, which took the range to 4%-4.25%. Officials said inflation, above target for nearly six years, is broad based, citing data centre demand, energy prices and tariffs. Some warned tighter policy could soften the jobs market. Markets are pricing a high chance of another quarter-point rise at the 26-27 January meeting. Wall Street fell about 1% on the news. Chair Kevin Warsh has not spoken since the meeting.",
+    "why": "Higher US rates strengthen the US dollar, which pressures the Aussie dollar, and weigh on the tech stocks that make up much of an index-fund super balance.",
+    "sources": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+     },
+     {
+      "title": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Trump says US is talking to Cuba daily after Havana strikes",
+    "summary": "President Donald Trump said Secretary of State Marco Rubio is in daily contact with Cuban representatives after US strikes on Havana on Monday. Reuters reported, citing sources, that Trump had been briefed on Israeli intelligence about a Cuban drone threat; the US has not confirmed that. Prime Minister Anthony Albanese said he was unconvinced military action was needed, but stopped short of condemning Australia's closest ally, according to AAP. US allies have criticised the strikes, while Cuba says it will not kneel to Washington.",
+    "why": "A prolonged fight raises oil and shipping risk, which keeps prices and interest rates elevated.",
+    "sources": [
+     {
+      "title": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+     },
+     {
+      "title": "AAP via Michael West Media",
+      "url": "https://michaelwest.com.au/todays-news/"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "Russia and Ukraine trade deadly strikes before New Year truce",
+    "summary": "Russia and Ukraine exchanged heavy strikes hours before a 48-hour New Year ceasefire due to start at 11pm local time on Wednesday. Kyiv's mayor said an office building was hit. The Kursk governor said a Ukrainian strike killed 15 people in the Russian town of Lgov. Moscow said Vladimir Putin and Donald Trump spoke for 40 minutes about Ukraine and Cuba, with new talks in Abu Dhabi under consideration for January. That is Moscow's account and has not been independently confirmed.",
+    "why": "The war keeps energy prices elevated, which feeds into inflation and interest rates.",
+    "sources": [
+     {
+      "title": "CNN",
+      "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+     },
+     {
+      "title": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+     },
+     {
+      "title": "DW",
+      "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins/live-80321708"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Google reportedly set to match Nvidia's chip volumes in 2027",
+    "summary": "TrendForce reports Google expects its in-house TPU production in 2027 to match Nvidia's AI GPU volumes, as cloud giants build their own chips. Google has not confirmed the figure. Separately, The Information reported that Oracle has lined up US$15.7 billion of Broadcom-linked financing for chips OpenAI designed itself. Nvidia reported US$107.6 billion of data centre revenue in the quarter to 25 October, so its lead remains large, but more rivals are emerging.",
+    "why": "Index funds are heavy in a few AI names, so shifts in who wins the chip race can move your super balance.",
+    "sources": [
+     {
+      "title": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/"
+     },
+     {
+      "title": "247WallSt",
+      "url": "https://247wallst.com/investing/2026/12/30/google-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027/"
+     },
+     {
+      "title": "Arise News (citing The Information)",
+      "url": "https://www.arise.tv/oracle-lines-up-15-7bn-broadcom-financing-for-openai-ai-chips/"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "ABC: real wages went backwards in 2026 as renters and borrowers strain",
+    "summary": "ABC business reporter Daniel Ziffer writes that real wages fell through 2026, with prices rising faster than pay. He says rents are rising at twice the pace of wages and borrowers face larger repayments after five rate rises. Reserve Bank governor Michele Bullock has rejected suggestions Australia is in recession, as the latest GDP result was positive, but said people will feel as if it is because their incomes are not growing. Unemployment was 4.8% in November.",
+    "why": "With rents high and the graduate job market tight, even a small savings buffer matters.",
+    "sources": [
+     {
+      "title": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494"
+     }
+    ]
+   },
+   {
+    "tag": "Politics",
+    "headline": "Howard and Costello criticise Albanese government deficits",
+    "summary": "Former prime minister John Howard and former treasurer Peter Costello have criticised the Albanese government's budget management, saying deficits leave Australia vulnerable if a recession arrives, according to Politico. These are their views, not established fact, and the government has previously defended its budget settings. The comments add to political pressure as the new year begins.",
+    "why": "Budget settings affect taxes, rates and how much room the government has to respond if the economy weakens.",
+    "sources": [
+     {
+      "title": "Politico",
+      "url": "https://www.politico.com/news/2026/12/30/howard-costello-albanese-deficits-australia-01227444"
+     }
+    ]
+   }
+  ],
+  "watch": "US markets are open for the final session of the year and the ASX closes early. Next up: Australian inflation figures on 27 January, the Fed's 26-27 January meeting, and the Reserve Bank's decision on 9 February.",
+  "seconds": 273,
+  "words": 770,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2026-12-31.mp3",
+  "bytes": 2279568
+ },
+ {
   "date": "2026-12-30",
   "title": "Google says hacker stole Gemini code as AI worries hit Wall Street",
   "lede": "Google says an attacker copied code from two of its Gemini AI models, adding to doubts about the AI trade as US yields hit 5.1%. Meanwhile Cuba has cut ties with Washington and the ASX is on a seven-day winning streak.",
@@ -4520,148 +4673,5 @@
   ],
   "audio": "audio/2026-12-01.mp3",
   "bytes": 2343792
- },
- {
-  "date": "2026-11-30",
-  "title": "Wall Street's AI stocks rebound, but November is still on track to be the worst since 2008",
-  "lede": "Beaten-down AI stocks bounced hard in a short Friday session on Wall Street, pointing the ASX higher this morning. The S&P 500 and Nasdaq are still heading for their worst November since 2008, with traders pricing a US rate hike in December.",
-  "markets": [
-   {
-    "name": "ASX 200 (Fri close)",
-    "value": "8,834",
-    "move": "+0.8%"
-   },
-   {
-    "name": "ASX 200 futures",
-    "value": "8,884",
-    "move": "+0.5%"
-   },
-   {
-    "name": "S&P 500 (Fri)",
-    "value": "",
-    "move": "+1.6%"
-   },
-   {
-    "name": "Nasdaq (Fri)",
-    "value": "",
-    "move": "+2.3%"
-   },
-   {
-    "name": "AUD/USD",
-    "value": "66.45 US cents",
-    "move": "flat"
-   },
-   {
-    "name": "Bitcoin",
-    "value": "US$59,967",
-    "move": "+0.4%"
-   },
-   {
-    "name": "Gold",
-    "value": "US$3,651/oz",
-    "move": "+2.4%"
-   },
-   {
-    "name": "Brent crude",
-    "value": "US$95.44",
-    "move": "-1.2%"
-   }
-  ],
-  "stories": [
-   {
-    "tag": "Markets",
-    "headline": "AI stocks rebound on Wall Street, but November is still set to be the worst since 2008",
-    "summary": "Bargain hunters bought beaten-down AI-related stocks in a shortened post-Thanksgiving session on Friday, ABC reports. The S&P 500 rose 1.6% and the Nasdaq 2.3%. Despite the bounce, both indexes are on track for their worst November since 2008. Morgan Stanley's Andrew Slimmon said forced selling by fast-money traders out of tech could keep the rebound going, though that is one analyst's view. Wall Street has been unsettled by possible tougher AI regulation after the Democrats' midterm win.",
-    "why": "Super and index funds hold large amounts of these tech stocks, so a bad month shows up directly in your balance.",
-    "sources": [
-     {
-      "title": "ABC News markets live",
-      "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
-     },
-     {
-      "title": "Capital Brief",
-      "url": "https://www.capitalbrief.com/briefing/australian-shares-to-open-higher-following-wall-sts-post-thanksgiving-rally-16ef1fb9-2cc7-48b8-99d8-fa7beb85a39d/"
-     }
-    ]
-   },
-   {
-    "tag": "Economy",
-    "headline": "Traders price a US rate hike in December as hot inflation weighs on Australia",
-    "summary": "Traders are almost fully pricing in a Federal Reserve rate hike in December, ABC reports. The same wrap says a hot Australian inflation report weighed on local sentiment last week; the ASX 200 rose 2.8% over the week and closed Friday at 8,834. The Reserve Bank board meets on 7 and 8 December, and markets had expected it to hold.",
-    "why": "Higher US rates tend to lift global borrowing costs and can push on the Australian dollar, which matters for mortgages, rent and the price of imports.",
-    "sources": [
-     {
-      "title": "ABC News markets live",
-      "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
-     }
-    ]
-   },
-   {
-    "tag": "Markets",
-    "headline": "Copper posts biggest daily gain since February after China moves to steady its stocks",
-    "summary": "Copper rose 3.3% to US$12,276 a tonne, its biggest percentage gain since February, after falling 14% in November. China's State Council called for a bigger role for state-backed investors in steadying its stock market, which sent Chinese shares sharply higher. Iron ore was flat at about US$90.70 a tonne, though China's hot metal output fell to an eight-month low.",
-    "why": "Miners make up a big part of the ASX 200, so China's appetite for metals flows into your super and into tax revenue.",
-    "sources": [
-     {
-      "title": "ABC News markets live",
-      "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
-     }
-    ]
-   },
-   {
-    "tag": "World",
-    "headline": "Oil eases but Hormuz shipping attacks keep a risk premium in prices",
-    "summary": "Brent crude fell 1.2% to US$95.44 a barrel, and WTI fell 0.7% to US$83.08. The Wall Street Journal reports that continuing attacks on shipping in the Strait of Hormuz are keeping some risk premium in prices, limiting the downside from expectations of a global supply surplus.",
-    "why": "Petrol and freight costs are unlikely to fall much while shipping risks persist.",
-    "sources": [
-     {
-      "title": "ABC News markets live",
-      "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
-     },
-     {
-      "title": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-traders-weigh-supply-outlook-shipping-risks-7225885e"
-     }
-    ]
-   },
-   {
-    "tag": "Tech",
-    "headline": "Rumours that AI could break encryption spread, but nothing is confirmed",
-    "summary": "CoinDesk reports online speculation that AI labs have found ways to break widely used encryption. No one has shown AI breaking RSA or the signature schemes protecting major blockchains. A 21-member group of cryptographers, including Stanford's Dan Boneh, has formed to review such claims. Coinbase said on 28 November it found no evidence of an immediate practical threat. Computer scientist Scott Aaronson hinted at a coming theoretical advance but said it would not endanger deployed systems. Bitcoin uses different signatures from RSA.",
-    "why": "Banking, your phone and crypto all rely on this maths, so it is worth watching but not worth panicking over.",
-    "sources": [
-     {
-      "title": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
-     }
-    ]
-   },
-   {
-    "tag": "Tech",
-    "headline": "US regulator approves SpaceX plan for up to one million data-centre satellites",
-    "summary": "The US Federal Communications Commission, chaired by Brendan Carr, approved SpaceX's application to launch up to one million solar-powered satellites to form orbital data centres, saying it supports US AI efforts. SpaceX said it would deploy at lower altitudes first and adopt debris-mitigation measures. Amazon's Kuiper, Viasat and the American Astronomical Society had petitioned to deny it, citing collision and debris risks.",
-    "why": "It shows how hard the AI build-out is pushing on power and chips, to the point of looking at computing in space.",
-    "sources": [
-     {
-      "title": "Victoria Advocate",
-      "url": "https://victoriaadvocate.com/2026/11/28/spacex-gets-approval-for-1-million-data-center-satellites/"
-     },
-     {
-      "title": "investingLive",
-      "url": "https://investinglive.com/news/trump-we-don-t-need-a-deal-with-iran/"
-     }
-    ]
-   }
-  ],
-  "watch": "The Reserve Bank board meets on 7 and 8 December. Markets had expected a hold, but hot inflation and a possible US hike keep the decision in play for borrowers.",
-  "seconds": 280,
-  "words": 788,
-  "engine": "omnivoice",
-  "hosts": [
-   "Host A",
-   "Host B"
-  ],
-  "audio": "audio/2026-11-30.mp3",
-  "bytes": 2281680
  }
 ]
