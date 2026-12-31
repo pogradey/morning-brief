@@ -1,0 +1,87 @@
+{
+  "date": "2027-01-01",
+  "title": "Oil jumps 6% as Trump weighs fresh strikes on Iran",
+  "lede": "Reports that Trump is weighing renewed strikes on Iran sent oil up 6% and bond yields higher, and Wall Street ended a weak year with a fourth straight loss. New tariffs on copper start today.",
+  "markets": [
+    {"name": "S&P 500", "value": "7,267", "move": "-0.9%"},
+    {"name": "Nasdaq", "value": "24,500", "move": "-0.9%"},
+    {"name": "Dow", "value": "49,515", "move": "-0.9%"},
+    {"name": "ASX 200", "value": "~9,025", "move": "-0.5%"},
+    {"name": "Brent crude", "value": "~$90", "move": "+6%"},
+    {"name": "US dollar index", "value": "107.3", "move": "22-month high"}
+  ],
+  "stories": [
+    {
+      "tag": "World",
+      "headline": "Iran says it is ready for war as Trump weighs resuming strikes",
+      "summary": "Reuters reports, citing the New York Times, that President Donald Trump is considering renewed strikes on Iran after top security aides met on Wednesday. Iran's foreign minister said any new attack would threaten the whole region. Iranian ports remain blockaded and tankers near the Strait of Hormuz are still being targeted. Saudi authorities said they shot down a ballistic missile fired by Yemen's Houthis at a tower in Riyadh. Brent crude jumped about 6% to almost US$90 a barrel, up around 45% for the year. The White House did not immediately comment.",
+      "why": "Dearer oil keeps inflation sticky, which keeps interest rates and petrol prices high.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"},
+        {"title": "CBC News", "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890"},
+        {"title": "Reuters (global markets)", "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"}
+      ]
+    },
+    {
+      "tag": "Markets",
+      "headline": "Wall Street ends its weakest year since 2022 with a fourth straight loss",
+      "summary": "The S&P 500 fell 0.9% to 7,266.93, the Nasdaq lost 0.9% to 24,499.64 and the Dow dropped 0.9% to 49,515.09, according to preliminary Reuters figures. The S&P 500 fell in each of the last four months of the year, a first since 1941. The 10-year Treasury yield hit its highest since October 14. The Fed raised rates twice in 2026, and the CME FedWatch tool shows an 85% chance of another hike in January. The US dollar index hit a 22-month high of 107.32 and is on course for its biggest annual gain since 2015. Gold is down about 17% for the year.",
+      "why": "A stronger US dollar tends to push the Australian dollar down, and wobbles in the big tech stocks flow into index funds inside your super.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"},
+        {"title": "Reuters (global markets)", "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "Trump's 15% tariff on refined copper starts today",
+      "summary": "President Trump signed a proclamation imposing a 15% import duty on refined copper from January 1. London copper surged as much as 9% on the news, then pared the gain to about 0.5%. US copper miners Freeport-McMoRan and Southern Copper closed higher. Copper is a key metal for electrification, including electric vehicles, solar and power grids.",
+      "why": "If the tariff sticks, clean-energy gear and electric cars could get dearer over time.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"},
+        {"title": "Reuters (markets)", "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"}
+      ]
+    },
+    {
+      "tag": "AI",
+      "headline": "Nvidia ends 2026 down 28% as chip scrutiny grows",
+      "summary": "Reuters reports Nvidia fell about 28% in 2026 and about 41% in the final quarter, leaving it valued at US$3.2 trillion, down from a peak of US$5.8 trillion. The company is under scrutiny over its export control practices, and a bill restricting Chinese access to advanced chips is set to become law without President Trump's signature. Even so, the broader Philadelphia semiconductor index is up about 31% for the year, and Reuters notes investors are weighing debt-funded AI spending against uncertain returns.",
+      "why": "Index funds in super lean heavily on a handful of AI names, so wobbles there can move your balance.",
+      "sources": [
+        {"title": "Reuters", "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "ASX posts its smallest annual gain since 2014",
+      "summary": "The S&P/ASX 200 fell 0.5% to about 9,025 in the holiday-shortened final session, finishing 2026 up roughly 3.5%, its smallest annual rise since 2014, Reuters reports. Energy stocks surged almost 32% for the year while financials gained about 1.4% as the housing market suffered its worst downturn in 40 years. The Reserve Bank raised rates five times in 2026 to an 18-year high of 4.85%. In New Year messages, Prime Minister Anthony Albanese urged Australians to face 2027 united, while Opposition Leader Angus Taylor acknowledged hard economic times and called for less government.",
+      "why": "Rates at 4.85% mean mortgages and rents stay costly, and slower wage growth makes a small cash buffer worth building.",
+      "sources": [
+        {"title": "Reuters via WTVB", "url": "https://wtvbam.com/2026/12/30/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite/"},
+        {"title": "SBS News", "url": "https://www.sbs.com.au/news/article/anthony-albanese-and-angus-taylor-new-year-messages/utp0qmpqf"},
+        {"title": "ABC News", "url": "https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796"}
+      ]
+    },
+    {
+      "tag": "Health",
+      "headline": "Moderna's cancer vaccine bets drive the S&P 500's best stock of 2026",
+      "summary": "Moderna shares are up about 750% in 2026, the biggest gain in the S&P 500, Reuters and Business Insider report. Business Insider attributes the rally to two trial updates for its cancer vaccine, developed with Merck, with a US FDA decision expected in June. That decision will show how much of the success investors have already priced in. The vaccine is still unapproved, so this is a promising treatment rather than a cure.",
+      "why": "Personalised mRNA cancer treatments could reach patients within a few years, if approved and later cleared in Australia.",
+      "sources": [
+        {"title": "Business Insider", "url": "https://www.businessinsider.com/moderna-stock-cancer-vaccine-trials-melanoma-bladder-sp500-top-gainer-2026-12"},
+        {"title": "Reuters", "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"}
+      ]
+    },
+    {
+      "tag": "World",
+      "headline": "New Year truce in Ukraine holds on missiles, but violations pile up",
+      "summary": "A 48-hour New Year ceasefire between Russia and Ukraine is in effect. The Kyiv Post reports that Ukraine's General Staff recorded nearly 4,000 Russian violations, mostly drone attacks and shelling, although Moscow refrained from missile and aerial bomb strikes. Both sides have previously accused each other of breaking truces, and broader peace talks remain stalled. The figures come from Ukraine's military and have not been independently verified.",
+      "why": "Peace in Ukraine would ease energy and grain prices, but the truce looks more like a pause than a settlement.",
+      "sources": [
+        {"title": "Kyiv Post", "url": "https://www.kyivpost.com/post/94306"},
+        {"title": "Kyiv Independent", "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"}
+      ]
+    }
+  ],
+  "watch": "Next week's US jobs report will show how strong the labour market is, which shapes the Fed's decision on another rate hike. Australian inflation figures land on 27 January, ahead of the Reserve Bank's decision on 9 February."
+}
