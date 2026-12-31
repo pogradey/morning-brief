@@ -1,5 +1,170 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Oil jumps 6% as Trump weighs fresh strikes on Iran",
+  "lede": "Reports that Trump is weighing renewed strikes on Iran sent oil up 6% and bond yields higher, and Wall Street ended a weak year with a fourth straight loss. New tariffs on copper start today.",
+  "markets": [
+   {
+    "name": "S&P 500",
+    "value": "7,267",
+    "move": "-0.9%"
+   },
+   {
+    "name": "Nasdaq",
+    "value": "24,500",
+    "move": "-0.9%"
+   },
+   {
+    "name": "Dow",
+    "value": "49,515",
+    "move": "-0.9%"
+   },
+   {
+    "name": "ASX 200",
+    "value": "~9,025",
+    "move": "-0.5%"
+   },
+   {
+    "name": "Brent crude",
+    "value": "~$90",
+    "move": "+6%"
+   },
+   {
+    "name": "US dollar index",
+    "value": "107.3",
+    "move": "22-month high"
+   }
+  ],
+  "stories": [
+   {
+    "tag": "World",
+    "headline": "Iran says it is ready for war as Trump weighs resuming strikes",
+    "summary": "Reuters reports, citing the New York Times, that President Donald Trump is considering renewed strikes on Iran after top security aides met on Wednesday. Iran's foreign minister said any new attack would threaten the whole region. Iranian ports remain blockaded and tankers near the Strait of Hormuz are still being targeted. Saudi authorities said they shot down a ballistic missile fired by Yemen's Houthis at a tower in Riyadh. Brent crude jumped about 6% to almost US$90 a barrel, up around 45% for the year. The White House did not immediately comment.",
+    "why": "Dearer oil keeps inflation sticky, which keeps interest rates and petrol prices high.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+     },
+     {
+      "title": "CBC News",
+      "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890"
+     },
+     {
+      "title": "Reuters (global markets)",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+     }
+    ]
+   },
+   {
+    "tag": "Markets",
+    "headline": "Wall Street ends its weakest year since 2022 with a fourth straight loss",
+    "summary": "The S&P 500 fell 0.9% to 7,266.93, the Nasdaq lost 0.9% to 24,499.64 and the Dow dropped 0.9% to 49,515.09, according to preliminary Reuters figures. The S&P 500 fell in each of the last four months of the year, a first since 1941. The 10-year Treasury yield hit its highest since October 14. The Fed raised rates twice in 2026, and the CME FedWatch tool shows an 85% chance of another hike in January. The US dollar index hit a 22-month high of 107.32 and is on course for its biggest annual gain since 2015. Gold is down about 17% for the year.",
+    "why": "A stronger US dollar tends to push the Australian dollar down, and wobbles in the big tech stocks flow into index funds inside your super.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+     },
+     {
+      "title": "Reuters (global markets)",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "Trump's 15% tariff on refined copper starts today",
+    "summary": "President Trump signed a proclamation imposing a 15% import duty on refined copper from January 1. London copper surged as much as 9% on the news, then pared the gain to about 0.5%. US copper miners Freeport-McMoRan and Southern Copper closed higher. Copper is a key metal for electrification, including electric vehicles, solar and power grids.",
+    "why": "If the tariff sticks, clean-energy gear and electric cars could get dearer over time.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+     },
+     {
+      "title": "Reuters (markets)",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+     }
+    ]
+   },
+   {
+    "tag": "AI",
+    "headline": "Nvidia ends 2026 down 28% as chip scrutiny grows",
+    "summary": "Reuters reports Nvidia fell about 28% in 2026 and about 41% in the final quarter, leaving it valued at US$3.2 trillion, down from a peak of US$5.8 trillion. The company is under scrutiny over its export control practices, and a bill restricting Chinese access to advanced chips is set to become law without President Trump's signature. Even so, the broader Philadelphia semiconductor index is up about 31% for the year, and Reuters notes investors are weighing debt-funded AI spending against uncertain returns.",
+    "why": "Index funds in super lean heavily on a handful of AI names, so wobbles there can move your balance.",
+    "sources": [
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+     }
+    ]
+   },
+   {
+    "tag": "Economy",
+    "headline": "ASX posts its smallest annual gain since 2014",
+    "summary": "The S&P/ASX 200 fell 0.5% to about 9,025 in the holiday-shortened final session, finishing 2026 up roughly 3.5%, its smallest annual rise since 2014, Reuters reports. Energy stocks surged almost 32% for the year while financials gained about 1.4% as the housing market suffered its worst downturn in 40 years. The Reserve Bank raised rates five times in 2026 to an 18-year high of 4.85%. In New Year messages, Prime Minister Anthony Albanese urged Australians to face 2027 united, while Opposition Leader Angus Taylor acknowledged hard economic times and called for less government.",
+    "why": "Rates at 4.85% mean mortgages and rents stay costly, and slower wage growth makes a small cash buffer worth building.",
+    "sources": [
+     {
+      "title": "Reuters via WTVB",
+      "url": "https://wtvbam.com/2026/12/30/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite/"
+     },
+     {
+      "title": "SBS News",
+      "url": "https://www.sbs.com.au/news/article/anthony-albanese-and-angus-taylor-new-year-messages/utp0qmpqf"
+     },
+     {
+      "title": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796"
+     }
+    ]
+   },
+   {
+    "tag": "Health",
+    "headline": "Moderna's cancer vaccine bets drive the S&P 500's best stock of 2026",
+    "summary": "Moderna shares are up about 750% in 2026, the biggest gain in the S&P 500, Reuters and Business Insider report. Business Insider attributes the rally to two trial updates for its cancer vaccine, developed with Merck, with a US FDA decision expected in June. That decision will show how much of the success investors have already priced in. The vaccine is still unapproved, so this is a promising treatment rather than a cure.",
+    "why": "Personalised mRNA cancer treatments could reach patients within a few years, if approved and later cleared in Australia.",
+    "sources": [
+     {
+      "title": "Business Insider",
+      "url": "https://www.businessinsider.com/moderna-stock-cancer-vaccine-trials-melanoma-bladder-sp500-top-gainer-2026-12"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+     }
+    ]
+   },
+   {
+    "tag": "World",
+    "headline": "New Year truce in Ukraine holds on missiles, but violations pile up",
+    "summary": "A 48-hour New Year ceasefire between Russia and Ukraine is in effect. The Kyiv Post reports that Ukraine's General Staff recorded nearly 4,000 Russian violations, mostly drone attacks and shelling, although Moscow refrained from missile and aerial bomb strikes. Both sides have previously accused each other of breaking truces, and broader peace talks remain stalled. The figures come from Ukraine's military and have not been independently verified.",
+    "why": "Peace in Ukraine would ease energy and grain prices, but the truce looks more like a pause than a settlement.",
+    "sources": [
+     {
+      "title": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/94306"
+     },
+     {
+      "title": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+     }
+    ]
+   }
+  ],
+  "watch": "Next week's US jobs report will show how strong the labour market is, which shapes the Fed's decision on another rate hike. Australian inflation figures land on 27 January, ahead of the Reserve Bank's decision on 9 February.",
+  "seconds": 273,
+  "words": 778,
+  "engine": "omnivoice",
+  "hosts": [
+   "Host A",
+   "Host B"
+  ],
+  "audio": "audio/2027-01-01.mp3",
+  "bytes": 2281224
+ },
+ {
   "date": "2026-12-31",
   "title": "Fed minutes point to more rate hikes in 2027 and Wall Street slides",
   "lede": "Minutes from the US Federal Reserve's December meeting show almost every official expects further rate rises, and in some cases bigger ones. Wall Street fell about 1%, while the ASX 200 ended flat on the last full trading day of the year.",
@@ -4510,168 +4675,5 @@
   ],
   "audio": "audio/2026-12-02.mp3",
   "bytes": 2231088
- },
- {
-  "date": "2026-12-01",
-  "title": "Growth figures due tomorrow as Chalmers warns of a slowdown and the RBA looms",
-  "lede": "Australia's September-quarter GDP lands on Wednesday, with Treasurer Jim Chalmers already warning that oil prices and higher interest rates will weigh from the December quarter. The RBA, at 4.85% after five hikes this year, meets on 7–8 December.",
-  "markets": [
-   {
-    "name": "ASX 200 (Mon close)",
-    "value": "8,929",
-    "move": "+1.1%"
-   },
-   {
-    "name": "S&P 500 (Mon)",
-    "value": "7,345",
-    "move": "+0.65%"
-   },
-   {
-    "name": "Nasdaq (Mon)",
-    "value": "24,479",
-    "move": "+1.45%"
-   },
-   {
-    "name": "Dow (Mon)",
-    "value": "50,824",
-    "move": "+0.1%"
-   },
-   {
-    "name": "AUD/USD",
-    "value": "66.6 US cents",
-    "move": "steady"
-   },
-   {
-    "name": "Brent crude",
-    "value": "US$95.6",
-    "move": "+0.2%"
-   },
-   {
-    "name": "Gold",
-    "value": "US$3,651/oz",
-    "move": "-0.5%"
-   },
-   {
-    "name": "Bitcoin",
-    "value": "US$58,719",
-    "move": "-1.3%"
-   }
-  ],
-  "stories": [
-   {
-    "tag": "Markets",
-    "headline": "Tech rebound lifts ASX 200 and Wall Street, but November was the worst since 2008",
-    "summary": "The ASX 200 added 1.08% to 8,929 on Monday, rescuing a volatile November, The Bull reports. On Wall Street the S&P 500 rose 0.65% to 7,345 and the Nasdaq 1.45% to 24,479 as AI and tech stocks bounced again. Even so, both indexes finished their worst November since the 2008 financial crisis, according to The Motley Fool. Another US Federal Reserve rate rise is widely expected. Gold slipped 0.5% to US$3,651 an ounce and Bitcoin fell about 1.3%.",
-    "why": "Super and index funds hold these big tech names, so a bad month shows up in your balance, and a US rate rise can push global borrowing costs up.",
-    "sources": [
-     {
-      "title": "The Bull",
-      "url": "https://thebull.com.au/news/asx-200-closes-volatile-november-on-a-high-the-latest-look/"
-     },
-     {
-      "title": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
-     }
-    ]
-   },
-   {
-    "tag": "Economy",
-    "headline": "Chalmers braces for a slowdown as GDP figures land Wednesday",
-    "summary": "Treasurer Jim Chalmers says growth in the September quarter should be decent, with Westpac expecting 2.3% over the year to 30 September, but that oil prices and higher interest rates will weigh more heavily from the December quarter into 2027. The Nightly reports the RBA has lifted rates five times this year to 4.85%, an 18-year high. Company gross operating profits rose 1.5% in the quarter, helped by a 5.8% rise in mining, while small business profits fell 9.2%.",
-    "why": "Rates are unlikely to fall soon, which matters for rent, any home loan and how hard it is to find work.",
-    "sources": [
-     {
-      "title": "The Nightly",
-      "url": "https://thenightly.com.au/politics/treasurer-jim-chalmers-expecting-the-australian-economy-to-slow-from-late-2026-c-23229473"
-     }
-    ]
-   },
-   {
-    "tag": "Politics",
-    "headline": "Minns tells Canberra to cut spending after Labor's Victorian loss",
-    "summary": "NSW Premier Chris Minns said federal and state governments must cut spending to reduce pressure on interest rates, and urged the Albanese government to stop putting obstacles in the way of business, the Guardian reports. He said the period of high inflation and high rates must be \"as short as possible\". Federal ministers argued the Victorian result mostly reflected voters rejecting a long-serving state government. Chalmers has promised substantial savings in the mid-year budget update, due within a fortnight. The NSW election is due in March.",
-    "why": "Federal spending and tax decisions flow into prices, interest rates and services, and your own state votes in March.",
-    "sources": [
-     {
-      "title": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout"
-     }
-    ]
-   },
-   {
-    "tag": "AI",
-    "headline": "Anthropic delays its next model by at least six weeks and urges government power to pause AI",
-    "summary": "Anthropic chief executive Dario Amodei said the company is delaying its next AI model for at least six weeks \"to hold ourselves to a higher standard of safety\", saying no security incident prompted it, and urged that the US government be empowered to temporarily halt development of advanced AI for safety reasons, Bloomberg reports. Sydney Morning Herald reporting notes some scepticism about the pause, and that OpenAI's Sam Altman also called for limits on how smart superintelligence could become.",
-    "why": "The tools you will use at work are being built by companies that now publicly say they want a brake, and rules could shape what you can use and when.",
-    "sources": [
-     {
-      "title": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
-     },
-     {
-      "title": "Sydney Morning Herald",
-      "url": "https://www.smh.com.au/world/north-america/tech-giants-spruik-new-security-measures-ahead-of-huang-s-spy-scandal-grilling-20261201-p61ilb.html"
-     }
-    ]
-   },
-   {
-    "tag": "Tech",
-    "headline": "Nvidia's Jensen Huang faces Congress over chip-security concerns",
-    "summary": "Nvidia chief executive Jensen Huang faces a closed-door hearing before several US congressional committees on Tuesday US time, with a public Senate Banking Committee hearing on Thursday, the Sydney Morning Herald reports. The questions centre on his links to Alice Huang, no relation, a former executive at cloud firm Megaspeed whom US intelligence suspected of being a Chinese spy. Nvidia says non-US cloud customers must now use a geo-tracking tool called Fleet Intelligence so chip locations can be verified for audits. Bloomberg, citing Semafor, reports it is weighing a board overhaul.",
-    "why": "Nvidia is a huge holding in index funds and super, and tighter chip rules can move AI companies and the prices of the tech you buy.",
-    "sources": [
-     {
-      "title": "Sydney Morning Herald",
-      "url": "https://www.smh.com.au/world/north-america/tech-giants-spruik-new-security-measures-ahead-of-huang-s-spy-scandal-grilling-20261201-p61ilb.html"
-     },
-     {
-      "title": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/nvidia-is-said-to-weigh-board-overhaul-ahead-of-jensen-huang-s-testimony"
-     }
-    ]
-   },
-   {
-    "tag": "Health",
-    "headline": "One in four advanced cancers carries a DNA change matching an approved drug",
-    "summary": "An analysis of more than 17,000 tumour genomes published in The Lancet Oncology found that 26% of metastatic cancers and 19% of primary cancers carried DNA changes that could be targeted with existing approved therapies, according to the University of Cambridge and the BBC. The finding suggests wider whole-genome testing could open existing treatments to more patients. It is a research analysis, not a clinical trial of treatment outcomes.",
-    "why": "It points to why genetic testing of tumours matters for cancer care, which could affect you or family down the track.",
-    "sources": [
-     {
-      "title": "University of Cambridge",
-      "url": "https://www.cam.ac.uk/research/news/whole-genome-screening-identifies-opportunities-for-more-patients-to-benefit-from-existing-therapies"
-     },
-     {
-      "title": "BBC News",
-      "url": "https://www.bbc.com/news/articles/ckq5v48vejj5o"
-     }
-    ]
-   },
-   {
-    "tag": "World",
-    "headline": "Iran warns of an 'economic crisis' if the US restarts the war",
-    "summary": "Iran's top security official, Mohsen Rezaei, told CNN Tehran would inflict the \"greatest economic crisis of the century\" if Donald Trump restarts the war. US Central Command said it destroyed an Iranian naval drone attempting to lay mines in the Strait of Hormuz on Sunday, before any were laid. A 14-point ceasefire was signed in June, but talks are deadlocked. Trump also said Israel should not attack Iran until it has a stable government. Brent crude is steady near US$95.",
-    "why": "Any flare-up around Hormuz feeds straight into petrol prices and then inflation, which feeds back into RBA rate decisions.",
-    "sources": [
-     {
-      "title": "CNN",
-      "url": "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk"
-     },
-     {
-      "title": "Il Sole 24 Ore",
-      "url": "https://en.ilsole24ore.com/art/war-latest-news-iran-rezaei-if-trump-reignites-the-conflict-we-will-trigger-the-biggest-economic-crisis-of-the-century-AJezUtWC"
-     }
-    ]
-   }
-  ],
-  "watch": "Australia's September-quarter GDP figures are due Wednesday 2 December, ahead of the RBA board meeting on 7–8 December. Strong growth would make a hold harder to justify.",
-  "seconds": 284,
-  "words": 788,
-  "engine": "omnivoice",
-  "hosts": [
-   "Host A",
-   "Host B"
-  ],
-  "audio": "audio/2026-12-01.mp3",
-  "bytes": 2343792
  }
 ]
