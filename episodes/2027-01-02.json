@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-02",
+  "title": "Trump says nothing imminent on Iran, but security team meets today",
+  "lede": "Trump says no decision has been made on new Iran strikes, but his national security team meets today and the UK has pulled embassy staff from Tehran. Markets were shut for New Year's Day, so oil's 7% jump on the last trading day of 2026 sets the tone for Monday.",
+  "markets": [
+    {"name": "S&P 500 (2026 close)", "value": "7,266", "move": "+6.1% for 2026"},
+    {"name": "Nasdaq (2026 close)", "value": "24,493", "move": "+5.4% for 2026"},
+    {"name": "Dow (2026 close)", "value": "49,526", "move": "+3.0% for 2026"},
+    {"name": "US dollar index", "value": "n/a", "move": "+9.3% for 2026"},
+    {"name": "Brent crude", "value": "n/a", "move": "+7.1% on Dec 31"},
+    {"name": "Bitcoin", "value": "$49,322", "move": "-43.6% for 2026"}
+  ],
+  "stories": [
+    {
+      "tag": "World",
+      "headline": "Trump says 'nothing imminent' on Iran strikes as security team meets",
+      "summary": "President Trump told Axios 'we haven't made a decision' on relaunching major strikes on Iran, and Bloomberg reports he said nothing was imminent. Axios and CNBC report he is due to meet his national security team today, and CNBC says the UK has withdrawn embassy staff from Iran. The New York Times reports Iran will host talks with Egypt, Pakistan, Qatar, Saudi Arabia and Turkey. Ten months into the war, Reuters says Iranian ports remain blockaded and tankers in the Strait of Hormuz are still being attacked. The New York Post, citing sources, reports Trump is expected to approve new strikes; that is unconfirmed.",
+      "why": "Oil is the swing factor: dearer oil keeps inflation and interest rates high, which hits mortgages, rent and petrol.",
+      "sources": [
+        {"title": "Axios", "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"},
+        {"title": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east"},
+        {"title": "CNBC", "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"},
+        {"title": "New York Times", "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"},
+        {"title": "Reuters", "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"}
+      ]
+    },
+    {
+      "tag": "Markets",
+      "headline": "2026 in markets: a strong dollar, higher yields and a hawkish Fed",
+      "summary": "With US and Australian markets shut on New Year's Day, the year-end wrap is the latest picture. The S&P 500 closed 2026 at 7,265.61, up 6.14%, the Nasdaq Composite at 24,493.17, up 5.38%, and the Dow at 49,525.96, up 3.04%. The US dollar index gained about 9.3%, its best year since 2015. Europe and Asia outperformed: Japan's Nikkei rose about 21% and the STOXX 600 about 12%. The Fed raised rates to 4.00% to 4.25%, and traders expect more tightening in 2027. Gold and silver fell, and Brent rose 7.1% on the final trading day. Bitcoin ended the year at about US$49,322, down 43.6%.",
+      "why": "A stronger US dollar and higher US rates tend to push the Aussie dollar down and keep borrowing costs elevated.",
+      "sources": [
+        {"title": "investingLive", "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"},
+        {"title": "Admiral Markets", "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-2026-year-end"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "RBA governor defends rate hikes as recession risk rises",
+      "summary": "The Reserve Bank has lifted the cash rate five times, to 4.85%. The Herald Sun reports governor Michele Bullock is defending the risk of recession in the bank's fight against inflation, saying it is not a failure. Other outlets cite bank economists who see a rising recession risk in early 2027; one puts unemployment near 4.8%. These are forecasts, not outcomes. Australian inflation figures are due on 27 January, ahead of the RBA's decision on 9 February.",
+      "why": "Slower growth tends to show up first in hiring, which matters for graduates and anyone on a variable-rate mortgage.",
+      "sources": [
+        {"title": "Herald Sun", "url": "https://www.heraldsun.com.au/business/breaking-news/not-a-failure-michele-bullock-defends-recession-risk-in-rba-battle-against-inflation/news-story/9c05de0212e6f972d2525bfc4b450871"},
+        {"title": "Nacionale", "url": "https://www.nacionale.com/en/articles/is-australia-going-into-recession-2027-fears-gdp-rba-rates-what-banks-say"}
+      ]
+    },
+    {
+      "tag": "Economy",
+      "headline": "US tariff on refined copper takes effect",
+      "summary": "A 15% US tariff on refined copper imports took effect on 1 January 2027. Copper reversed its annual loss on the final trading day of 2026, according to investingLive, as the announcement lifted prices.",
+      "why": "Copper goes into power grids, solar panels and electric vehicles, so the tariff could make clean energy equipment dearer.",
+      "sources": [
+        {"title": "investingLive", "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"}
+      ]
+    },
+    {
+      "tag": "AI",
+      "headline": "Nvidia reportedly plans to unveil its own AI model next week",
+      "summary": "Crypto Briefing reports Nvidia plans to unveil an AI model next week to rival Anthropic and OpenAI. Nvidia has not confirmed it. Analyst Ed Yardeni suggests giving away advanced models could boost demand for its chips, which would squeeze the subscription businesses of the AI labs. investingLive says the AI debate shifted in 2026 from how much firms spend to how much they can earn from it.",
+      "why": "Cheaper AI tools are possible, but your super likely has big exposure to a handful of AI shares.",
+      "sources": [
+        {"title": "Crypto Briefing", "url": "https://cryptobriefing.com/nvidia-reportedly-unveil-ai-model-next-week/"},
+        {"title": "Stocktwits", "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv"}
+      ]
+    },
+    {
+      "tag": "Tech",
+      "headline": "White House says major AI firms met safety-auditor deadline",
+      "summary": "Director of national intelligence Jay Clayton told Semafor that OpenAI, Anthropic, Google, Meta, Nvidia, Amazon, Microsoft and SpaceX met a 31 December deadline under the White House accord on superintelligence to bring in third-party safety auditors. This is the government's account, and details of the audits are not yet public.",
+      "why": "It signals how AI tools you use will be overseen, though the detail is still thin.",
+      "sources": [
+        {"title": "AI Weekly (citing Semafor)", "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"}
+      ]
+    }
+  ],
+  "watch": "Trump's Iran meeting today, then how oil trades when markets reopen on Monday. The US jobs report next week will shape Fed hike expectations."
+}
